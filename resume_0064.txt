@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0064
+Name: Jivin Dyal
+Education: M.Tech
+Domain: Web Development
+
+Skills:
+- Django
+- Git
+- SQL
+- C++
+- Machine Learning
+- CSS
+
+Experience:
+4 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 1
+Internship: No
+Location: Rajasthan
+----------------------------

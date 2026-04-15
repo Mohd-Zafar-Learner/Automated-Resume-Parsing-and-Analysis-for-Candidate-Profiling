@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0042
+Name: Gokul Agate
+Education: B.Tech CSE
+Domain: Cybersecurity
+
+Skills:
+- AWS
+- Java
+- C++
+- Data Analysis
+- Django
+- React
+- Git
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 1
+Internship: Yes
+Location: Delhi
+----------------------------

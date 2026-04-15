@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0020
+Name: Arhaan Behl
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- CSS
+- Java
+- Machine Learning
+- JavaScript
+- Linux
+- Data Analysis
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 2
+Internship: No
+Location: Delhi
+----------------------------

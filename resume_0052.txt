@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0052
+Name: Shray Doctor
+Education: B.Sc IT
+Domain: AI/ML
+
+Skills:
+- React
+- AWS
+- SQL
+- Machine Learning
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 4
+Internship: No
+Location: West Bengal
+----------------------------

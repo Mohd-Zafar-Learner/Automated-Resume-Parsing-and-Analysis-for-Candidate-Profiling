@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0078
+Name: Yasmin Suresh
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- Machine Learning
+- React
+- C++
+- Git
+- JavaScript
+- Linux
+
+Experience:
+1 Years
+
+Certifications:
+None
+
+Projects Completed: 6
+Internship: Yes
+Location: Punjab
+----------------------------

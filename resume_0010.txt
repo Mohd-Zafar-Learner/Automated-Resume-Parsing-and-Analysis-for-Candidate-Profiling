@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0010
+Name: Vritika Jha
+Education: MCA
+Domain: Software Engineering
+
+Skills:
+- CSS
+- Machine Learning
+- Java
+- Django
+- Git
+- Python
+- C++
+- SQL
+
+Experience:
+3 Years
+
+Certifications:
+None
+
+Projects Completed: 2
+Internship: No
+Location: Bihar
+----------------------------

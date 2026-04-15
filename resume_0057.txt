@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0057
+Name: Diya Gade
+Education: B.Sc IT
+Domain: Data Science
+
+Skills:
+- C++
+- Data Analysis
+- Linux
+- Django
+- CSS
+
+Experience:
+3 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 6
+Internship: Yes
+Location: Telangana
+----------------------------

@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0012
+Name: Mannat Kala
+Education: M.Tech
+Domain: Data Science
+
+Skills:
+- Flask
+- Django
+- AWS
+- React
+- Git
+- JavaScript
+- SQL
+- CSS
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 6
+Internship: No
+Location: West Bengal
+----------------------------

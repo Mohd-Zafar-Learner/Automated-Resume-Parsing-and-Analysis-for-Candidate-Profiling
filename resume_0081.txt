@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0081
+Name: Pihu Master
+Education: MCA
+Domain: Cybersecurity
+
+Skills:
+- C++
+- JavaScript
+- Data Analysis
+- Java
+- HTML
+
+Experience:
+4 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 3
+Internship: No
+Location: Karnataka
+----------------------------

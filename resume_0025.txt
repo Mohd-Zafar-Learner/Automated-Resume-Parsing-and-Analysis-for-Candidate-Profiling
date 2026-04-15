@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0025
+Name: Alisha Shukla
+Education: BCA
+Domain: Web Development
+
+Skills:
+- Machine Learning
+- Python
+- Flask
+- AWS
+- React
+- Java
+- C++
+
+Experience:
+4 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 2
+Internship: Yes
+Location: Gujarat
+----------------------------

@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0002
+Name: Abram Sibal
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- Java
+- Linux
+- JavaScript
+- Flask
+- SQL
+- HTML
+- AWS
+- Data Analysis
+
+Experience:
+2 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 1
+Internship: Yes
+Location: West Bengal
+----------------------------

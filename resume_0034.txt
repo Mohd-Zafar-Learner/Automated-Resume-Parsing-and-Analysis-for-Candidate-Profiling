@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0034
+Name: Tarini Agate
+Education: BCA
+Domain: Data Science
+
+Skills:
+- SQL
+- Django
+- HTML
+- JavaScript
+
+Experience:
+0 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0004
+Name: Mehul Varty
+Education: M.Tech
+Domain: Software Engineering
+
+Skills:
+- Flask
+- HTML
+- AWS
+- Data Analysis
+- Python
+- C++
+- CSS
+
+Experience:
+3 Years
+
+Certifications:
+None
+
+Projects Completed: 6
+Internship: No
+Location: Uttar Pradesh
+----------------------------

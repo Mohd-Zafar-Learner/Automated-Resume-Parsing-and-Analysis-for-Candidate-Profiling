@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0055
+Name: Romil Bhargava
+Education: BCA
+Domain: Data Science
+
+Skills:
+- React
+- HTML
+- Python
+- JavaScript
+- Git
+- Data Analysis
+- Java
+
+Experience:
+4 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: No
+Location: Rajasthan
+----------------------------

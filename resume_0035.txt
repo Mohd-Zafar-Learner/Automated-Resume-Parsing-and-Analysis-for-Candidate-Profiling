@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0035
+Name: Mahika Mall
+Education: B.Tech CSE
+Domain: AI/ML
+
+Skills:
+- React
+- JavaScript
+- C++
+- AWS
+- CSS
+- Linux
+- Django
+- Flask
+
+Experience:
+5 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 5
+Internship: Yes
+Location: Telangana
+----------------------------

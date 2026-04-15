@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0030
+Name: Anvi Dalal
+Education: MCA
+Domain: Web Development
+
+Skills:
+- React
+- Machine Learning
+- C++
+- Java
+- Git
+- Data Analysis
+- HTML
+
+Experience:
+2 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: Yes
+Location: Bihar
+----------------------------

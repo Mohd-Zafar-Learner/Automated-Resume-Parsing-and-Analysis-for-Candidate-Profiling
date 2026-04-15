@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0048
+Name: Sana Bala
+Education: BCA
+Domain: AI/ML
+
+Skills:
+- Django
+- C++
+- React
+- CSS
+- Flask
+- JavaScript
+- SQL
+
+Experience:
+4 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 1
+Internship: Yes
+Location: Rajasthan
+----------------------------

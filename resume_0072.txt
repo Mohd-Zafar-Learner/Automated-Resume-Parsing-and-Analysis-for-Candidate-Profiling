@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0072
+Name: Heer Rattan
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- Data Analysis
+- HTML
+- Linux
+- React
+- JavaScript
+- SQL
+- AWS
+- Git
+
+Experience:
+2 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 6
+Internship: Yes
+Location: Bihar
+----------------------------

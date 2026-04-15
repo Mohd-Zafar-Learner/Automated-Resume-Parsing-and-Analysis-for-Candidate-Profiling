@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0085
+Name: Manjari Bedi
+Education: BCA
+Domain: Data Science
+
+Skills:
+- Django
+- Java
+- HTML
+- JavaScript
+- Git
+
+Experience:
+2 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 5
+Internship: Yes
+Location: Delhi
+----------------------------

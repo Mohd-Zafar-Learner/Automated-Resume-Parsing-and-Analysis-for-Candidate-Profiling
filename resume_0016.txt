@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0016
+Name: Seher Wadhwa
+Education: MCA
+Domain: Software Engineering
+
+Skills:
+- Java
+- SQL
+- Linux
+- CSS
+- JavaScript
+- Flask
+- Machine Learning
+- AWS
+
+Experience:
+4 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 6
+Internship: Yes
+Location: West Bengal
+----------------------------

@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0047
+Name: Anika Hayer
+Education: MCA
+Domain: AI/ML
+
+Skills:
+- HTML
+- Python
+- C++
+- Linux
+- SQL
+- Machine Learning
+
+Experience:
+3 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 2
+Internship: No
+Location: Bihar
+----------------------------

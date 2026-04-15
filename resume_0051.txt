@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0051
+Name: Shamik Ray
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- React
+- Flask
+- SQL
+- Linux
+- Machine Learning
+
+Experience:
+5 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 2
+Internship: Yes
+Location: Tamil Nadu
+----------------------------

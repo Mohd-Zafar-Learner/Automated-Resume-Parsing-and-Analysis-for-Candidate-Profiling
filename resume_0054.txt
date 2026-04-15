@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0054
+Name: Krish Anand
+Education: B.Tech CSE
+Domain: Software Engineering
+
+Skills:
+- Git
+- JavaScript
+- SQL
+- React
+- Django
+- Python
+- HTML
+
+Experience:
+3 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 1
+Internship: Yes
+Location: Punjab
+----------------------------

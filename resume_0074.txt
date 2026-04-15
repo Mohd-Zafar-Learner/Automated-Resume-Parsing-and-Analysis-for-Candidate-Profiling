@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0074
+Name: Stuvan Srinivasan
+Education: B.Sc IT
+Domain: Software Engineering
+
+Skills:
+- AWS
+- Python
+- HTML
+- SQL
+- C++
+- Machine Learning
+
+Experience:
+0 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 5
+Internship: Yes
+Location: Bihar
+----------------------------

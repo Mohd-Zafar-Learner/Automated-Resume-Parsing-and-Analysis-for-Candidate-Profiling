@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0007
+Name: Vidur Kurian
+Education: BCA
+Domain: Data Science
+
+Skills:
+- C++
+- AWS
+- React
+- HTML
+- Linux
+
+Experience:
+2 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 4
+Internship: Yes
+Location: Bihar
+----------------------------

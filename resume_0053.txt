@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0053
+Name: Damini Dutta
+Education: MCA
+Domain: Web Development
+
+Skills:
+- React
+- CSS
+- Machine Learning
+- Java
+- Git
+- JavaScript
+- Data Analysis
+- C++
+
+Experience:
+2 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 2
+Internship: Yes
+Location: Telangana
+----------------------------

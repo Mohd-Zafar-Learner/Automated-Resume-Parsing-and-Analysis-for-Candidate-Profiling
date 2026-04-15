@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0060
+Name: Advik Issac
+Education: M.Tech
+Domain: Web Development
+
+Skills:
+- HTML
+- CSS
+- Git
+- Machine Learning
+
+Experience:
+2 Years
+
+Certifications:
+None
+
+Projects Completed: 1
+Internship: Yes
+Location: Karnataka
+----------------------------

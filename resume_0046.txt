@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0046
+Name: Zaina Solanki
+Education: MCA
+Domain: Cybersecurity
+
+Skills:
+- JavaScript
+- Python
+- AWS
+- Java
+- C++
+- SQL
+- React
+- Linux
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 2
+Internship: No
+Location: Maharashtra
+----------------------------

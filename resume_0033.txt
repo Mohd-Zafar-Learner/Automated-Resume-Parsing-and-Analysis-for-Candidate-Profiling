@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0033
+Name: Armaan Srinivas
+Education: BCA
+Domain: Data Science
+
+Skills:
+- Django
+- SQL
+- Java
+- React
+
+Experience:
+0 Years
+
+Certifications:
+None
+
+Projects Completed: 4
+Internship: Yes
+Location: Punjab
+----------------------------

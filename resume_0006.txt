@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0006
+Name: Mannat Kar
+Education: M.Tech
+Domain: Software Engineering
+
+Skills:
+- Django
+- Flask
+- Git
+- AWS
+- JavaScript
+
+Experience:
+2 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 1
+Internship: No
+Location: Uttar Pradesh
+----------------------------

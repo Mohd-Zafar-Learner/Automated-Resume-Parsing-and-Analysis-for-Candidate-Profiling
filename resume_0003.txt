@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0003
+Name: Indrans Hans
+Education: B.Sc IT
+Domain: AI/ML
+
+Skills:
+- Machine Learning
+- Python
+- Django
+- C++
+
+Experience:
+5 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 5
+Internship: Yes
+Location: Karnataka
+----------------------------

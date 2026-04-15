@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0080
+Name: Sara Gala
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- AWS
+- Flask
+- React
+- CSS
+
+Experience:
+4 Years
+
+Certifications:
+None
+
+Projects Completed: 3
+Internship: No
+Location: Gujarat
+----------------------------

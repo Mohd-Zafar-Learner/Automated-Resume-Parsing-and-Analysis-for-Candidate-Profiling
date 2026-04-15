@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0049
+Name: Alia Lalla
+Education: MCA
+Domain: Data Science
+
+Skills:
+- Django
+- C++
+- Flask
+- Python
+- Git
+
+Experience:
+4 Years
+
+Certifications:
+None
+
+Projects Completed: 3
+Internship: Yes
+Location: Maharashtra
+----------------------------

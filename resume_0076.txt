@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0076
+Name: Kanav Dutta
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- Flask
+- C++
+- Data Analysis
+- Python
+- Git
+- AWS
+- Java
+- SQL
+
+Experience:
+4 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 1
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0001
+Name: Neelofar Bahri
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- Git
+- SQL
+- JavaScript
+- Machine Learning
+- AWS
+
+Experience:
+0 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 1
+Internship: Yes
+Location: Bihar
+----------------------------

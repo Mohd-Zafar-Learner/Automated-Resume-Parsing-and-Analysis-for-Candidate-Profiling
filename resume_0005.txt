@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0005
+Name: Raghav Sura
+Education: M.Tech
+Domain: Web Development
+
+Skills:
+- React
+- AWS
+- Data Analysis
+- SQL
+- HTML
+- JavaScript
+- Java
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 5
+Internship: No
+Location: Delhi
+----------------------------

@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0075
+Name: Aaryahi Tiwari
+Education: MCA
+Domain: Data Science
+
+Skills:
+- C++
+- HTML
+- Data Analysis
+- AWS
+- Linux
+- Machine Learning
+- Django
+
+Experience:
+4 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 6
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0031
+Name: Faiyaz Ramesh
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- Python
+- Java
+- SQL
+- JavaScript
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 2
+Internship: No
+Location: Maharashtra
+----------------------------

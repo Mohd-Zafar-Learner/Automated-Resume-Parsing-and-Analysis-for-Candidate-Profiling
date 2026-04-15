@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0067
+Name: Stuvan Guha
+Education: M.Tech
+Domain: AI/ML
+
+Skills:
+- HTML
+- Flask
+- Git
+- Linux
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 6
+Internship: No
+Location: Tamil Nadu
+----------------------------

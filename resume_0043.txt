@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0043
+Name: Navya Sridhar
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- Git
+- SQL
+- C++
+- Django
+- CSS
+- JavaScript
+- Machine Learning
+- Python
+
+Experience:
+3 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 6
+Internship: Yes
+Location: Madhya Pradesh
+----------------------------

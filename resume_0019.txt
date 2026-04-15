@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0019
+Name: Hunar Sastry
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- CSS
+- Python
+- Java
+- Git
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 5
+Internship: No
+Location: Gujarat
+----------------------------

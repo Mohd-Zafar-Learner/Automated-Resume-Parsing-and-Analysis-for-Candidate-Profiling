@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0017
+Name: Farhan Guha
+Education: MCA
+Domain: Data Science
+
+Skills:
+- React
+- C++
+- AWS
+- HTML
+- Python
+- CSS
+- Java
+- Machine Learning
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 1
+Internship: Yes
+Location: Madhya Pradesh
+----------------------------

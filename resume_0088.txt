@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0088
+Name: Dhanuk Baral
+Education: B.Tech CSE
+Domain: Software Engineering
+
+Skills:
+- C++
+- Python
+- Data Analysis
+- React
+- Machine Learning
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 5
+Internship: Yes
+Location: Rajasthan
+----------------------------

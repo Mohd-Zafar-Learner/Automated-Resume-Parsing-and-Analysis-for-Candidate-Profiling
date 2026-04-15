@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0062
+Name: Jivika Basak
+Education: MCA
+Domain: Data Science
+
+Skills:
+- Data Analysis
+- HTML
+- Java
+- React
+- AWS
+
+Experience:
+5 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 6
+Internship: No
+Location: Punjab
+----------------------------

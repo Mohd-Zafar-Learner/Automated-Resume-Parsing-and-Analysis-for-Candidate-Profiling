@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0063
+Name: Pari Walia
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- Machine Learning
+- SQL
+- Git
+- Python
+
+Experience:
+2 Years
+
+Certifications:
+None
+
+Projects Completed: 6
+Internship: Yes
+Location: Gujarat
+----------------------------

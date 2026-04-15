@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0066
+Name: Emir Wagle
+Education: BCA
+Domain: Software Engineering
+
+Skills:
+- Python
+- HTML
+- C++
+- CSS
+- React
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 4
+Internship: Yes
+Location: West Bengal
+----------------------------

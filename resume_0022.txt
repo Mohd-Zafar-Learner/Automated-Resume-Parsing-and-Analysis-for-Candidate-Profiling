@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0022
+Name: Nayantara Batra
+Education: M.Tech
+Domain: Data Science
+
+Skills:
+- Django
+- Flask
+- SQL
+- React
+- Git
+- Java
+
+Experience:
+2 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 4
+Internship: No
+Location: Tamil Nadu
+----------------------------

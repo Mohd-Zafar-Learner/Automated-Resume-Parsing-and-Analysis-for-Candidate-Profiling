@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0083
+Name: Romil Mander
+Education: M.Tech
+Domain: Data Science
+
+Skills:
+- Git
+- Linux
+- Machine Learning
+- React
+- HTML
+
+Experience:
+5 Years
+
+Certifications:
+None
+
+Projects Completed: 1
+Internship: No
+Location: Gujarat
+----------------------------

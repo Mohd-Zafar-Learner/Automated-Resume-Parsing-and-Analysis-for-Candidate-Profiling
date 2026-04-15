@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0065
+Name: Azad Bose
+Education: B.Tech CSE
+Domain: AI/ML
+
+Skills:
+- Git
+- SQL
+- HTML
+- Flask
+- Machine Learning
+- Data Analysis
+
+Experience:
+5 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 5
+Internship: No
+Location: Maharashtra
+----------------------------

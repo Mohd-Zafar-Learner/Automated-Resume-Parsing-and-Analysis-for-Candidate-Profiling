@@ -1,0 +1,1001 @@
+Resume_ID,Candidate_Name,Education,Domain,Skills,Skills_Count,Experience_Years,Experience_Level,Certifications,Projects_Completed,Internship,Location
+R0001,Neelofar Bahri,BCA,Software Engineering,"Git, SQL, JavaScript, Machine Learning, AWS",5,0,Fresher,Cisco CCNA,1,Yes,Bihar
+R0002,Abram Sibal,B.Tech CSE,Data Science,"Java, Linux, JavaScript, Flask, SQL, HTML, AWS, Data Analysis",8,2,1–3 Years,AWS Certified,1,Yes,West Bengal
+R0003,Indrans Hans,B.Sc IT,AI/ML,"Machine Learning, Python, Django, C++",4,5,3+ Years,Cisco CCNA,5,Yes,Karnataka
+R0004,Mehul Varty,M.Tech,Software Engineering,"Flask, HTML, AWS, Data Analysis, Python, C++, CSS",7,3,1–3 Years,None,6,No,Uttar Pradesh
+R0005,Raghav Sura,M.Tech,Web Development,"React, AWS, Data Analysis, SQL, HTML, JavaScript, Java",7,1,1–3 Years,Cisco CCNA,5,No,Delhi
+R0006,Mannat Kar,M.Tech,Software Engineering,"Django, Flask, Git, AWS, JavaScript",5,2,1–3 Years,Google Data Analytics,1,No,Uttar Pradesh
+R0007,Vidur Kurian,BCA,Data Science,"C++, AWS, React, HTML, Linux",5,2,1–3 Years,IBM AI Certificate,4,Yes,Bihar
+R0008,Kaira Chandran,M.Tech,Data Science,"Python, Flask, C++, Machine Learning",4,4,3+ Years,Cisco CCNA,2,Yes,Telangana
+R0009,Mahika Bail,B.Tech CSE,Cybersecurity,"Machine Learning, HTML, Data Analysis, CSS, SQL, Git, AWS, Python",8,4,3+ Years,None,2,No,Punjab
+R0010,Vritika Jha,MCA,Software Engineering,"CSS, Machine Learning, Java, Django, Git, Python, C++, SQL",8,3,1–3 Years,None,2,No,Bihar
+R0011,Nehmat Jha,B.Sc IT,AI/ML,"SQL, Java, Data Analysis, Machine Learning, Git, HTML, Python, Linux",8,3,1–3 Years,Google Data Analytics,2,Yes,Punjab
+R0012,Mannat Kala,M.Tech,Data Science,"Flask, Django, AWS, React, Git, JavaScript, SQL, CSS",8,1,1–3 Years,Google Data Analytics,6,No,West Bengal
+R0013,Madhup Chada,B.Sc IT,Web Development,"React, AWS, CSS, Java, Flask, Linux, C++, Django",8,5,3+ Years,Google Data Analytics,4,Yes,Bihar
+R0014,Divij Samra,B.Sc IT,Cybersecurity,"Django, React, SQL, HTML, JavaScript",5,1,1–3 Years,AWS Certified,6,No,Maharashtra
+R0015,Riya Chander,M.Tech,Cybersecurity,"SQL, Java, React, CSS, Django, Linux",6,3,1–3 Years,None,4,Yes,Uttar Pradesh
+R0016,Seher Wadhwa,MCA,Software Engineering,"Java, SQL, Linux, CSS, JavaScript, Flask, Machine Learning, AWS",8,4,3+ Years,AWS Certified,6,Yes,West Bengal
+R0017,Farhan Guha,MCA,Data Science,"React, C++, AWS, HTML, Python, CSS, Java, Machine Learning",8,1,1–3 Years,Google Data Analytics,1,Yes,Madhya Pradesh
+R0018,Misha Kapur,B.Tech CSE,Data Science,"JavaScript, HTML, Git, React, Data Analysis, SQL, Flask",7,2,1–3 Years,None,4,Yes,Bihar
+R0019,Hunar Sastry,BCA,Software Engineering,"CSS, Python, Java, Git",4,1,1–3 Years,Cisco CCNA,5,No,Gujarat
+R0020,Arhaan Behl,BCA,Software Engineering,"CSS, Java, Machine Learning, JavaScript, Linux, Data Analysis",6,1,1–3 Years,AWS Certified,2,No,Delhi
+R0021,Purab Dora,B.Sc IT,AI/ML,"HTML, Git, Python, JavaScript, Java, React, Flask, Django",8,1,1–3 Years,AWS Certified,1,Yes,Punjab
+R0022,Nayantara Batra,M.Tech,Data Science,"Django, Flask, SQL, React, Git, Java",6,2,1–3 Years,Cisco CCNA,4,No,Tamil Nadu
+R0023,Kanav Apte,B.Sc IT,Web Development,"C++, JavaScript, Machine Learning, Data Analysis",4,3,1–3 Years,IBM AI Certificate,5,No,Uttar Pradesh
+R0024,Nayantara Bandi,M.Tech,Cybersecurity,"Python, Linux, Data Analysis, HTML, CSS, AWS, SQL",7,2,1–3 Years,IBM AI Certificate,3,Yes,Rajasthan
+R0025,Alisha Shukla,BCA,Web Development,"Machine Learning, Python, Flask, AWS, React, Java, C++",7,4,3+ Years,Cisco CCNA,2,Yes,Gujarat
+R0026,Vidur Dasgupta,B.Sc IT,Web Development,"Data Analysis, CSS, JavaScript, React, Machine Learning, AWS, HTML",7,1,1–3 Years,AWS Certified,3,No,Delhi
+R0027,Himmat Bumb,M.Tech,Data Science,"HTML, Java, C++, Data Analysis, Flask, SQL",6,0,Fresher,AWS Certified,6,Yes,Tamil Nadu
+R0028,Hansh Kulkarni,B.Tech CSE,Data Science,"Linux, Flask, Java, React",4,1,1–3 Years,Google Data Analytics,6,Yes,Punjab
+R0029,Sana Doshi,BCA,Data Science,"C++, AWS, CSS, JavaScript, Linux",5,0,Fresher,IBM AI Certificate,2,Yes,West Bengal
+R0030,Anvi Dalal,MCA,Web Development,"React, Machine Learning, C++, Java, Git, Data Analysis, HTML",7,2,1–3 Years,Google Data Analytics,3,Yes,Bihar
+R0031,Faiyaz Ramesh,BCA,Software Engineering,"Python, Java, SQL, JavaScript",4,1,1–3 Years,Google Data Analytics,2,No,Maharashtra
+R0032,Aarav Krishnan,BCA,Cybersecurity,"Django, JavaScript, C++, AWS, Python, Java, CSS, SQL",8,1,1–3 Years,Cisco CCNA,2,No,Gujarat
+R0033,Armaan Srinivas,BCA,Data Science,"Django, SQL, Java, React",4,0,Fresher,None,4,Yes,Punjab
+R0034,Tarini Agate,BCA,Data Science,"SQL, Django, HTML, JavaScript",4,0,Fresher,Google Data Analytics,3,Yes,Uttar Pradesh
+R0035,Mahika Mall,B.Tech CSE,AI/ML,"React, JavaScript, C++, AWS, CSS, Linux, Django, Flask",8,5,3+ Years,Google Data Analytics,5,Yes,Telangana
+R0036,Amira Mangat,M.Tech,Cybersecurity,"Git, JavaScript, SQL, CSS, Django",5,5,3+ Years,AWS Certified,5,Yes,Tamil Nadu
+R0037,Charvi Rana,M.Tech,Cybersecurity,"AWS, HTML, Java, JavaScript, CSS",5,3,1–3 Years,None,6,Yes,Tamil Nadu
+R0038,Reyansh Brahmbhatt,MCA,Web Development,"JavaScript, Data Analysis, Git, Machine Learning",4,1,1–3 Years,AWS Certified,2,Yes,Delhi
+R0039,Renee Kaur,BCA,Web Development,"Python, Django, React, JavaScript, C++, CSS",6,4,3+ Years,None,5,No,Maharashtra
+R0040,Madhav Dalal,MCA,AI/ML,"Python, Java, C++, Data Analysis, Flask, CSS, AWS, Linux",8,5,3+ Years,IBM AI Certificate,1,Yes,Karnataka
+R0041,Eva Bhatnagar,B.Sc IT,Software Engineering,"Linux, JavaScript, Machine Learning, Python",4,1,1–3 Years,Google Data Analytics,3,Yes,Gujarat
+R0042,Gokul Agate,B.Tech CSE,Cybersecurity,"AWS, Java, C++, Data Analysis, Django, React, Git",7,1,1–3 Years,AWS Certified,1,Yes,Delhi
+R0043,Navya Sridhar,B.Sc IT,Web Development,"Git, SQL, C++, Django, CSS, JavaScript, Machine Learning, Python",8,3,1–3 Years,Google Data Analytics,6,Yes,Madhya Pradesh
+R0044,Rania Dhillon,B.Tech CSE,Web Development,"Flask, AWS, Data Analysis, Linux, CSS, Machine Learning",6,1,1–3 Years,None,2,Yes,Uttar Pradesh
+R0045,Shanaya Ramesh,MCA,Data Science,"React, JavaScript, Django, Flask, Java, Machine Learning, CSS",7,1,1–3 Years,None,1,No,Delhi
+R0046,Zaina Solanki,MCA,Cybersecurity,"JavaScript, Python, AWS, Java, C++, SQL, React, Linux",8,1,1–3 Years,Cisco CCNA,2,No,Maharashtra
+R0047,Anika Hayer,MCA,AI/ML,"HTML, Python, C++, Linux, SQL, Machine Learning",6,3,1–3 Years,AWS Certified,2,No,Bihar
+R0048,Sana Bala,BCA,AI/ML,"Django, C++, React, CSS, Flask, JavaScript, SQL",7,4,3+ Years,Google Data Analytics,1,Yes,Rajasthan
+R0049,Alia Lalla,MCA,Data Science,"Django, C++, Flask, Python, Git",5,4,3+ Years,None,3,Yes,Maharashtra
+R0050,Hazel Kulkarni,MCA,Web Development,"Git, JavaScript, Linux, Data Analysis, Django, Flask, CSS, SQL",8,1,1–3 Years,IBM AI Certificate,4,Yes,Bihar
+R0051,Shamik Ray,BCA,Software Engineering,"React, Flask, SQL, Linux, Machine Learning",5,5,3+ Years,Google Data Analytics,2,Yes,Tamil Nadu
+R0052,Shray Doctor,B.Sc IT,AI/ML,"React, AWS, SQL, Machine Learning",4,1,1–3 Years,Google Data Analytics,4,No,West Bengal
+R0053,Damini Dutta,MCA,Web Development,"React, CSS, Machine Learning, Java, Git, JavaScript, Data Analysis, C++",8,2,1–3 Years,IBM AI Certificate,2,Yes,Telangana
+R0054,Krish Anand,B.Tech CSE,Software Engineering,"Git, JavaScript, SQL, React, Django, Python, HTML",7,3,1–3 Years,IBM AI Certificate,1,Yes,Punjab
+R0055,Romil Bhargava,BCA,Data Science,"React, HTML, Python, JavaScript, Git, Data Analysis, Java",7,4,3+ Years,Google Data Analytics,3,No,Rajasthan
+R0056,Nishith Dhawan,B.Tech CSE,Web Development,"Django, Data Analysis, Git, SQL, AWS, React",6,5,3+ Years,Google Data Analytics,3,Yes,Bihar
+R0057,Diya Gade,B.Sc IT,Data Science,"C++, Data Analysis, Linux, Django, CSS",5,3,1–3 Years,Cisco CCNA,6,Yes,Telangana
+R0058,Vidur Subramaniam,B.Sc IT,Cybersecurity,"Machine Learning, Python, Django, JavaScript, Git",5,1,1–3 Years,None,3,Yes,Uttar Pradesh
+R0059,Rhea Divan,BCA,AI/ML,"Machine Learning, HTML, Git, Data Analysis, JavaScript, SQL",6,5,3+ Years,Cisco CCNA,2,No,Punjab
+R0060,Advik Issac,M.Tech,Web Development,"HTML, CSS, Git, Machine Learning",4,2,1–3 Years,None,1,Yes,Karnataka
+R0061,Advika Bakshi,B.Tech CSE,Data Science,"CSS, Data Analysis, HTML, SQL, Java",5,0,Fresher,IBM AI Certificate,5,Yes,Punjab
+R0062,Jivika Basak,MCA,Data Science,"Data Analysis, HTML, Java, React, AWS",5,5,3+ Years,Cisco CCNA,6,No,Punjab
+R0063,Pari Walia,BCA,Software Engineering,"Machine Learning, SQL, Git, Python",4,2,1–3 Years,None,6,Yes,Gujarat
+R0064,Jivin Dyal,M.Tech,Web Development,"Django, Git, SQL, C++, Machine Learning, CSS",6,4,3+ Years,IBM AI Certificate,1,No,Rajasthan
+R0065,Azad Bose,B.Tech CSE,AI/ML,"Git, SQL, HTML, Flask, Machine Learning, Data Analysis",6,5,3+ Years,AWS Certified,5,No,Maharashtra
+R0066,Emir Wagle,BCA,Software Engineering,"Python, HTML, C++, CSS, React",5,1,1–3 Years,Cisco CCNA,4,Yes,West Bengal
+R0067,Stuvan Guha,M.Tech,AI/ML,"HTML, Flask, Git, Linux",4,1,1–3 Years,Cisco CCNA,6,No,Tamil Nadu
+R0068,Alisha Bhatia,MCA,AI/ML,"Java, Machine Learning, Data Analysis, HTML, C++, Django",6,2,1–3 Years,Google Data Analytics,3,No,Tamil Nadu
+R0069,Biju Walla,B.Tech CSE,Software Engineering,"Python, React, Django, SQL",4,4,3+ Years,IBM AI Certificate,3,No,Gujarat
+R0070,Elakshi Jhaveri,MCA,Web Development,"React, CSS, JavaScript, AWS, SQL, C++, Machine Learning",7,4,3+ Years,None,5,Yes,Rajasthan
+R0071,Jayesh Shankar,B.Tech CSE,Data Science,"React, Django, Git, JavaScript, Java, CSS",6,0,Fresher,AWS Certified,3,Yes,Punjab
+R0072,Heer Rattan,B.Sc IT,Web Development,"Data Analysis, HTML, Linux, React, JavaScript, SQL, AWS, Git",8,2,1–3 Years,Google Data Analytics,6,Yes,Bihar
+R0073,Armaan Sem,MCA,Data Science,"Django, SQL, CSS, React",4,0,Fresher,IBM AI Certificate,1,Yes,Madhya Pradesh
+R0074,Stuvan Srinivasan,B.Sc IT,Software Engineering,"AWS, Python, HTML, SQL, C++, Machine Learning",6,0,Fresher,IBM AI Certificate,5,Yes,Bihar
+R0075,Aaryahi Tiwari,MCA,Data Science,"C++, HTML, Data Analysis, AWS, Linux, Machine Learning, Django",7,4,3+ Years,AWS Certified,6,Yes,Uttar Pradesh
+R0076,Kanav Dutta,B.Tech CSE,Data Science,"Flask, C++, Data Analysis, Python, Git, AWS, Java, SQL",8,4,3+ Years,AWS Certified,1,Yes,Uttar Pradesh
+R0077,Shamik Zacharia,MCA,Cybersecurity,"AWS, Git, React, Data Analysis",4,0,Fresher,AWS Certified,2,No,Madhya Pradesh
+R0078,Yasmin Suresh,M.Tech,Cybersecurity,"Machine Learning, React, C++, Git, JavaScript, Linux",6,1,1–3 Years,None,6,Yes,Punjab
+R0079,Kanav Kadakia,MCA,Software Engineering,"Django, CSS, AWS, Java",4,3,1–3 Years,AWS Certified,1,No,Gujarat
+R0080,Sara Gala,B.Sc IT,Web Development,"AWS, Flask, React, CSS",4,4,3+ Years,None,3,No,Gujarat
+R0081,Pihu Master,MCA,Cybersecurity,"C++, JavaScript, Data Analysis, Java, HTML",5,4,3+ Years,AWS Certified,3,No,Karnataka
+R0082,Suhana Choudhary,MCA,Web Development,"SQL, Django, C++, JavaScript, Data Analysis, HTML, Java",7,5,3+ Years,IBM AI Certificate,5,Yes,Uttar Pradesh
+R0083,Romil Mander,M.Tech,Data Science,"Git, Linux, Machine Learning, React, HTML",5,5,3+ Years,None,1,No,Gujarat
+R0084,Ayesha Dhawan,B.Sc IT,AI/ML,"Python, Linux, Django, HTML, CSS, JavaScript, C++, AWS",8,0,Fresher,Google Data Analytics,6,Yes,Maharashtra
+R0085,Manjari Bedi,BCA,Data Science,"Django, Java, HTML, JavaScript, Git",5,2,1–3 Years,Google Data Analytics,5,Yes,Delhi
+R0086,Darshit Johal,M.Tech,Cybersecurity,"Python, C++, Django, SQL, AWS, Machine Learning, Linux",7,3,1–3 Years,Google Data Analytics,2,No,Madhya Pradesh
+R0087,Adira Shankar,M.Tech,Web Development,"Data Analysis, Git, Java, Machine Learning, Django, AWS",6,4,3+ Years,Cisco CCNA,5,No,Bihar
+R0088,Dhanuk Baral,B.Tech CSE,Software Engineering,"C++, Python, Data Analysis, React, Machine Learning",5,1,1–3 Years,AWS Certified,5,Yes,Rajasthan
+R0089,Indrajit Aurora,B.Tech CSE,Cybersecurity,"Data Analysis, SQL, React, Flask, CSS, JavaScript",6,1,1–3 Years,Cisco CCNA,5,Yes,Punjab
+R0090,Ojas Kota,MCA,Software Engineering,"Java, JavaScript, Flask, Data Analysis, Django, CSS, AWS, HTML",8,2,1–3 Years,Cisco CCNA,4,No,Uttar Pradesh
+R0091,Pari Dube,BCA,Web Development,"React, Flask, Python, Git, C++",5,5,3+ Years,IBM AI Certificate,3,Yes,Maharashtra
+R0092,Zara Saini,MCA,Software Engineering,"HTML, SQL, Flask, C++, Data Analysis",5,2,1–3 Years,Cisco CCNA,3,Yes,West Bengal
+R0093,Aarna Shroff,BCA,Web Development,"Django, Linux, Git, CSS, C++, JavaScript",6,1,1–3 Years,None,6,No,Maharashtra
+R0094,Jivika Goyal,MCA,Web Development,"SQL, JavaScript, Flask, Machine Learning, Linux, React, Data Analysis, HTML",8,4,3+ Years,AWS Certified,2,Yes,Gujarat
+R0095,Eshani Balan,MCA,Software Engineering,"React, C++, Machine Learning, CSS, Flask, Java, JavaScript, HTML",8,0,Fresher,None,6,Yes,Uttar Pradesh
+R0096,Jivika Kakar,BCA,Web Development,"HTML, Java, Flask, Machine Learning, SQL, Django",6,1,1–3 Years,None,1,No,Tamil Nadu
+R0097,Ishita Bhatia,BCA,Data Science,"SQL, Linux, Git, Django, Machine Learning, CSS, JavaScript",7,2,1–3 Years,Cisco CCNA,4,Yes,Telangana
+R0098,Jayant Thaker,BCA,Web Development,"CSS, Linux, Java, HTML, Python, Data Analysis",6,0,Fresher,AWS Certified,3,No,Karnataka
+R0099,Samiha Bali,B.Sc IT,Software Engineering,"C++, Java, Flask, Python, Git",5,5,3+ Years,Cisco CCNA,4,Yes,Karnataka
+R0100,Dhanush Bath,BCA,Cybersecurity,"Flask, C++, Data Analysis, Django",4,5,3+ Years,IBM AI Certificate,6,Yes,Telangana
+R0101,Heer Yogi,B.Sc IT,Cybersecurity,"SQL, Python, AWS, C++, Machine Learning, React, HTML, JavaScript",8,1,1–3 Years,Cisco CCNA,4,No,Tamil Nadu
+R0102,Eva Rao,M.Tech,Web Development,"Flask, JavaScript, Linux, Data Analysis, Java, AWS",6,1,1–3 Years,Google Data Analytics,4,No,Tamil Nadu
+R0103,Sara Khurana,B.Tech CSE,Software Engineering,"Python, Django, CSS, Machine Learning, Data Analysis",5,2,1–3 Years,Cisco CCNA,5,No,Tamil Nadu
+R0104,Anay Gara,B.Sc IT,Data Science,"AWS, Flask, React, Linux",4,3,1–3 Years,IBM AI Certificate,3,Yes,Uttar Pradesh
+R0105,Charvi Bhattacharyya,B.Sc IT,Data Science,"JavaScript, Linux, Java, Flask",4,1,1–3 Years,Google Data Analytics,6,Yes,Madhya Pradesh
+R0106,Drishya Manne,BCA,AI/ML,"Python, Machine Learning, Linux, JavaScript",4,3,1–3 Years,Google Data Analytics,1,Yes,Punjab
+R0107,Tushar Karan,B.Sc IT,Web Development,"Flask, Linux, Data Analysis, Python, Django, C++, JavaScript",7,5,3+ Years,Cisco CCNA,3,Yes,West Bengal
+R0108,Shalv Bhatnagar,B.Tech CSE,Cybersecurity,"Linux, Python, C++, Git, AWS",5,5,3+ Years,AWS Certified,4,No,Tamil Nadu
+R0109,Trisha Sheth,B.Sc IT,Web Development,"React, CSS, C++, Data Analysis, JavaScript",5,3,1–3 Years,Cisco CCNA,5,Yes,Tamil Nadu
+R0110,Yasmin Shah,MCA,AI/ML,"React, Java, JavaScript, Data Analysis",4,0,Fresher,AWS Certified,4,Yes,Uttar Pradesh
+R0111,Anika Magar,BCA,Data Science,"Data Analysis, Django, Python, C++, JavaScript, AWS, React",7,5,3+ Years,Cisco CCNA,5,Yes,Tamil Nadu
+R0112,Kanav Gokhale,B.Tech CSE,Software Engineering,"Git, Machine Learning, Linux, JavaScript, SQL, C++, Flask, CSS",8,4,3+ Years,Google Data Analytics,1,No,Rajasthan
+R0113,Alia Contractor,B.Tech CSE,Software Engineering,"AWS, JavaScript, CSS, Python",4,3,1–3 Years,AWS Certified,2,No,Punjab
+R0114,Dhruv Bir,BCA,Software Engineering,"AWS, Data Analysis, CSS, Machine Learning, SQL, Git, Linux, C++",8,4,3+ Years,None,2,Yes,West Bengal
+R0115,Ivana Cheema,B.Tech CSE,AI/ML,"C++, Data Analysis, Machine Learning, Django, Git, AWS, React, HTML",8,4,3+ Years,IBM AI Certificate,4,Yes,Uttar Pradesh
+R0116,Shaan Dara,M.Tech,Web Development,"Git, Data Analysis, Django, AWS, SQL, HTML, CSS",7,4,3+ Years,IBM AI Certificate,4,Yes,Rajasthan
+R0117,Nakul Kala,M.Tech,AI/ML,"Git, HTML, Java, Machine Learning",4,0,Fresher,Google Data Analytics,1,No,Gujarat
+R0118,Riya Savant,M.Tech,AI/ML,"AWS, Java, C++, React, Flask, HTML, Data Analysis, JavaScript",8,4,3+ Years,None,5,No,Telangana
+R0119,Akarsh Raju,M.Tech,Cybersecurity,"C++, Machine Learning, JavaScript, SQL, HTML, Data Analysis, Flask, Linux",8,5,3+ Years,AWS Certified,3,Yes,Gujarat
+R0120,Faiyaz Madan,MCA,Software Engineering,"JavaScript, AWS, HTML, CSS, Django, C++, Java, React",8,2,1–3 Years,Cisco CCNA,4,Yes,Bihar
+R0121,Elakshi Kaur,B.Sc IT,AI/ML,"Flask, SQL, C++, Data Analysis, Git, Django, React",7,5,3+ Years,Cisco CCNA,2,Yes,Telangana
+R0122,Adira Mallick,MCA,Cybersecurity,"SQL, Machine Learning, Django, Python, HTML, CSS, Flask",7,5,3+ Years,None,4,No,Delhi
+R0123,Ishita Goswami,B.Tech CSE,Software Engineering,"React, JavaScript, AWS, Flask, SQL",5,5,3+ Years,Google Data Analytics,3,No,Madhya Pradesh
+R0124,Keya Bala,BCA,Web Development,"Python, AWS, CSS, React, Machine Learning, Java",6,3,1–3 Years,Google Data Analytics,6,Yes,Bihar
+R0125,Mannat Sule,B.Sc IT,Cybersecurity,"JavaScript, HTML, AWS, Git, Data Analysis, React",6,2,1–3 Years,AWS Certified,4,Yes,Tamil Nadu
+R0126,Vritika Bhatnagar,M.Tech,Data Science,"Java, Git, Django, Machine Learning",4,2,1–3 Years,AWS Certified,5,No,Delhi
+R0127,Himmat Lala,BCA,Software Engineering,"SQL, Java, React, Python, Machine Learning, HTML, Linux, C++",8,0,Fresher,Google Data Analytics,5,Yes,Gujarat
+R0128,Siya Raval,B.Sc IT,AI/ML,"Django, Git, Data Analysis, React",4,4,3+ Years,AWS Certified,1,Yes,Punjab
+R0129,Myra Lata,B.Sc IT,Cybersecurity,"Data Analysis, Python, Django, Linux, Flask, CSS, AWS",7,3,1–3 Years,Google Data Analytics,1,Yes,Tamil Nadu
+R0130,Nitara Kadakia,B.Sc IT,Cybersecurity,"Data Analysis, CSS, AWS, Machine Learning",4,3,1–3 Years,Google Data Analytics,4,Yes,Bihar
+R0131,Kavya Desai,M.Tech,Web Development,"React, AWS, SQL, Git, C++",5,2,1–3 Years,IBM AI Certificate,2,No,West Bengal
+R0132,Rati Garde,BCA,Cybersecurity,"Flask, SQL, Python, HTML, Data Analysis, AWS, CSS, Linux",8,5,3+ Years,IBM AI Certificate,3,No,Gujarat
+R0133,Indrajit Basu,M.Tech,Software Engineering,"C++, Flask, Git, AWS, HTML, Java, Linux, Data Analysis",8,3,1–3 Years,AWS Certified,3,No,Uttar Pradesh
+R0134,Sana Bali,BCA,Web Development,"Python, JavaScript, CSS, React, HTML, C++",6,3,1–3 Years,IBM AI Certificate,1,Yes,Telangana
+R0135,Prisha Soni,B.Sc IT,Software Engineering,"Linux, CSS, JavaScript, Java, Git, Flask",6,2,1–3 Years,Google Data Analytics,6,No,Madhya Pradesh
+R0136,Sara Lad,B.Tech CSE,Data Science,"C++, SQL, React, JavaScript",4,5,3+ Years,None,6,Yes,West Bengal
+R0137,Arhaan Gola,B.Tech CSE,Data Science,"Linux, Data Analysis, AWS, JavaScript",4,0,Fresher,AWS Certified,4,No,Tamil Nadu
+R0138,Reyansh Dasgupta,M.Tech,Web Development,"Flask, Data Analysis, Linux, Git, Java",5,5,3+ Years,IBM AI Certificate,1,No,Gujarat
+R0139,Jayan Dhaliwal,B.Sc IT,Cybersecurity,"C++, Java, React, CSS",4,4,3+ Years,None,1,Yes,West Bengal
+R0140,Gokul Kakar,B.Sc IT,Software Engineering,"CSS, Data Analysis, Machine Learning, JavaScript, Git, Java, React, HTML",8,2,1–3 Years,Cisco CCNA,1,No,Uttar Pradesh
+R0141,Saira Shanker,M.Tech,Data Science,"SQL, Data Analysis, Django, JavaScript, React, C++, AWS",7,3,1–3 Years,IBM AI Certificate,6,Yes,Delhi
+R0142,Aaina Doctor,B.Tech CSE,Software Engineering,"AWS, Django, Linux, Python",4,3,1–3 Years,None,2,Yes,Uttar Pradesh
+R0143,Stuvan Kapur,M.Tech,Software Engineering,"Java, Linux, Flask, AWS, JavaScript",5,4,3+ Years,Cisco CCNA,4,Yes,Rajasthan
+R0144,Armaan Baral,B.Tech CSE,Cybersecurity,"HTML, Django, JavaScript, Git",4,3,1–3 Years,None,6,No,Telangana
+R0145,Divit Chandran,B.Sc IT,AI/ML,"AWS, Java, HTML, Python, Django, Flask",6,4,3+ Years,IBM AI Certificate,4,No,Maharashtra
+R0146,Abram Ahluwalia,BCA,Software Engineering,"C++, Linux, Python, Java, AWS, HTML",6,4,3+ Years,IBM AI Certificate,1,No,Madhya Pradesh
+R0147,Tanya Walia,BCA,Software Engineering,"Machine Learning, Linux, JavaScript, HTML, React, Flask",6,3,1–3 Years,None,3,No,Punjab
+R0148,Mannat Soni,MCA,Data Science,"Data Analysis, Python, CSS, AWS, Java, React",6,1,1–3 Years,Google Data Analytics,1,Yes,Telangana
+R0149,Misha Kalita,MCA,Data Science,"Django, JavaScript, Data Analysis, Machine Learning, SQL, HTML, AWS",7,5,3+ Years,Google Data Analytics,3,No,West Bengal
+R0150,Ela Rao,B.Sc IT,AI/ML,"Linux, Django, Data Analysis, SQL",4,2,1–3 Years,AWS Certified,4,Yes,Uttar Pradesh
+R0151,Zara Rege,B.Tech CSE,Cybersecurity,"C++, SQL, Data Analysis, Python",4,3,1–3 Years,AWS Certified,5,No,Telangana
+R0152,Neelofar Sastry,BCA,Data Science,"Git, Flask, Python, Machine Learning, AWS, HTML, C++, SQL",8,4,3+ Years,IBM AI Certificate,4,Yes,Maharashtra
+R0153,Badal Ranganathan,BCA,Software Engineering,"Flask, HTML, AWS, Django, C++, SQL",6,4,3+ Years,AWS Certified,2,Yes,Tamil Nadu
+R0154,Aarav Raju,M.Tech,Web Development,"JavaScript, Flask, HTML, Java",4,2,1–3 Years,None,6,No,Maharashtra
+R0155,Divij Bhatnagar,B.Sc IT,AI/ML,"JavaScript, Python, AWS, Data Analysis, C++, Git, Java, Django",8,4,3+ Years,IBM AI Certificate,4,Yes,Telangana
+R0156,Miraan Dhaliwal,B.Sc IT,AI/ML,"HTML, CSS, Java, Git",4,0,Fresher,Cisco CCNA,4,Yes,Karnataka
+R0157,Madhup Dasgupta,B.Tech CSE,Software Engineering,"Django, Python, SQL, Machine Learning, React, JavaScript, HTML, Flask",8,4,3+ Years,Cisco CCNA,6,No,Tamil Nadu
+R0158,Vivaan Upadhyay,M.Tech,Software Engineering,"Git, Machine Learning, JavaScript, Java, Linux, HTML",6,1,1–3 Years,Cisco CCNA,1,No,Maharashtra
+R0159,Keya Solanki,MCA,Cybersecurity,"Linux, SQL, Flask, Machine Learning",4,5,3+ Years,AWS Certified,4,No,Telangana
+R0160,Bhamini Batra,B.Sc IT,Data Science,"Data Analysis, AWS, Python, CSS, JavaScript",5,2,1–3 Years,None,5,No,Punjab
+R0161,Riaan Sheth,B.Sc IT,Web Development,"Flask, Linux, React, CSS",4,2,1–3 Years,None,3,No,Delhi
+R0162,Arhaan Khurana,BCA,AI/ML,"JavaScript, Django, Flask, Java, SQL",5,5,3+ Years,AWS Certified,5,Yes,Punjab
+R0163,Vanya Dhaliwal,B.Tech CSE,Web Development,"SQL, Django, CSS, C++",4,0,Fresher,None,6,No,Uttar Pradesh
+R0164,Adah Chaudry,BCA,Web Development,"Python, AWS, CSS, C++, Machine Learning",5,5,3+ Years,Cisco CCNA,1,No,Bihar
+R0165,Rohan Dora,MCA,Web Development,"C++, Git, Machine Learning, React",4,1,1–3 Years,Cisco CCNA,6,Yes,Gujarat
+R0166,Zaina Banik,MCA,Cybersecurity,"Flask, Python, SQL, Git, React, CSS",6,2,1–3 Years,Cisco CCNA,1,Yes,Maharashtra
+R0167,Saksham Balay,MCA,Cybersecurity,"Django, SQL, HTML, React, Machine Learning, C++, Git, Linux",8,2,1–3 Years,IBM AI Certificate,3,Yes,Bihar
+R0168,Biju Basu,M.Tech,Software Engineering,"Machine Learning, JavaScript, C++, Django, SQL, React, CSS",7,3,1–3 Years,IBM AI Certificate,5,Yes,Tamil Nadu
+R0169,Aayush Samra,M.Tech,Web Development,"Linux, Django, Python, Machine Learning, AWS, C++",6,0,Fresher,Google Data Analytics,1,No,Rajasthan
+R0170,Akarsh Biswas,M.Tech,AI/ML,"JavaScript, C++, HTML, Python, React, SQL",6,2,1–3 Years,Cisco CCNA,6,Yes,Uttar Pradesh
+R0171,Madhup Singh,B.Sc IT,AI/ML,"React, HTML, SQL, CSS, Linux, JavaScript, Data Analysis",7,1,1–3 Years,Cisco CCNA,1,Yes,Delhi
+R0172,Alia Chanda,M.Tech,AI/ML,"Git, Django, HTML, JavaScript, Flask",5,5,3+ Years,Google Data Analytics,2,Yes,Delhi
+R0173,Purab Kale,M.Tech,AI/ML,"JavaScript, AWS, Machine Learning, Django, Git, Flask, Data Analysis, HTML",8,2,1–3 Years,IBM AI Certificate,3,Yes,Delhi
+R0174,Neysa Dewan,M.Tech,Software Engineering,"Data Analysis, Python, Linux, Django",4,2,1–3 Years,AWS Certified,6,Yes,Karnataka
+R0175,Nakul Bhardwaj,B.Tech CSE,AI/ML,"Git, SQL, React, Java",4,5,3+ Years,IBM AI Certificate,4,No,Delhi
+R0176,Neelofar Chokshi,B.Sc IT,Software Engineering,"Machine Learning, Django, CSS, Python, Flask, React",6,2,1–3 Years,None,3,No,Karnataka
+R0177,Kiara Dara,B.Tech CSE,Cybersecurity,"Flask, Linux, JavaScript, Java",4,1,1–3 Years,AWS Certified,5,No,Karnataka
+R0178,Darshit Kade,B.Sc IT,AI/ML,"Git, Machine Learning, HTML, CSS, Linux, SQL, Django",7,0,Fresher,Cisco CCNA,6,No,Gujarat
+R0179,Pranay Badami,BCA,AI/ML,"C++, CSS, AWS, Java, React",5,0,Fresher,None,2,No,Rajasthan
+R0180,Aradhya Loyal,B.Sc IT,Web Development,"React, Java, AWS, Flask, Django, HTML, Python",7,1,1–3 Years,None,6,No,Maharashtra
+R0181,Anahi Barad,B.Tech CSE,Software Engineering,"C++, React, CSS, Data Analysis",4,3,1–3 Years,Google Data Analytics,2,No,West Bengal
+R0182,Rasha Wagle,M.Tech,Cybersecurity,"React, HTML, AWS, CSS, Linux, Data Analysis, SQL",7,2,1–3 Years,None,4,Yes,Delhi
+R0183,Alia Dara,BCA,Web Development,"Python, JavaScript, Machine Learning, Flask, Git, HTML, AWS",7,0,Fresher,IBM AI Certificate,3,No,Bihar
+R0184,Anahita Karpe,BCA,Data Science,"HTML, Python, Git, Machine Learning, Django, CSS, SQL, Java",8,3,1–3 Years,Cisco CCNA,3,No,Telangana
+R0185,Hiran Bora,M.Tech,Cybersecurity,"CSS, React, Machine Learning, Git, JavaScript, Linux, Python, Django",8,3,1–3 Years,Google Data Analytics,5,No,Gujarat
+R0186,Ishaan Talwar,M.Tech,Cybersecurity,"Java, Django, C++, SQL, JavaScript, Linux, HTML",7,3,1–3 Years,None,3,No,Bihar
+R0187,Pihu Kant,BCA,Software Engineering,"Git, React, Django, AWS",4,3,1–3 Years,AWS Certified,5,No,Delhi
+R0188,Kimaya Ratta,B.Sc IT,Web Development,"C++, Python, Data Analysis, HTML, Java, AWS, Linux, Django",8,1,1–3 Years,AWS Certified,2,Yes,Bihar
+R0189,Jivin Kanda,B.Sc IT,AI/ML,"Django, Java, JavaScript, React, Linux, Git, C++",7,0,Fresher,IBM AI Certificate,2,Yes,West Bengal
+R0190,Advika Hora,M.Tech,Web Development,"Data Analysis, AWS, Linux, Java, HTML, React",6,1,1–3 Years,Cisco CCNA,3,Yes,Telangana
+R0191,Shayak Atwal,B.Sc IT,Web Development,"Django, Git, SQL, Linux, Java, Machine Learning, Python",7,2,1–3 Years,Cisco CCNA,3,Yes,Madhya Pradesh
+R0192,Riya Vala,MCA,AI/ML,"Django, Git, Flask, React, JavaScript, Machine Learning",6,1,1–3 Years,AWS Certified,1,No,Rajasthan
+R0193,Tiya Seth,B.Tech CSE,Cybersecurity,"HTML, Python, Java, CSS, JavaScript, Django, Linux, Machine Learning",8,1,1–3 Years,IBM AI Certificate,2,Yes,Rajasthan
+R0194,Neysa Bawa,B.Tech CSE,Data Science,"Java, Git, Flask, Machine Learning, CSS, React, JavaScript",7,4,3+ Years,None,6,Yes,Telangana
+R0195,Aaryahi Mannan,B.Sc IT,AI/ML,"Java, Machine Learning, Data Analysis, Flask, React",5,2,1–3 Years,Cisco CCNA,3,No,Maharashtra
+R0196,Baiju Ramachandran,B.Tech CSE,Cybersecurity,"Flask, HTML, Java, C++",4,1,1–3 Years,Cisco CCNA,4,No,Gujarat
+R0197,Samiha Shetty,MCA,Data Science,"Django, JavaScript, React, C++, Linux, Java",6,2,1–3 Years,IBM AI Certificate,1,Yes,Punjab
+R0198,Hazel Hari,MCA,Web Development,"Python, AWS, Git, HTML",4,2,1–3 Years,None,4,No,Maharashtra
+R0199,Nehmat Lanka,MCA,Web Development,"Data Analysis, Java, C++, Django, Linux, JavaScript",6,4,3+ Years,None,5,Yes,Delhi
+R0200,Tanya Karan,BCA,Cybersecurity,"AWS, React, Java, HTML, SQL, Python, Django",7,4,3+ Years,AWS Certified,2,Yes,Delhi
+R0201,Aaryahi Vaidya,B.Tech CSE,Data Science,"C++, Linux, HTML, AWS, CSS, Django",6,5,3+ Years,Cisco CCNA,4,No,Telangana
+R0202,Anika Dalal,MCA,Data Science,"AWS, C++, React, Machine Learning, JavaScript, Flask",6,4,3+ Years,IBM AI Certificate,3,Yes,Uttar Pradesh
+R0203,Anahita Dugar,B.Tech CSE,Software Engineering,"React, Flask, CSS, JavaScript, HTML, Linux",6,1,1–3 Years,AWS Certified,6,Yes,Uttar Pradesh
+R0204,Hrishita Hora,B.Sc IT,AI/ML,"CSS, Linux, AWS, Git, Python, Flask, HTML, C++",8,3,1–3 Years,Google Data Analytics,2,Yes,Telangana
+R0205,Zoya Bhatia,MCA,AI/ML,"Machine Learning, AWS, Git, Flask, SQL, Java, Linux, Python",8,3,1–3 Years,Cisco CCNA,3,Yes,Gujarat
+R0206,Zoya Sidhu,MCA,Cybersecurity,"JavaScript, Git, Machine Learning, React, Linux, Python, Flask",7,0,Fresher,AWS Certified,6,No,Rajasthan
+R0207,Anvi Rattan,B.Sc IT,Cybersecurity,"C++, Python, JavaScript, Machine Learning, Data Analysis",5,0,Fresher,AWS Certified,1,No,Madhya Pradesh
+R0208,Advika Samra,B.Sc IT,Web Development,"Data Analysis, Flask, Python, Java, C++",5,1,1–3 Years,Cisco CCNA,5,Yes,Tamil Nadu
+R0209,Anya Choudhury,MCA,Data Science,"Django, Git, Data Analysis, HTML, Flask",5,5,3+ Years,None,1,No,West Bengal
+R0210,Onkar Gala,B.Tech CSE,Cybersecurity,"CSS, JavaScript, HTML, Data Analysis",4,0,Fresher,Cisco CCNA,6,No,Madhya Pradesh
+R0211,Sara Kurian,BCA,AI/ML,"CSS, Python, Data Analysis, Machine Learning, Django, Linux, JavaScript",7,3,1–3 Years,AWS Certified,5,No,Punjab
+R0212,Urvi Cherian,BCA,Web Development,"React, Machine Learning, Git, Flask, C++, AWS, Linux, JavaScript",8,3,1–3 Years,None,5,Yes,Delhi
+R0213,Damini Tank,MCA,Cybersecurity,"Python, Linux, Django, C++, JavaScript, Git, AWS",7,0,Fresher,None,2,Yes,Bihar
+R0214,Mahika Sahota,MCA,Web Development,"HTML, C++, AWS, Python, CSS, Flask",6,0,Fresher,IBM AI Certificate,6,Yes,Bihar
+R0215,Damini Aurora,B.Tech CSE,Data Science,"Linux, SQL, React, C++, HTML, Java",6,3,1–3 Years,Google Data Analytics,2,Yes,Rajasthan
+R0216,Samar Sengupta,MCA,AI/ML,"C++, Linux, React, AWS",4,1,1–3 Years,Cisco CCNA,2,No,Uttar Pradesh
+R0217,Emir Krishna,B.Tech CSE,AI/ML,"Python, CSS, Git, Linux",4,1,1–3 Years,IBM AI Certificate,3,Yes,Telangana
+R0218,Taimur Andra,MCA,Web Development,"HTML, Flask, C++, Python",4,1,1–3 Years,Google Data Analytics,6,Yes,West Bengal
+R0219,Anahita Raj,B.Tech CSE,Web Development,"Git, SQL, AWS, Machine Learning",4,0,Fresher,None,6,Yes,Madhya Pradesh
+R0220,Kiaan Singh,B.Sc IT,Cybersecurity,"React, Machine Learning, Java, HTML, Git, Flask",6,4,3+ Years,IBM AI Certificate,3,No,Madhya Pradesh
+R0221,Aaryahi Devi,BCA,Web Development,"Java, JavaScript, C++, Flask, CSS, React, Machine Learning",7,4,3+ Years,None,3,Yes,Bihar
+R0222,Shray Kumar,B.Sc IT,AI/ML,"AWS, Data Analysis, Linux, Git",4,2,1–3 Years,Google Data Analytics,1,Yes,West Bengal
+R0223,Lagan Upadhyay,BCA,AI/ML,"HTML, JavaScript, Java, Data Analysis, Python",5,3,1–3 Years,AWS Certified,2,Yes,Delhi
+R0224,Shanaya Mane,MCA,AI/ML,"SQL, Django, Flask, C++, CSS",5,1,1–3 Years,None,6,No,Delhi
+R0225,Nishith Bhandari,B.Sc IT,Cybersecurity,"Django, Linux, SQL, React",4,2,1–3 Years,Google Data Analytics,3,No,Gujarat
+R0226,Zain Ratta,B.Tech CSE,Data Science,"Java, SQL, AWS, Git, Django, Linux, Machine Learning, CSS",8,4,3+ Years,IBM AI Certificate,5,No,Delhi
+R0227,Aradhya Kothari,BCA,AI/ML,"JavaScript, C++, Data Analysis, SQL, Flask",5,3,1–3 Years,IBM AI Certificate,6,No,Karnataka
+R0228,Myra Comar,B.Tech CSE,Software Engineering,"Django, React, HTML, Python, SQL, AWS",6,1,1–3 Years,Cisco CCNA,4,Yes,Rajasthan
+R0229,Zeeshan Sane,B.Tech CSE,AI/ML,"C++, Data Analysis, Java, Flask, JavaScript, Linux, Python, SQL",8,0,Fresher,None,5,No,Punjab
+R0230,Kiara Choudhary,B.Tech CSE,Data Science,"Django, HTML, CSS, JavaScript, C++, Linux, Data Analysis, Git",8,2,1–3 Years,None,6,No,Madhya Pradesh
+R0231,Ojas Dash,BCA,Software Engineering,"Data Analysis, CSS, Git, JavaScript",4,4,3+ Years,AWS Certified,6,No,Rajasthan
+R0232,Nirvi Sanghvi,B.Sc IT,Cybersecurity,"Java, HTML, Python, JavaScript, Linux",5,5,3+ Years,AWS Certified,5,Yes,Rajasthan
+R0233,Hiran Kota,BCA,Cybersecurity,"Flask, Django, React, CSS, Java, HTML",6,5,3+ Years,Google Data Analytics,3,No,Maharashtra
+R0234,Farhan Dave,MCA,AI/ML,"Data Analysis, C++, HTML, Flask",4,5,3+ Years,Cisco CCNA,1,Yes,Bihar
+R0235,Jhanvi Upadhyay,M.Tech,Web Development,"CSS, Python, JavaScript, React, Linux, HTML",6,4,3+ Years,Cisco CCNA,6,Yes,Karnataka
+R0236,Adah Batra,MCA,Web Development,"C++, CSS, Git, Python, Java, SQL, Django",7,4,3+ Years,Google Data Analytics,6,No,Gujarat
+R0237,Bhamini Ravel,MCA,Web Development,"C++, JavaScript, Linux, Machine Learning, Data Analysis, Git",6,1,1–3 Years,Cisco CCNA,6,Yes,Delhi
+R0238,Jayan Singh,MCA,Cybersecurity,"C++, SQL, Java, Data Analysis, Flask",5,0,Fresher,IBM AI Certificate,3,Yes,West Bengal
+R0239,Anika Sethi,BCA,Software Engineering,"Java, JavaScript, CSS, Flask, Machine Learning, React, AWS, Data Analysis",8,3,1–3 Years,None,6,No,Uttar Pradesh
+R0240,Advik Desai,B.Sc IT,Data Science,"React, HTML, SQL, Python",4,3,1–3 Years,None,4,Yes,Tamil Nadu
+R0241,Divit Bhalla,M.Tech,AI/ML,"Python, CSS, Django, Machine Learning, Java",5,4,3+ Years,AWS Certified,6,No,Madhya Pradesh
+R0242,Piya Kurian,MCA,Software Engineering,"Data Analysis, Git, C++, React, JavaScript, HTML, CSS, Flask",8,3,1–3 Years,Google Data Analytics,4,Yes,Telangana
+R0243,Advik Bora,B.Tech CSE,Software Engineering,"CSS, Data Analysis, Linux, C++, Machine Learning",5,2,1–3 Years,Google Data Analytics,2,No,West Bengal
+R0244,Anahita Lanka,M.Tech,Data Science,"CSS, Git, C++, Python, Data Analysis, Java, SQL",7,3,1–3 Years,None,5,No,Maharashtra
+R0245,Urvi Sathe,B.Sc IT,Software Engineering,"Java, C++, HTML, CSS, Linux, JavaScript, Django",7,0,Fresher,Cisco CCNA,2,Yes,Karnataka
+R0246,Adira Suri,B.Sc IT,Web Development,"Flask, HTML, JavaScript, C++, Linux, React, Python",7,2,1–3 Years,IBM AI Certificate,3,No,Uttar Pradesh
+R0247,Chirag Dora,MCA,Cybersecurity,"AWS, SQL, React, Machine Learning, CSS",5,3,1–3 Years,Cisco CCNA,3,No,Karnataka
+R0248,Dharmajan Dar,BCA,Web Development,"React, Java, JavaScript, AWS, CSS, Git",6,3,1–3 Years,IBM AI Certificate,4,Yes,Telangana
+R0249,Ira Garde,M.Tech,Data Science,"CSS, Machine Learning, Flask, Linux",4,3,1–3 Years,Google Data Analytics,3,Yes,Maharashtra
+R0250,Vritika Bhasin,MCA,Cybersecurity,"Data Analysis, SQL, HTML, JavaScript, Git",5,0,Fresher,None,6,No,Bihar
+R0251,Vivaan Bhatt,BCA,Web Development,"CSS, AWS, Machine Learning, Python, Git, Django",6,3,1–3 Years,Google Data Analytics,4,No,Uttar Pradesh
+R0252,Nirvi Buch,B.Tech CSE,Cybersecurity,"Git, React, SQL, JavaScript, Flask",5,0,Fresher,Google Data Analytics,6,No,Tamil Nadu
+R0253,Azad Hora,BCA,AI/ML,"Data Analysis, Django, React, AWS",4,4,3+ Years,IBM AI Certificate,3,Yes,Karnataka
+R0254,Eva Grewal,B.Tech CSE,Software Engineering,"HTML, Python, Linux, Java, SQL, C++",6,4,3+ Years,IBM AI Certificate,3,No,West Bengal
+R0255,Nishith Chhabra,BCA,Data Science,"Linux, Git, Data Analysis, SQL, HTML",5,2,1–3 Years,None,6,Yes,Bihar
+R0256,Indranil Sundaram,BCA,Web Development,"Linux, AWS, Git, SQL",4,4,3+ Years,AWS Certified,6,No,Delhi
+R0257,Zaina Bhatnagar,M.Tech,Web Development,"CSS, Flask, Django, Python, Data Analysis, SQL",6,3,1–3 Years,IBM AI Certificate,4,Yes,Madhya Pradesh
+R0258,Tiya Deep,BCA,Cybersecurity,"SQL, Flask, Django, Git, Linux, Python",6,3,1–3 Years,Google Data Analytics,5,Yes,Punjab
+R0259,Nirvaan Gera,M.Tech,Data Science,"Python, Java, SQL, Flask, JavaScript, Data Analysis",6,4,3+ Years,AWS Certified,2,No,West Bengal
+R0260,Jhanvi Dugar,M.Tech,Web Development,"React, Flask, Django, CSS, Python",5,3,1–3 Years,Cisco CCNA,2,No,Tamil Nadu
+R0261,Yuvaan Sastry,MCA,Data Science,"CSS, HTML, Java, C++, React, Linux, SQL, Machine Learning",8,3,1–3 Years,None,4,No,Rajasthan
+R0262,Himmat Chatterjee,B.Tech CSE,Software Engineering,"JavaScript, Python, Flask, Machine Learning",4,1,1–3 Years,None,5,Yes,Uttar Pradesh
+R0263,Inaaya  Shetty,M.Tech,Software Engineering,"React, CSS, HTML, Python, Git, Data Analysis, C++",7,4,3+ Years,Cisco CCNA,4,Yes,Punjab
+R0264,Darshit De,B.Sc IT,Web Development,"Python, HTML, JavaScript, Flask, C++, AWS",6,4,3+ Years,Google Data Analytics,1,Yes,Tamil Nadu
+R0265,Vanya Mall,M.Tech,Cybersecurity,"HTML, Linux, Java, Data Analysis, C++, SQL",6,1,1–3 Years,None,6,No,Uttar Pradesh
+R0266,Yasmin Lal,B.Tech CSE,AI/ML,"SQL, Machine Learning, Git, React, CSS, AWS, Flask, C++",8,2,1–3 Years,IBM AI Certificate,3,Yes,Telangana
+R0267,Aarna Tank,B.Sc IT,AI/ML,"Java, Machine Learning, AWS, Django, React",5,4,3+ Years,Google Data Analytics,6,Yes,Punjab
+R0268,Divyansh Kade,BCA,Cybersecurity,"Python, Java, Data Analysis, Linux",4,2,1–3 Years,IBM AI Certificate,4,No,Tamil Nadu
+R0269,Pari Bose,M.Tech,Web Development,"AWS, Git, HTML, SQL",4,0,Fresher,Google Data Analytics,6,No,Madhya Pradesh
+R0270,Kiaan Saraf,B.Sc IT,AI/ML,"JavaScript, Django, CSS, Java",4,3,1–3 Years,Google Data Analytics,6,No,Bihar
+R0271,Sumer Sidhu,B.Tech CSE,Data Science,"SQL, Java, Git, Flask, Python, Django, Linux",7,1,1–3 Years,Cisco CCNA,5,Yes,Punjab
+R0272,Zaina Dugal,MCA,AI/ML,"Python, CSS, JavaScript, Data Analysis, Django, AWS, SQL, React",8,4,3+ Years,None,2,No,Gujarat
+R0273,Vivaan Dhar,M.Tech,AI/ML,"Data Analysis, Machine Learning, Flask, AWS, SQL, Linux, HTML, React",8,5,3+ Years,None,1,No,Uttar Pradesh
+R0274,Stuvan Lala,M.Tech,Web Development,"Flask, Git, Django, SQL",4,1,1–3 Years,IBM AI Certificate,2,Yes,Rajasthan
+R0275,Vedika Thakur,B.Sc IT,Data Science,"Linux, HTML, JavaScript, AWS, Python, Machine Learning, Git, C++",8,4,3+ Years,Google Data Analytics,5,No,Tamil Nadu
+R0276,Mahika Dutta,MCA,Web Development,"Data Analysis, CSS, C++, Linux, JavaScript, Machine Learning, SQL, HTML",8,5,3+ Years,None,1,Yes,Uttar Pradesh
+R0277,Yuvraj  Varty,BCA,Cybersecurity,"Python, Java, Linux, HTML, JavaScript",5,3,1–3 Years,Cisco CCNA,6,No,Uttar Pradesh
+R0278,Rhea Suri,MCA,AI/ML,"CSS, SQL, Data Analysis, Machine Learning",4,1,1–3 Years,None,5,Yes,Delhi
+R0279,Madhup Dhaliwal,M.Tech,Web Development,"SQL, Java, Git, AWS, Python, Flask, C++, Django",8,4,3+ Years,None,5,Yes,Uttar Pradesh
+R0280,Diya Gokhale,MCA,Data Science,"AWS, JavaScript, SQL, Linux",4,1,1–3 Years,Google Data Analytics,2,Yes,Rajasthan
+R0281,Shlok Sangha,B.Tech CSE,AI/ML,"Django, HTML, JavaScript, SQL, CSS, C++, Git",7,2,1–3 Years,Google Data Analytics,5,Yes,West Bengal
+R0282,Aarush Sabharwal,B.Sc IT,AI/ML,"Data Analysis, JavaScript, Django, Python, HTML, SQL, Git",7,5,3+ Years,Cisco CCNA,2,Yes,Telangana
+R0283,Vaibhav Lanka,M.Tech,Web Development,"Data Analysis, AWS, Machine Learning, C++, Git, Java, JavaScript",7,2,1–3 Years,IBM AI Certificate,3,Yes,Bihar
+R0284,Bhamini Bhalla,MCA,Software Engineering,"Django, JavaScript, React, Python, HTML, CSS",6,4,3+ Years,IBM AI Certificate,6,Yes,Bihar
+R0285,Darshit Dhawan,M.Tech,AI/ML,"HTML, JavaScript, Git, Python",4,5,3+ Years,AWS Certified,1,Yes,Punjab
+R0286,Tanya Wadhwa,M.Tech,Software Engineering,"Data Analysis, JavaScript, SQL, Machine Learning, React",5,5,3+ Years,IBM AI Certificate,5,Yes,Punjab
+R0287,Rohan Som,B.Sc IT,Web Development,"Java, Data Analysis, Machine Learning, Git, React, Linux, CSS, AWS",8,0,Fresher,None,3,Yes,Karnataka
+R0288,Hiran Kala,B.Sc IT,Web Development,"Django, Python, CSS, Flask, C++",5,1,1–3 Years,None,1,No,Uttar Pradesh
+R0289,Jhanvi Bera,BCA,Web Development,"Linux, AWS, Data Analysis, Java, HTML, JavaScript, SQL, Django",8,4,3+ Years,None,4,Yes,Punjab
+R0290,Riaan Raja,B.Sc IT,Software Engineering,"CSS, C++, Django, Git, Linux, Python, Data Analysis, JavaScript",8,4,3+ Years,IBM AI Certificate,2,No,Karnataka
+R0291,Sumer Banerjee,M.Tech,Web Development,"Linux, Java, JavaScript, AWS, Flask, Git",6,4,3+ Years,Google Data Analytics,3,Yes,Karnataka
+R0292,Ehsaan Kari,B.Tech CSE,Cybersecurity,"Linux, React, Machine Learning, HTML, C++",5,1,1–3 Years,Google Data Analytics,4,Yes,Bihar
+R0293,Myra Chandra,B.Sc IT,Web Development,"Java, Linux, Machine Learning, Git, Django, SQL, Python",7,0,Fresher,AWS Certified,5,No,Rajasthan
+R0294,Hrishita Babu,B.Sc IT,Data Science,"Data Analysis, Linux, Python, Git, Machine Learning",5,0,Fresher,AWS Certified,6,Yes,West Bengal
+R0295,Darshit Bhatia,B.Sc IT,Software Engineering,"C++, Java, JavaScript, React, CSS, HTML, Django",7,1,1–3 Years,Google Data Analytics,1,No,Karnataka
+R0296,Taimur Dhawan,MCA,AI/ML,"Python, JavaScript, Flask, Git, SQL, Django, Java",7,4,3+ Years,Cisco CCNA,6,No,Tamil Nadu
+R0297,Ira Walla,M.Tech,AI/ML,"Git, Flask, SQL, Django, JavaScript, Machine Learning, Linux, Java",8,5,3+ Years,Google Data Analytics,6,No,West Bengal
+R0298,Darshit Reddy,MCA,Software Engineering,"HTML, Git, Java, C++, SQL, AWS, CSS",7,4,3+ Years,IBM AI Certificate,6,Yes,Rajasthan
+R0299,Tiya Vaidya,M.Tech,Data Science,"JavaScript, React, Flask, Data Analysis, AWS, Git",6,3,1–3 Years,Google Data Analytics,1,Yes,Maharashtra
+R0300,Dhruv Lad,M.Tech,Software Engineering,"Python, React, Linux, CSS, C++",5,4,3+ Years,IBM AI Certificate,4,Yes,Telangana
+R0301,Priyansh Gour,BCA,Cybersecurity,"C++, Flask, JavaScript, React, Java, HTML, CSS, Data Analysis",8,1,1–3 Years,Google Data Analytics,5,No,Punjab
+R0302,Zeeshan Brar,BCA,Data Science,"Machine Learning, Git, AWS, JavaScript, Django, CSS, Flask",7,1,1–3 Years,IBM AI Certificate,2,Yes,Uttar Pradesh
+R0303,Samaira Dass,BCA,Cybersecurity,"CSS, Machine Learning, Python, C++, Java",5,4,3+ Years,AWS Certified,3,No,Punjab
+R0304,Devansh Deshpande,B.Tech CSE,AI/ML,"Linux, Python, Flask, Data Analysis, AWS, Java, CSS, Machine Learning",8,2,1–3 Years,AWS Certified,3,Yes,Delhi
+R0305,Kartik Goel,B.Tech CSE,Web Development,"Linux, Flask, CSS, Django, AWS, Machine Learning, Java",7,5,3+ Years,IBM AI Certificate,4,No,Telangana
+R0306,Aaina Tandon,MCA,AI/ML,"Machine Learning, Django, Data Analysis, SQL, CSS, Flask, Python, HTML",8,2,1–3 Years,IBM AI Certificate,3,No,West Bengal
+R0307,Divit Sama,B.Sc IT,Software Engineering,"C++, Python, Machine Learning, CSS",4,1,1–3 Years,Cisco CCNA,5,Yes,Uttar Pradesh
+R0308,Biju Dalal,B.Sc IT,Data Science,"Flask, Java, AWS, Data Analysis",4,4,3+ Years,Google Data Analytics,6,No,Rajasthan
+R0309,Zara Singhal,B.Sc IT,AI/ML,"Linux, Java, Machine Learning, SQL, React, C++, Git, Python",8,0,Fresher,Cisco CCNA,2,Yes,Karnataka
+R0310,Jayesh Dora,B.Tech CSE,Web Development,"Machine Learning, Linux, HTML, Python, Django",5,4,3+ Years,Google Data Analytics,4,No,Delhi
+R0311,Anvi Buch,M.Tech,Web Development,"Java, Flask, HTML, Linux, Git",5,3,1–3 Years,Cisco CCNA,3,Yes,Uttar Pradesh
+R0312,Yashvi Wason,MCA,Data Science,"Python, HTML, CSS, Git, Machine Learning, Linux, AWS, Java",8,2,1–3 Years,AWS Certified,2,Yes,Telangana
+R0313,Misha Som,M.Tech,Web Development,"Java, Linux, Django, C++, Flask",5,5,3+ Years,None,5,Yes,Gujarat
+R0314,Zaina Ray,MCA,Data Science,"React, Git, C++, JavaScript, Data Analysis",5,1,1–3 Years,Cisco CCNA,2,No,Rajasthan
+R0315,Mannat Mahajan,B.Tech CSE,Software Engineering,"Python, Git, Django, React, JavaScript, Java",6,2,1–3 Years,IBM AI Certificate,5,Yes,Punjab
+R0316,Madhav Buch,B.Tech CSE,Software Engineering,"C++, Data Analysis, Django, Linux, Machine Learning, CSS, Python",7,4,3+ Years,Cisco CCNA,6,No,Punjab
+R0317,Ehsaan Sekhon,M.Tech,Cybersecurity,"Machine Learning, JavaScript, Linux, Data Analysis",4,3,1–3 Years,AWS Certified,4,Yes,Karnataka
+R0318,Rati Gera,MCA,AI/ML,"SQL, Machine Learning, AWS, HTML, Flask, Git, JavaScript, Linux",8,2,1–3 Years,Google Data Analytics,1,No,Maharashtra
+R0319,Vanya Barad,MCA,Data Science,"Python, React, Machine Learning, Data Analysis, Django, Linux, AWS",7,0,Fresher,Cisco CCNA,2,Yes,Madhya Pradesh
+R0320,Saira Aggarwal,B.Tech CSE,AI/ML,"SQL, Python, Java, HTML, Django, JavaScript, Git, C++",8,3,1–3 Years,None,2,No,Bihar
+R0321,Aayush Bedi,BCA,Web Development,"Data Analysis, Django, Flask, Git, Python",5,3,1–3 Years,AWS Certified,1,Yes,Uttar Pradesh
+R0322,Ivan Toor,M.Tech,Data Science,"Data Analysis, CSS, Linux, SQL",4,2,1–3 Years,Cisco CCNA,3,No,Telangana
+R0323,Diya Bera,M.Tech,Cybersecurity,"React, Machine Learning, AWS, CSS, Git, C++, HTML, Linux",8,1,1–3 Years,IBM AI Certificate,6,No,Telangana
+R0324,Ivana Bora,BCA,Web Development,"C++, React, SQL, AWS, Machine Learning, JavaScript, Django",7,2,1–3 Years,Google Data Analytics,3,No,Madhya Pradesh
+R0325,Ehsaan Subramanian,B.Sc IT,Software Engineering,"React, CSS, Python, Flask, AWS, C++, Django",7,5,3+ Years,Google Data Analytics,1,No,Delhi
+R0326,Anya Sarkar,BCA,Data Science,"SQL, C++, AWS, Data Analysis, Java, React, Git, Python",8,2,1–3 Years,None,3,No,Delhi
+R0327,Nirvi Sidhu,B.Tech CSE,Software Engineering,"SQL, C++, CSS, HTML, Data Analysis, Linux, Flask",7,5,3+ Years,Google Data Analytics,1,Yes,Karnataka
+R0328,Bhamini Sinha,B.Tech CSE,Data Science,"HTML, Flask, Machine Learning, Linux, JavaScript, Data Analysis, Java, AWS",8,4,3+ Years,None,6,No,Gujarat
+R0329,Anvi Bora,B.Sc IT,AI/ML,"CSS, Java, C++, SQL, Git",5,4,3+ Years,Cisco CCNA,5,Yes,Maharashtra
+R0330,Dishani Magar,MCA,Cybersecurity,"Data Analysis, SQL, Linux, Git, Flask, Java, Machine Learning",7,4,3+ Years,None,2,No,Karnataka
+R0331,Amira Bains,BCA,Web Development,"JavaScript, React, Git, Flask, CSS, Linux, HTML, Java",8,2,1–3 Years,AWS Certified,4,Yes,Karnataka
+R0332,Oorja Deo,B.Sc IT,Web Development,"C++, AWS, Data Analysis, Python",4,2,1–3 Years,Google Data Analytics,2,Yes,Uttar Pradesh
+R0333,Vivaan Shroff,B.Tech CSE,AI/ML,"AWS, HTML, Python, Machine Learning",4,4,3+ Years,None,3,No,Gujarat
+R0334,Parinaaz Hayre,BCA,AI/ML,"Git, SQL, Python, Flask",4,1,1–3 Years,IBM AI Certificate,4,No,Maharashtra
+R0335,Dharmajan Kant,B.Sc IT,Cybersecurity,"Machine Learning, React, Data Analysis, Django, HTML",5,3,1–3 Years,AWS Certified,1,Yes,Bihar
+R0336,Riaan Din,M.Tech,Cybersecurity,"JavaScript, Flask, Django, React, SQL, C++, HTML, CSS",8,3,1–3 Years,AWS Certified,3,Yes,Telangana
+R0337,Vidur Bala,BCA,AI/ML,"C++, AWS, JavaScript, Django, Git, Python",6,2,1–3 Years,AWS Certified,5,Yes,Uttar Pradesh
+R0338,Biju Ravi,MCA,Data Science,"Git, React, Machine Learning, AWS, C++, Java, SQL, Python",8,2,1–3 Years,Cisco CCNA,5,No,Madhya Pradesh
+R0339,Samiha Viswanathan,MCA,Data Science,"AWS, HTML, Django, Python",4,3,1–3 Years,IBM AI Certificate,3,Yes,Delhi
+R0340,Vedika Sankaran,MCA,Software Engineering,"React, Java, C++, SQL",4,2,1–3 Years,None,6,Yes,Madhya Pradesh
+R0341,Myra Mandal,M.Tech,Data Science,"Linux, AWS, Django, Git, React, C++, SQL",7,0,Fresher,Cisco CCNA,6,No,Delhi
+R0342,Alisha Gopal,M.Tech,Software Engineering,"Python, JavaScript, C++, HTML, Git",5,2,1–3 Years,Google Data Analytics,4,Yes,Punjab
+R0343,Nirvaan Ghose,MCA,AI/ML,"Linux, C++, CSS, JavaScript, HTML, Flask",6,5,3+ Years,AWS Certified,1,Yes,Uttar Pradesh
+R0344,Yuvaan Bera,B.Sc IT,AI/ML,"C++, Java, React, Python, JavaScript, AWS, Git",7,4,3+ Years,AWS Certified,4,Yes,Gujarat
+R0345,Arhaan Chaudhry,M.Tech,Data Science,"JavaScript, React, Machine Learning, Data Analysis, SQL, AWS, Django",7,5,3+ Years,IBM AI Certificate,2,No,Delhi
+R0346,Divij Sibal,B.Sc IT,AI/ML,"HTML, JavaScript, SQL, Machine Learning, Django, Data Analysis, CSS, Java",8,3,1–3 Years,Cisco CCNA,3,Yes,Bihar
+R0347,Riya Mahal,B.Sc IT,Web Development,"Django, Python, React, Machine Learning, AWS, C++",6,4,3+ Years,None,5,Yes,Punjab
+R0348,Diya Seshadri,B.Tech CSE,Software Engineering,"Linux, Data Analysis, Java, JavaScript, CSS",5,3,1–3 Years,IBM AI Certificate,6,Yes,Karnataka
+R0349,Krish Swamy,B.Tech CSE,Software Engineering,"JavaScript, SQL, Linux, Flask, Git",5,0,Fresher,Google Data Analytics,1,No,Maharashtra
+R0350,Eshani Bhargava,B.Sc IT,Data Science,"C++, Flask, CSS, Machine Learning, Django",5,5,3+ Years,None,6,No,Gujarat
+R0351,Suhana Sampath,BCA,AI/ML,"Java, CSS, Machine Learning, React",4,0,Fresher,Google Data Analytics,5,No,West Bengal
+R0352,Indrans Deo,B.Sc IT,Data Science,"JavaScript, Machine Learning, Django, CSS, Flask",5,1,1–3 Years,IBM AI Certificate,5,No,Madhya Pradesh
+R0353,Dhanush Bhatti,MCA,AI/ML,"CSS, AWS, Data Analysis, Git",4,4,3+ Years,AWS Certified,5,No,Maharashtra
+R0354,Ayesha Dutt,B.Tech CSE,Data Science,"Git, Java, Data Analysis, Linux",4,4,3+ Years,AWS Certified,6,No,Maharashtra
+R0355,Hansh Baria,B.Sc IT,Software Engineering,"HTML, Linux, Machine Learning, Flask, Java, Data Analysis",6,4,3+ Years,Cisco CCNA,2,Yes,Punjab
+R0356,Anvi Wagle,B.Tech CSE,AI/ML,"SQL, AWS, JavaScript, Flask, React, HTML",6,3,1–3 Years,Google Data Analytics,4,Yes,Gujarat
+R0357,Miraan Sem,B.Tech CSE,Web Development,"React, Java, AWS, CSS, Data Analysis, Linux",6,2,1–3 Years,Google Data Analytics,5,No,Tamil Nadu
+R0358,Nirvi Gala,B.Sc IT,Web Development,"AWS, CSS, Git, Django, HTML, React, C++",7,2,1–3 Years,Google Data Analytics,4,No,Rajasthan
+R0359,Rohan Sharma,B.Sc IT,Cybersecurity,"Git, Linux, Machine Learning, SQL, HTML",5,1,1–3 Years,None,5,No,Maharashtra
+R0360,Fateh Sankaran,B.Sc IT,Web Development,"Data Analysis, Python, HTML, Django, Machine Learning, Flask, JavaScript",7,1,1–3 Years,Cisco CCNA,4,Yes,Delhi
+R0361,Aniruddh Madan,BCA,Data Science,"AWS, Data Analysis, Java, CSS, React, C++, Python, Linux",8,4,3+ Years,None,6,No,Rajasthan
+R0362,Riaan Gour,M.Tech,Data Science,"Django, C++, Data Analysis, SQL, Git, AWS, Linux, React",8,4,3+ Years,Google Data Analytics,5,Yes,Punjab
+R0363,Ira Som,B.Tech CSE,Software Engineering,"C++, Git, Data Analysis, React, Machine Learning, JavaScript, Python, CSS",8,4,3+ Years,IBM AI Certificate,6,Yes,Delhi
+R0364,Vanya Grover,B.Sc IT,Cybersecurity,"Flask, Machine Learning, C++, Django, HTML, JavaScript, Python",7,4,3+ Years,None,3,No,West Bengal
+R0365,Nitya Vora,MCA,Software Engineering,"CSS, Machine Learning, Linux, JavaScript",4,2,1–3 Years,None,6,No,Karnataka
+R0366,Seher Andra,B.Sc IT,Web Development,"Data Analysis, SQL, Java, C++",4,4,3+ Years,None,2,Yes,Madhya Pradesh
+R0367,Shayak Jaggi,M.Tech,AI/ML,"Django, Python, Data Analysis, HTML, Git",5,2,1–3 Years,None,6,No,Madhya Pradesh
+R0368,Charvi Kalla,B.Sc IT,Cybersecurity,"Machine Learning, AWS, JavaScript, React",4,0,Fresher,Google Data Analytics,6,Yes,Bihar
+R0369,Vaibhav Shere,M.Tech,Cybersecurity,"Python, Data Analysis, Machine Learning, AWS, JavaScript, CSS",6,2,1–3 Years,IBM AI Certificate,4,No,Uttar Pradesh
+R0370,Sumer Kapadia,BCA,AI/ML,"Git, Data Analysis, React, C++, HTML",5,5,3+ Years,AWS Certified,2,No,Gujarat
+R0371,Amira Ratti,B.Sc IT,Data Science,"Machine Learning, Flask, AWS, Data Analysis, Java, Python",6,4,3+ Years,None,6,No,Madhya Pradesh
+R0372,Shanaya Sahota,MCA,Web Development,"JavaScript, Linux, Django, Data Analysis",4,0,Fresher,Cisco CCNA,1,Yes,Rajasthan
+R0373,Lagan Deep,MCA,AI/ML,"Linux, C++, JavaScript, Flask",4,5,3+ Years,Google Data Analytics,2,Yes,Delhi
+R0374,Samaira Loke,B.Tech CSE,Web Development,"SQL, AWS, Java, Git",4,3,1–3 Years,None,4,No,Maharashtra
+R0375,Nishith Mani,M.Tech,Cybersecurity,"Flask, React, C++, Git",4,1,1–3 Years,None,1,Yes,Madhya Pradesh
+R0376,Shray Sami,B.Tech CSE,Cybersecurity,"SQL, Flask, Java, React, Python",5,2,1–3 Years,Cisco CCNA,1,No,Maharashtra
+R0377,Anya Suresh,B.Tech CSE,Web Development,"Machine Learning, JavaScript, CSS, Data Analysis, Python, Linux, HTML",7,5,3+ Years,Google Data Analytics,1,Yes,West Bengal
+R0378,Damini Seth,B.Tech CSE,AI/ML,"Django, CSS, Java, React",4,0,Fresher,IBM AI Certificate,2,Yes,Uttar Pradesh
+R0379,Shayak Shan,M.Tech,Web Development,"Django, Flask, Linux, React, Java, Python",6,1,1–3 Years,Google Data Analytics,1,No,Bihar
+R0380,Zeeshan Dutt,B.Tech CSE,Web Development,"Git, AWS, C++, Machine Learning, JavaScript, Java, React, CSS",8,4,3+ Years,Google Data Analytics,5,No,Bihar
+R0381,Taimur D’Alia,M.Tech,Data Science,"HTML, AWS, SQL, JavaScript, React, Git, C++, CSS",8,5,3+ Years,AWS Certified,4,Yes,Karnataka
+R0382,Prisha Dube,B.Tech CSE,AI/ML,"Java, JavaScript, C++, SQL, Git, CSS",6,4,3+ Years,None,1,Yes,Maharashtra
+R0383,Aayush Sankar,MCA,Software Engineering,"JavaScript, CSS, HTML, Flask",4,1,1–3 Years,Google Data Analytics,5,No,Gujarat
+R0384,Eshani Ramaswamy,B.Sc IT,Cybersecurity,"React, C++, Python, SQL",4,4,3+ Years,Google Data Analytics,3,Yes,Punjab
+R0385,Vritika Sodhi,B.Tech CSE,Data Science,"C++, Machine Learning, Django, SQL, JavaScript, Java, Data Analysis, Linux",8,1,1–3 Years,Google Data Analytics,4,Yes,Telangana
+R0386,Aniruddh Dani,MCA,Data Science,"C++, Django, React, Linux, Git, Machine Learning",6,0,Fresher,IBM AI Certificate,6,No,Telangana
+R0387,Zoya Tara,BCA,Web Development,"CSS, AWS, C++, Django, Python, Machine Learning",6,4,3+ Years,Google Data Analytics,5,Yes,Telangana
+R0388,Diya Kohli,M.Tech,Data Science,"C++, Data Analysis, Python, AWS, Java, Linux, JavaScript",7,2,1–3 Years,IBM AI Certificate,6,No,Madhya Pradesh
+R0389,Dharmajan Srinivasan,MCA,Data Science,"Django, JavaScript, Java, Git, CSS, AWS",6,5,3+ Years,None,4,Yes,Madhya Pradesh
+R0390,Riya Basu,B.Tech CSE,Software Engineering,"C++, Machine Learning, Java, SQL, Django, AWS, Flask",7,1,1–3 Years,None,1,Yes,Bihar
+R0391,Kashvi Deshmukh,BCA,Web Development,"CSS, React, Machine Learning, Python, Flask, JavaScript, SQL",7,3,1–3 Years,Google Data Analytics,2,No,Rajasthan
+R0392,Pranay Divan,MCA,Web Development,"C++, Java, Data Analysis, HTML, Python, JavaScript, Linux",7,1,1–3 Years,None,5,No,Delhi
+R0393,Neysa Taneja,M.Tech,AI/ML,"Git, JavaScript, HTML, Machine Learning, AWS, SQL",6,3,1–3 Years,AWS Certified,5,No,Telangana
+R0394,Nishith Bhatt,B.Tech CSE,Software Engineering,"Java, Django, C++, Python, JavaScript, Git, React, Flask",8,0,Fresher,None,6,Yes,Maharashtra
+R0395,Inaaya  Amble,MCA,Web Development,"Machine Learning, JavaScript, Git, Python, AWS",5,4,3+ Years,AWS Certified,4,Yes,Telangana
+R0396,Pranay Sampath,MCA,Cybersecurity,"Git, AWS, SQL, Java, Machine Learning, Flask, Python",7,5,3+ Years,None,5,Yes,Maharashtra
+R0397,Anay Bajwa,M.Tech,Data Science,"Django, SQL, Linux, Java, React, AWS",6,0,Fresher,Google Data Analytics,4,Yes,Uttar Pradesh
+R0398,Mohanlal Rajagopal,M.Tech,Software Engineering,"CSS, AWS, React, HTML, Data Analysis, JavaScript, Linux",7,3,1–3 Years,None,5,Yes,Bihar
+R0399,Ritvik Kanda,M.Tech,Data Science,"CSS, Python, Flask, C++, Git, Linux, Data Analysis, Django",8,0,Fresher,Cisco CCNA,3,No,Maharashtra
+R0400,Misha Kuruvilla,B.Sc IT,Cybersecurity,"Java, AWS, Data Analysis, HTML, JavaScript",5,0,Fresher,AWS Certified,6,No,Gujarat
+R0401,Akarsh Venkatesh,MCA,Data Science,"Data Analysis, Python, React, Django, C++, CSS, Java",7,0,Fresher,IBM AI Certificate,1,Yes,Uttar Pradesh
+R0402,Gatik Kalla,B.Sc IT,AI/ML,"React, Data Analysis, Django, C++, Flask, Java, Machine Learning, SQL",8,5,3+ Years,AWS Certified,1,No,Madhya Pradesh
+R0403,Gokul Tiwari,BCA,Software Engineering,"Django, HTML, Machine Learning, CSS, Data Analysis, C++, SQL, Java",8,5,3+ Years,Cisco CCNA,1,No,Madhya Pradesh
+R0404,Tarini Ramanathan,MCA,AI/ML,"Git, HTML, Python, Linux, Machine Learning",5,2,1–3 Years,AWS Certified,3,No,Telangana
+R0405,Manjari Chaudry,B.Tech CSE,AI/ML,"AWS, Data Analysis, Git, Java, CSS, Machine Learning, React, Linux",8,4,3+ Years,IBM AI Certificate,1,No,Tamil Nadu
+R0406,Ishaan Subramanian,MCA,Software Engineering,"Python, SQL, Git, Data Analysis, Django, Machine Learning, JavaScript, Java",8,5,3+ Years,IBM AI Certificate,5,No,Karnataka
+R0407,Damini Sarraf,M.Tech,Cybersecurity,"Java, AWS, Django, Python, C++, SQL, HTML",7,4,3+ Years,None,1,Yes,Punjab
+R0408,Shamik Sastry,MCA,Software Engineering,"Data Analysis, Django, SQL, AWS, Git",5,4,3+ Years,None,4,Yes,Tamil Nadu
+R0409,Dharmajan Sabharwal,MCA,Web Development,"HTML, Python, Django, SQL, CSS, React, C++, Java",8,0,Fresher,IBM AI Certificate,2,No,Punjab
+R0410,Rania Chahal,B.Tech CSE,AI/ML,"HTML, Git, Machine Learning, Python, Data Analysis",5,5,3+ Years,AWS Certified,5,Yes,Madhya Pradesh
+R0411,Aaryahi Brar,M.Tech,Data Science,"JavaScript, CSS, HTML, Django",4,4,3+ Years,IBM AI Certificate,3,Yes,Uttar Pradesh
+R0412,Rania Sarkar,MCA,Data Science,"React, Flask, C++, Django, Machine Learning, HTML",6,1,1–3 Years,Google Data Analytics,2,Yes,Rajasthan
+R0413,Aarush Krishnan,MCA,Data Science,"Java, HTML, Data Analysis, JavaScript",4,2,1–3 Years,IBM AI Certificate,1,Yes,Madhya Pradesh
+R0414,Charvi Dhar,M.Tech,Software Engineering,"SQL, HTML, Flask, Git",4,3,1–3 Years,Google Data Analytics,2,Yes,Punjab
+R0415,Gatik Bajwa,B.Sc IT,Software Engineering,"Flask, CSS, Git, HTML, Python, Java, Linux",7,1,1–3 Years,Google Data Analytics,6,Yes,Punjab
+R0416,Zain Dhaliwal,BCA,Cybersecurity,"Git, SQL, CSS, Java, HTML, C++",6,1,1–3 Years,Cisco CCNA,6,No,Punjab
+R0417,Yasmin Bal,M.Tech,Software Engineering,"C++, Java, Flask, Linux",4,4,3+ Years,AWS Certified,3,Yes,Rajasthan
+R0418,Rohan Sandhu,M.Tech,Cybersecurity,"Data Analysis, CSS, Django, Java",4,3,1–3 Years,None,6,Yes,Rajasthan
+R0419,Mohanlal Mand,M.Tech,Software Engineering,"Flask, Machine Learning, C++, SQL, CSS",5,5,3+ Years,Google Data Analytics,4,Yes,West Bengal
+R0420,Nakul Kala,B.Tech CSE,AI/ML,"Linux, Django, Git, HTML, CSS, Machine Learning, Flask",7,5,3+ Years,None,3,Yes,Maharashtra
+R0421,Riya Karnik,B.Tech CSE,Data Science,"Linux, HTML, Git, SQL, CSS, React, C++, JavaScript",8,0,Fresher,Cisco CCNA,2,No,Uttar Pradesh
+R0422,Aaryahi Vyas,BCA,Software Engineering,"HTML, Data Analysis, Flask, Machine Learning, Python",5,3,1–3 Years,AWS Certified,5,Yes,Gujarat
+R0423,Samaira Choudhary,M.Tech,Cybersecurity,"Git, Python, Machine Learning, HTML, CSS, Data Analysis",6,5,3+ Years,AWS Certified,4,No,Telangana
+R0424,Hridaan Gandhi,BCA,Data Science,"AWS, C++, Flask, Linux",4,3,1–3 Years,Google Data Analytics,6,Yes,Rajasthan
+R0425,Bhamini Bhasin,M.Tech,Web Development,"Flask, Java, JavaScript, Git, C++, CSS, Python",7,2,1–3 Years,IBM AI Certificate,4,No,Uttar Pradesh
+R0426,Vaibhav Borde,BCA,AI/ML,"C++, Flask, React, Git, Linux, CSS",6,2,1–3 Years,AWS Certified,4,Yes,Telangana
+R0427,Vivaan Sunder,BCA,Data Science,"Django, Linux, SQL, Data Analysis, JavaScript",5,0,Fresher,Google Data Analytics,4,No,Delhi
+R0428,Mannat Vohra,B.Tech CSE,AI/ML,"Flask, HTML, Data Analysis, Django, Linux, Git, Machine Learning, C++",8,0,Fresher,Google Data Analytics,6,Yes,Tamil Nadu
+R0429,Rohan Rajan,B.Tech CSE,Cybersecurity,"Python, CSS, SQL, Data Analysis, JavaScript, Machine Learning",6,2,1–3 Years,Google Data Analytics,6,Yes,West Bengal
+R0430,Hansh Kapur,B.Sc IT,AI/ML,"Git, Linux, Django, HTML, CSS, Python, React, Flask",8,4,3+ Years,Google Data Analytics,6,No,Punjab
+R0431,Lagan Brahmbhatt,B.Sc IT,Web Development,"Java, Django, AWS, JavaScript, CSS, Python, React, HTML",8,2,1–3 Years,Cisco CCNA,4,Yes,Madhya Pradesh
+R0432,Prerak Kari,M.Tech,Cybersecurity,"Git, C++, JavaScript, Java, React, Django, Python, Flask",8,2,1–3 Years,Cisco CCNA,2,Yes,Delhi
+R0433,Inaaya  Kuruvilla,M.Tech,Cybersecurity,"HTML, Flask, C++, SQL, Linux, AWS, Machine Learning",7,2,1–3 Years,AWS Certified,5,Yes,Delhi
+R0434,Abram Bhavsar,B.Sc IT,Software Engineering,"Data Analysis, Python, Flask, HTML, Django, Machine Learning, Git, C++",8,5,3+ Years,AWS Certified,2,No,Madhya Pradesh
+R0435,Vritika Tailor,B.Sc IT,Software Engineering,"Python, HTML, Flask, CSS, React, Machine Learning",6,5,3+ Years,AWS Certified,2,Yes,Uttar Pradesh
+R0436,Mahika Batta,B.Sc IT,AI/ML,"Git, React, SQL, HTML, CSS, Django, Linux",7,2,1–3 Years,Cisco CCNA,5,No,Uttar Pradesh
+R0437,Manikya Bhagat,B.Tech CSE,Cybersecurity,"Flask, Git, SQL, Machine Learning, CSS, Linux",6,1,1–3 Years,IBM AI Certificate,3,Yes,Punjab
+R0438,Shayak Talwar,MCA,Software Engineering,"Data Analysis, JavaScript, Machine Learning, Linux, React, Java",6,3,1–3 Years,Google Data Analytics,4,No,Uttar Pradesh
+R0439,Kaira Sandhu,MCA,Software Engineering,"CSS, C++, Django, SQL, HTML, Git, JavaScript, Machine Learning",8,4,3+ Years,AWS Certified,4,Yes,Bihar
+R0440,Manikya Hayre,B.Tech CSE,Web Development,"AWS, JavaScript, Machine Learning, Flask, React",5,0,Fresher,IBM AI Certificate,2,No,Uttar Pradesh
+R0441,Parinaaz Dey,MCA,AI/ML,"Linux, Git, CSS, Flask, C++, SQL, Data Analysis",7,5,3+ Years,Cisco CCNA,4,No,Rajasthan
+R0442,Madhup Dutta,M.Tech,Cybersecurity,"Git, Flask, Django, Linux, React, HTML, Machine Learning, Python",8,5,3+ Years,AWS Certified,3,No,Delhi
+R0443,Mannat Gola,MCA,Web Development,"Machine Learning, HTML, Data Analysis, C++",4,0,Fresher,Google Data Analytics,4,Yes,Tamil Nadu
+R0444,Nirvi Bose,B.Tech CSE,Cybersecurity,"Django, SQL, HTML, React",4,4,3+ Years,IBM AI Certificate,5,Yes,Madhya Pradesh
+R0445,Mahika Bala,M.Tech,Cybersecurity,"SQL, Git, Machine Learning, CSS, Flask, Java, Data Analysis, Linux",8,0,Fresher,None,5,Yes,Gujarat
+R0446,Alia Sawhney,MCA,Software Engineering,"CSS, Java, Django, Git, SQL, Machine Learning, JavaScript, Data Analysis",8,0,Fresher,Cisco CCNA,3,No,Delhi
+R0447,Jayesh Bhandari,B.Tech CSE,Software Engineering,"JavaScript, Django, Machine Learning, Git, Data Analysis, Flask, HTML, Python",8,4,3+ Years,None,2,No,West Bengal
+R0448,Khushi Banik,B.Tech CSE,Software Engineering,"React, Flask, Machine Learning, Data Analysis, AWS, SQL, Django",7,0,Fresher,AWS Certified,2,Yes,Delhi
+R0449,Heer Loke,BCA,Web Development,"SQL, Flask, Python, CSS, C++, Git, Linux, React",8,1,1–3 Years,Google Data Analytics,2,Yes,Rajasthan
+R0450,Kanav Reddy,B.Sc IT,Cybersecurity,"JavaScript, Java, Python, Linux, Git, CSS",6,4,3+ Years,Google Data Analytics,2,No,Tamil Nadu
+R0451,Madhav Vora,B.Sc IT,Cybersecurity,"Linux, SQL, Git, Django, C++, JavaScript",6,3,1–3 Years,Google Data Analytics,1,No,Gujarat
+R0452,Seher Chacko,M.Tech,Cybersecurity,"Git, AWS, React, Python, Flask, Linux, HTML, SQL",8,3,1–3 Years,None,2,Yes,Maharashtra
+R0453,Purab Baria,B.Tech CSE,AI/ML,"C++, SQL, CSS, Java, Machine Learning, Python",6,0,Fresher,IBM AI Certificate,1,Yes,Uttar Pradesh
+R0454,Hunar Mander,MCA,Software Engineering,"React, HTML, JavaScript, Python, SQL",5,2,1–3 Years,Cisco CCNA,5,No,Uttar Pradesh
+R0455,Romil Kumer,B.Sc IT,AI/ML,"C++, AWS, HTML, CSS",4,0,Fresher,Google Data Analytics,2,No,Maharashtra
+R0456,Ojas Lalla,B.Tech CSE,Cybersecurity,"Python, Java, JavaScript, C++",4,5,3+ Years,None,5,Yes,Telangana
+R0457,Fateh Sarin,B.Sc IT,Software Engineering,"Machine Learning, Java, AWS, SQL, C++, Data Analysis",6,4,3+ Years,None,5,Yes,Gujarat
+R0458,Aaryahi Rajagopal,M.Tech,AI/ML,"Django, Git, Python, JavaScript, Java, CSS, HTML",7,5,3+ Years,IBM AI Certificate,3,No,Bihar
+R0459,Madhav Kadakia,BCA,AI/ML,"AWS, Python, CSS, React",4,2,1–3 Years,AWS Certified,3,Yes,Delhi
+R0460,Zara Taneja,M.Tech,Web Development,"SQL, Data Analysis, Java, Python, HTML, Django",6,1,1–3 Years,IBM AI Certificate,6,Yes,Bihar
+R0461,Ishita Gill,B.Sc IT,Data Science,"Flask, AWS, Java, Git, Linux",5,0,Fresher,AWS Certified,2,Yes,Bihar
+R0462,Yashvi D’Alia,B.Sc IT,Cybersecurity,"Django, Linux, C++, SQL",4,5,3+ Years,None,1,No,Delhi
+R0463,Saanvi Dhar,B.Tech CSE,Data Science,"CSS, React, Data Analysis, AWS, Linux",5,5,3+ Years,None,6,No,Rajasthan
+R0464,Divit Malhotra,MCA,Software Engineering,"AWS, HTML, Python, JavaScript, SQL, Git, Machine Learning",7,2,1–3 Years,Cisco CCNA,3,Yes,Telangana
+R0465,Nirvaan Shanker,B.Sc IT,Web Development,"Machine Learning, React, JavaScript, CSS",4,0,Fresher,IBM AI Certificate,3,No,Bihar
+R0466,Misha Kaur,B.Sc IT,Data Science,"Django, Machine Learning, Data Analysis, HTML, Flask, Java",6,5,3+ Years,Google Data Analytics,4,No,Madhya Pradesh
+R0467,Onkar Wable,B.Sc IT,Cybersecurity,"CSS, SQL, JavaScript, AWS, Data Analysis, Linux",6,2,1–3 Years,IBM AI Certificate,1,No,Bihar
+R0468,Jiya Wadhwa,B.Sc IT,AI/ML,"AWS, Java, Git, Linux, Flask, Data Analysis, Machine Learning",7,1,1–3 Years,IBM AI Certificate,6,Yes,Gujarat
+R0469,Diya Sachdeva,MCA,Web Development,"Python, Flask, Java, JavaScript, Django",5,2,1–3 Years,Google Data Analytics,2,No,Rajasthan
+R0470,Himmat Dewan,MCA,Cybersecurity,"CSS, Machine Learning, Python, SQL, Django, Linux, C++",7,5,3+ Years,AWS Certified,2,No,West Bengal
+R0471,Hansh Raman,M.Tech,Software Engineering,"HTML, SQL, Java, Python, C++, Linux, Git, CSS",8,2,1–3 Years,None,2,No,Uttar Pradesh
+R0472,Kismat Gara,MCA,Data Science,"HTML, Linux, React, Data Analysis, Git",5,0,Fresher,None,5,No,Karnataka
+R0473,Ritvik Srivastava,M.Tech,Software Engineering,"Machine Learning, JavaScript, Django, C++, AWS, React",6,0,Fresher,AWS Certified,2,No,Maharashtra
+R0474,Aarna Borah,B.Sc IT,Data Science,"SQL, Flask, Machine Learning, AWS, CSS, React",6,2,1–3 Years,None,3,No,Bihar
+R0475,Khushi Wagle,MCA,AI/ML,"HTML, CSS, SQL, React, Java, Flask, Django, Git",8,4,3+ Years,AWS Certified,6,Yes,Rajasthan
+R0476,Arnav Shere,M.Tech,Data Science,"Data Analysis, Django, JavaScript, SQL, HTML, Git, CSS, React",8,4,3+ Years,Google Data Analytics,4,Yes,Gujarat
+R0477,Alisha Batra,MCA,AI/ML,"JavaScript, SQL, Flask, C++, Git, Machine Learning, Data Analysis",7,0,Fresher,IBM AI Certificate,3,No,Uttar Pradesh
+R0478,Seher Dalal,B.Tech CSE,Software Engineering,"HTML, Linux, Django, Java, C++, Python, SQL, JavaScript",8,2,1–3 Years,None,6,Yes,Bihar
+R0479,Nishith Deshmukh,B.Sc IT,Web Development,"Linux, Python, SQL, AWS, HTML, Flask, React",7,0,Fresher,Google Data Analytics,4,No,Rajasthan
+R0480,Pranay Bhatti,M.Tech,Software Engineering,"C++, React, Machine Learning, AWS, CSS, Flask",6,3,1–3 Years,None,1,Yes,Karnataka
+R0481,Ira Dua,M.Tech,Data Science,"Java, Git, React, CSS, JavaScript, Machine Learning, Flask, C++",8,4,3+ Years,IBM AI Certificate,5,Yes,Bihar
+R0482,Sahil Dugal,M.Tech,Software Engineering,"JavaScript, Machine Learning, SQL, Python, AWS, React",6,0,Fresher,IBM AI Certificate,5,Yes,Uttar Pradesh
+R0483,Bhavin Borde,B.Tech CSE,Software Engineering,"AWS, CSS, Git, Linux, Django, HTML, Flask, JavaScript",8,3,1–3 Years,None,4,No,Delhi
+R0484,Hrishita Bala,MCA,Software Engineering,"AWS, C++, Linux, HTML, SQL, Git, Java, Data Analysis",8,5,3+ Years,AWS Certified,6,No,Gujarat
+R0485,Baiju Banerjee,B.Sc IT,Web Development,"C++, Django, HTML, AWS, JavaScript, Git",6,5,3+ Years,IBM AI Certificate,2,Yes,Uttar Pradesh
+R0486,Divij Dugar,B.Tech CSE,AI/ML,"C++, Data Analysis, Linux, Git, Django",5,2,1–3 Years,Google Data Analytics,3,No,Bihar
+R0487,Yasmin Rastogi,MCA,Software Engineering,"CSS, Machine Learning, JavaScript, React",4,5,3+ Years,None,4,Yes,Bihar
+R0488,Ritvik Deo,B.Tech CSE,AI/ML,"Java, React, C++, Flask, AWS",5,5,3+ Years,IBM AI Certificate,4,Yes,Gujarat
+R0489,Shlok Raval,M.Tech,Cybersecurity,"HTML, Git, Linux, Flask, CSS, Python, Data Analysis",7,1,1–3 Years,AWS Certified,6,Yes,Madhya Pradesh
+R0490,Indrans Sodhi,B.Tech CSE,Software Engineering,"C++, CSS, Java, React",4,2,1–3 Years,Google Data Analytics,4,Yes,Uttar Pradesh
+R0491,Anika Gill,B.Sc IT,Cybersecurity,"Flask, SQL, Python, AWS",4,3,1–3 Years,None,6,No,Telangana
+R0492,Mannat Ahuja,M.Tech,Software Engineering,"Flask, JavaScript, CSS, Django, SQL",5,0,Fresher,Cisco CCNA,5,Yes,Tamil Nadu
+R0493,Azad Sharma,M.Tech,Cybersecurity,"Linux, HTML, Git, AWS",4,5,3+ Years,None,4,No,Bihar
+R0494,Saanvi Dewan,BCA,Cybersecurity,"Java, Machine Learning, AWS, C++",4,5,3+ Years,AWS Certified,6,No,Tamil Nadu
+R0495,Romil Mannan,BCA,Cybersecurity,"Java, Python, Machine Learning, SQL, Git, HTML",6,5,3+ Years,None,6,No,Punjab
+R0496,Jayant Bandi,M.Tech,Web Development,"SQL, Linux, Data Analysis, HTML, CSS, Python, Django, Flask",8,5,3+ Years,None,5,No,Maharashtra
+R0497,Indranil Halder,M.Tech,Software Engineering,"CSS, Java, AWS, Machine Learning, Python, C++",6,2,1–3 Years,None,5,Yes,Telangana
+R0498,Shalv Yadav,B.Sc IT,Cybersecurity,"Django, Git, React, SQL",4,4,3+ Years,Google Data Analytics,3,No,Rajasthan
+R0499,Rhea Ratta,M.Tech,Cybersecurity,"C++, Git, Data Analysis, React, Java, Django, Python, Flask",8,4,3+ Years,AWS Certified,4,Yes,Punjab
+R0500,Ishita Kuruvilla,B.Sc IT,Cybersecurity,"Linux, HTML, SQL, AWS, Data Analysis",5,4,3+ Years,None,4,No,Delhi
+R0501,Yakshit Venkataraman,MCA,Data Science,"Data Analysis, JavaScript, AWS, CSS, HTML, C++, Django",7,4,3+ Years,None,4,Yes,Delhi
+R0502,Ela Kunda,B.Sc IT,Software Engineering,"Django, JavaScript, SQL, AWS, Data Analysis, Machine Learning, HTML, Python",8,2,1–3 Years,Cisco CCNA,3,Yes,Telangana
+R0503,Devansh Chand,MCA,Web Development,"Python, CSS, Java, Django, Data Analysis, SQL, AWS, HTML",8,1,1–3 Years,AWS Certified,3,No,Gujarat
+R0504,Ritvik Koshy,B.Tech CSE,Cybersecurity,"Git, CSS, Django, React",4,0,Fresher,Cisco CCNA,2,No,Madhya Pradesh
+R0505,Tarini Raja,M.Tech,AI/ML,"CSS, SQL, HTML, Java, Flask",5,4,3+ Years,Cisco CCNA,6,No,Rajasthan
+R0506,Armaan Setty,M.Tech,AI/ML,"Machine Learning, Flask, Python, Git",4,4,3+ Years,IBM AI Certificate,4,Yes,Karnataka
+R0507,Nishith Khosla,MCA,AI/ML,"SQL, JavaScript, Linux, CSS, Machine Learning, React, HTML, Python",8,5,3+ Years,None,1,Yes,Rajasthan
+R0508,Miraan Suresh,MCA,Software Engineering,"React, HTML, CSS, Flask, Python",5,5,3+ Years,AWS Certified,4,Yes,Gujarat
+R0509,Nayantara Sawhney,B.Sc IT,Data Science,"Linux, SQL, React, C++, JavaScript, Django",6,4,3+ Years,Cisco CCNA,2,No,Delhi
+R0510,Samaira Wali,B.Sc IT,Data Science,"HTML, Java, SQL, Django, React, JavaScript",6,2,1–3 Years,IBM AI Certificate,4,Yes,Telangana
+R0511,Yasmin Dhillon,B.Tech CSE,Software Engineering,"Git, AWS, Django, CSS, HTML, SQL, Python",7,3,1–3 Years,Google Data Analytics,6,No,Telangana
+R0512,Zoya Iyer,M.Tech,AI/ML,"HTML, JavaScript, Machine Learning, SQL, C++, CSS, Python, Django",8,1,1–3 Years,AWS Certified,3,No,West Bengal
+R0513,Alisha Sachar,B.Tech CSE,Cybersecurity,"Java, AWS, SQL, Linux, HTML, JavaScript",6,2,1–3 Years,None,6,Yes,Delhi
+R0514,Shalv Kara,B.Sc IT,Software Engineering,"Machine Learning, Git, CSS, Data Analysis, AWS, C++, Flask",7,4,3+ Years,AWS Certified,2,Yes,Gujarat
+R0515,Mehul Biswas,MCA,Data Science,"Machine Learning, React, Python, SQL, CSS",5,0,Fresher,Google Data Analytics,2,Yes,Uttar Pradesh
+R0516,Zain Ramaswamy,B.Sc IT,AI/ML,"Machine Learning, C++, Django, Git, Java, JavaScript",6,3,1–3 Years,Google Data Analytics,2,Yes,Tamil Nadu
+R0517,Ahana  Chaudry,B.Sc IT,AI/ML,"Flask, AWS, Java, Linux, Git",5,1,1–3 Years,Google Data Analytics,6,No,Bihar
+R0518,Kartik Baral,BCA,Cybersecurity,"SQL, Linux, Java, Machine Learning, React, Data Analysis, C++, AWS",8,0,Fresher,Cisco CCNA,2,No,Delhi
+R0519,Riya Sethi,M.Tech,Web Development,"Data Analysis, Flask, Python, React",4,0,Fresher,Cisco CCNA,1,No,Telangana
+R0520,Aaryahi Bath,B.Sc IT,AI/ML,"Python, C++, React, JavaScript, AWS, Java",6,2,1–3 Years,Cisco CCNA,3,Yes,Telangana
+R0521,Arnav Saini,BCA,Cybersecurity,"React, Python, Linux, Git, Flask",5,5,3+ Years,IBM AI Certificate,1,Yes,Punjab
+R0522,Mamooty Som,M.Tech,Software Engineering,"HTML, AWS, SQL, Python, JavaScript",5,1,1–3 Years,None,4,No,Tamil Nadu
+R0523,Sahil Bhatnagar,BCA,Cybersecurity,"Machine Learning, Django, Java, Flask",4,1,1–3 Years,IBM AI Certificate,2,Yes,West Bengal
+R0524,Ira Dugar,B.Tech CSE,Data Science,"HTML, Data Analysis, C++, AWS, CSS",5,2,1–3 Years,None,4,Yes,West Bengal
+R0525,Mahika Bhalla,B.Sc IT,Cybersecurity,"CSS, React, C++, Git, Django, Java, Data Analysis",7,3,1–3 Years,None,5,No,Karnataka
+R0526,Armaan Thaman,B.Sc IT,Data Science,"CSS, HTML, React, Java, Python, JavaScript",6,5,3+ Years,Cisco CCNA,5,No,Maharashtra
+R0527,Keya Chakraborty,MCA,Software Engineering,"C++, HTML, Java, JavaScript, React, Flask, Git, Linux",8,0,Fresher,Cisco CCNA,1,No,Karnataka
+R0528,Amira Chatterjee,B.Sc IT,Web Development,"C++, HTML, AWS, React, CSS",5,3,1–3 Years,Google Data Analytics,4,No,Rajasthan
+R0529,Navya Raj,MCA,AI/ML,"CSS, HTML, Flask, Machine Learning",4,0,Fresher,None,5,No,Madhya Pradesh
+R0530,Zaina Lalla,BCA,Data Science,"React, Git, Flask, Machine Learning, Django, C++",6,1,1–3 Years,Google Data Analytics,4,Yes,Rajasthan
+R0531,Ivan Kaul,BCA,AI/ML,"Java, Git, Python, Flask",4,1,1–3 Years,IBM AI Certificate,6,No,Punjab
+R0532,Rhea Chatterjee,BCA,Cybersecurity,"Django, Data Analysis, Flask, Linux, C++",5,3,1–3 Years,AWS Certified,1,Yes,Tamil Nadu
+R0533,Jayan D’Alia,MCA,AI/ML,"SQL, HTML, AWS, Java, Git, CSS, Django",7,5,3+ Years,None,6,No,Tamil Nadu
+R0534,Indranil Johal,BCA,Software Engineering,"Flask, HTML, C++, React, CSS",5,3,1–3 Years,Cisco CCNA,6,Yes,Madhya Pradesh
+R0535,Oorja Raval,BCA,Software Engineering,"CSS, C++, Data Analysis, Git",4,5,3+ Years,AWS Certified,3,Yes,Tamil Nadu
+R0536,Advik Ramaswamy,MCA,AI/ML,"CSS, C++, SQL, Linux, React",5,5,3+ Years,Cisco CCNA,2,Yes,Madhya Pradesh
+R0537,Divyansh Gokhale,B.Tech CSE,Data Science,"Flask, Java, Git, SQL, Data Analysis, Django",6,0,Fresher,Google Data Analytics,5,Yes,Karnataka
+R0538,Jivika Jain,B.Tech CSE,Web Development,"C++, HTML, Linux, Flask",4,3,1–3 Years,Google Data Analytics,6,Yes,Delhi
+R0539,Zoya Kumar,MCA,AI/ML,"Linux, JavaScript, SQL, Java, Django, AWS, C++, Data Analysis",8,4,3+ Years,None,4,No,Telangana
+R0540,Urvi Gera,B.Tech CSE,Web Development,"Data Analysis, AWS, Machine Learning, C++, Linux, HTML",6,2,1–3 Years,Cisco CCNA,3,No,Gujarat
+R0541,Tarini Sastry,MCA,Software Engineering,"Data Analysis, Java, Flask, SQL, JavaScript, Machine Learning, C++, AWS",8,4,3+ Years,AWS Certified,2,No,Gujarat
+R0542,Azad Dua,M.Tech,Software Engineering,"Django, Flask, HTML, AWS, SQL, CSS, Data Analysis, Java",8,3,1–3 Years,None,1,Yes,Uttar Pradesh
+R0543,Vidur Barad,MCA,Cybersecurity,"Machine Learning, Data Analysis, Linux, AWS",4,3,1–3 Years,AWS Certified,2,Yes,Delhi
+R0544,Rania Venkatesh,MCA,AI/ML,"AWS, HTML, C++, Flask",4,1,1–3 Years,Cisco CCNA,3,Yes,Karnataka
+R0545,Ranbir Ahluwalia,B.Sc IT,Software Engineering,"Flask, C++, SQL, Linux, HTML, CSS",6,5,3+ Years,None,1,Yes,Bihar
+R0546,Devansh Biswas,MCA,Software Engineering,"SQL, Data Analysis, Flask, HTML, Linux, Django, Java, Machine Learning",8,4,3+ Years,None,3,No,Rajasthan
+R0547,Hrishita Bora,B.Sc IT,AI/ML,"HTML, Data Analysis, JavaScript, Django",4,5,3+ Years,AWS Certified,3,No,Karnataka
+R0548,Misha Rao,B.Sc IT,Web Development,"Linux, CSS, Django, SQL, Machine Learning, Git, AWS, React",8,1,1–3 Years,Google Data Analytics,3,No,Rajasthan
+R0549,Zeeshan Bhat,B.Sc IT,Data Science,"Linux, JavaScript, Flask, C++",4,5,3+ Years,Google Data Analytics,6,No,Madhya Pradesh
+R0550,Pranay Chakrabarti,B.Sc IT,Web Development,"AWS, Linux, Flask, React",4,3,1–3 Years,Cisco CCNA,4,Yes,Maharashtra
+R0551,Azad Kumer,M.Tech,Web Development,"React, Django, SQL, Git, Python, Machine Learning, C++, HTML",8,1,1–3 Years,None,2,Yes,Uttar Pradesh
+R0552,Divij Mahal,B.Sc IT,Web Development,"Git, HTML, Flask, Linux, AWS",5,3,1–3 Years,None,2,Yes,Gujarat
+R0553,Renee Kari,M.Tech,Software Engineering,"CSS, Java, HTML, Python, Django, Linux, Git, C++",8,2,1–3 Years,None,4,No,West Bengal
+R0554,Ivan Ramanathan,M.Tech,Web Development,"Linux, CSS, React, SQL",4,4,3+ Years,None,2,Yes,Telangana
+R0555,Ela Lall,MCA,Software Engineering,"Git, JavaScript, Data Analysis, Linux, AWS, Java",6,3,1–3 Years,Cisco CCNA,3,No,West Bengal
+R0556,Shalv Kale,M.Tech,Web Development,"C++, React, Git, AWS",4,2,1–3 Years,AWS Certified,4,Yes,Telangana
+R0557,Tara Hari,BCA,Cybersecurity,"Linux, HTML, Git, C++, AWS, Python, Machine Learning, Django",8,0,Fresher,AWS Certified,3,Yes,West Bengal
+R0558,Kartik Boase,B.Sc IT,AI/ML,"HTML, JavaScript, Java, SQL, Linux, React, CSS, Flask",8,1,1–3 Years,AWS Certified,6,No,Rajasthan
+R0559,Saira Chatterjee,MCA,Software Engineering,"AWS, Flask, Python, SQL, Machine Learning, CSS, Data Analysis",7,1,1–3 Years,Google Data Analytics,4,Yes,Telangana
+R0560,Sahil Anne,BCA,Data Science,"Flask, Java, HTML, JavaScript, Machine Learning, Linux",6,4,3+ Years,Cisco CCNA,1,Yes,Maharashtra
+R0561,Siya Sastry,MCA,AI/ML,"Machine Learning, JavaScript, React, Git, Java",5,0,Fresher,Cisco CCNA,4,No,Delhi
+R0562,Aarush Rana,M.Tech,Web Development,"AWS, HTML, Python, Java",4,0,Fresher,IBM AI Certificate,6,Yes,Maharashtra
+R0563,Divyansh Taneja,B.Tech CSE,Cybersecurity,"AWS, Machine Learning, SQL, Flask, CSS",5,4,3+ Years,IBM AI Certificate,5,No,Punjab
+R0564,Ojas Dua,M.Tech,Data Science,"Data Analysis, React, C++, Linux, JavaScript, Java",6,1,1–3 Years,IBM AI Certificate,1,Yes,Punjab
+R0565,Drishya Bhargava,M.Tech,Software Engineering,"Python, JavaScript, CSS, Data Analysis, C++, HTML",6,2,1–3 Years,Google Data Analytics,3,Yes,Tamil Nadu
+R0566,Biju Batra,BCA,Web Development,"SQL, AWS, Flask, Python, C++",5,3,1–3 Years,Cisco CCNA,3,Yes,Karnataka
+R0567,Purab Vaidya,M.Tech,Data Science,"Linux, Machine Learning, CSS, AWS, Flask, Java, Git",7,5,3+ Years,AWS Certified,5,No,Gujarat
+R0568,Sara Shankar,B.Tech CSE,Cybersecurity,"Flask, CSS, AWS, Data Analysis, JavaScript, Java",6,0,Fresher,IBM AI Certificate,3,Yes,Madhya Pradesh
+R0569,Amira Amble,MCA,Software Engineering,"Linux, Django, HTML, CSS",4,0,Fresher,Google Data Analytics,1,Yes,Karnataka
+R0570,Abram Rana,M.Tech,Cybersecurity,"Machine Learning, SQL, JavaScript, React, Django, C++",6,4,3+ Years,None,5,No,Maharashtra
+R0571,Piya Sur,MCA,AI/ML,"C++, CSS, React, HTML, Python, JavaScript, Java",7,5,3+ Years,IBM AI Certificate,3,No,Tamil Nadu
+R0572,Kartik Agarwal,B.Tech CSE,Cybersecurity,"Django, JavaScript, SQL, Linux, C++",5,5,3+ Years,None,5,Yes,Punjab
+R0573,Yashvi Srivastava,B.Tech CSE,Data Science,"SQL, Linux, Django, C++, CSS",5,1,1–3 Years,Cisco CCNA,1,No,Bihar
+R0574,Rania Golla,B.Sc IT,Web Development,"Linux, Data Analysis, Flask, Git, Python",5,1,1–3 Years,AWS Certified,1,Yes,Bihar
+R0575,Aarna Rau,B.Tech CSE,Web Development,"Java, Data Analysis, Django, Machine Learning, React, Linux, CSS",7,3,1–3 Years,Google Data Analytics,4,No,Tamil Nadu
+R0576,Shray Wable,B.Tech CSE,Cybersecurity,"Python, Git, HTML, Data Analysis, AWS",5,3,1–3 Years,Google Data Analytics,3,No,Uttar Pradesh
+R0577,Farhan Mangal,MCA,Cybersecurity,"Data Analysis, Machine Learning, AWS, C++, React, Python",6,0,Fresher,Cisco CCNA,6,Yes,Punjab
+R0578,Rati Dave,MCA,AI/ML,"Django, Python, CSS, Java, C++, React",6,5,3+ Years,Cisco CCNA,4,No,Bihar
+R0579,Veer Kalla,B.Sc IT,AI/ML,"C++, AWS, Git, Django, Flask, JavaScript",6,2,1–3 Years,IBM AI Certificate,4,Yes,Punjab
+R0580,Mohanlal Soni,BCA,Cybersecurity,"CSS, JavaScript, Django, AWS",4,2,1–3 Years,Google Data Analytics,5,Yes,West Bengal
+R0581,Ahana  Wason,B.Sc IT,Software Engineering,"AWS, Linux, C++, HTML, React",5,0,Fresher,Google Data Analytics,3,Yes,Karnataka
+R0582,Siya Gour,BCA,Data Science,"Python, Java, C++, JavaScript",4,3,1–3 Years,AWS Certified,3,No,Uttar Pradesh
+R0583,Rania Batta,B.Tech CSE,Web Development,"AWS, HTML, React, Flask, C++",5,4,3+ Years,Google Data Analytics,6,Yes,Telangana
+R0584,Lavanya Dutt,BCA,Data Science,"Data Analysis, SQL, AWS, Git, JavaScript, Linux, React, C++",8,5,3+ Years,Cisco CCNA,5,Yes,Maharashtra
+R0585,Vaibhav Sule,MCA,AI/ML,"JavaScript, Python, React, CSS, SQL",5,4,3+ Years,Google Data Analytics,6,Yes,West Bengal
+R0586,Ehsaan Dey,MCA,AI/ML,"CSS, Python, React, Machine Learning, HTML",5,2,1–3 Years,Google Data Analytics,3,No,Madhya Pradesh
+R0587,Aarav Biswas,BCA,AI/ML,"Django, Flask, Java, Python",4,2,1–3 Years,Google Data Analytics,1,Yes,Karnataka
+R0588,Charvi Sule,MCA,AI/ML,"Data Analysis, C++, JavaScript, HTML, CSS, Java",6,3,1–3 Years,None,5,No,Bihar
+R0589,Ayesha Khatri,MCA,Data Science,"JavaScript, Java, AWS, HTML, Data Analysis, CSS, SQL",7,5,3+ Years,AWS Certified,6,Yes,Madhya Pradesh
+R0590,Hunar Sekhon,B.Sc IT,AI/ML,"Linux, Git, React, JavaScript",4,3,1–3 Years,AWS Certified,6,Yes,Madhya Pradesh
+R0591,Chirag Kibe,M.Tech,Data Science,"AWS, Data Analysis, Linux, React, JavaScript",5,0,Fresher,Google Data Analytics,4,Yes,Bihar
+R0592,Sahil Bala,MCA,Cybersecurity,"C++, Git, CSS, Machine Learning, HTML, Flask, Django",7,5,3+ Years,Cisco CCNA,5,No,Bihar
+R0593,Pranay Behl,M.Tech,Data Science,"CSS, Git, AWS, Machine Learning, React, JavaScript, SQL",7,5,3+ Years,AWS Certified,1,No,Bihar
+R0594,Yasmin Mangal,B.Sc IT,Web Development,"Linux, Java, C++, CSS, React, Django",6,0,Fresher,Cisco CCNA,3,Yes,Karnataka
+R0595,Biju Jani,M.Tech,Data Science,"Machine Learning, React, Git, Python, HTML, C++",6,0,Fresher,AWS Certified,5,Yes,Delhi
+R0596,Indrajit Krish,M.Tech,AI/ML,"JavaScript, SQL, React, Flask, Data Analysis, AWS, Java, HTML",8,4,3+ Years,None,6,No,Maharashtra
+R0597,Jayan Tailor,M.Tech,Web Development,"React, JavaScript, Python, Data Analysis, Git, C++",6,3,1–3 Years,Cisco CCNA,4,No,Rajasthan
+R0598,Aarav Gole,M.Tech,Data Science,"C++, Git, JavaScript, HTML, Python, AWS, Java, SQL",8,1,1–3 Years,AWS Certified,6,Yes,Punjab
+R0599,Shlok Sengupta,MCA,Software Engineering,"Django, Data Analysis, AWS, Python, Linux, HTML, Flask, Git",8,2,1–3 Years,Google Data Analytics,4,No,Bihar
+R0600,Vihaan Desai,BCA,Cybersecurity,"Flask, Java, Linux, Data Analysis, Python, AWS",6,5,3+ Years,Cisco CCNA,1,No,Bihar
+R0601,Anahita Bhat,M.Tech,Software Engineering,"SQL, Java, AWS, HTML",4,3,1–3 Years,AWS Certified,3,Yes,Telangana
+R0602,Shalv Singh,BCA,Web Development,"Java, Linux, SQL, CSS, Python",5,2,1–3 Years,Google Data Analytics,3,No,Punjab
+R0603,Romil Madan,BCA,Web Development,"AWS, Linux, Django, SQL, Flask, CSS, HTML",7,0,Fresher,None,6,Yes,Delhi
+R0604,Lakshit Bora,BCA,Data Science,"C++, Flask, Linux, HTML, Python",5,4,3+ Years,AWS Certified,1,No,Bihar
+R0605,Jivika Shroff,M.Tech,Data Science,"React, Linux, C++, AWS, Git",5,2,1–3 Years,Cisco CCNA,5,Yes,Telangana
+R0606,Badal Dass,MCA,AI/ML,"Linux, CSS, SQL, Python, HTML",5,5,3+ Years,None,2,No,Tamil Nadu
+R0607,Shalv Chahal,M.Tech,Data Science,"Python, HTML, Data Analysis, Django, AWS, Java, Git",7,3,1–3 Years,Google Data Analytics,2,Yes,West Bengal
+R0608,Taimur Sagar,B.Sc IT,Web Development,"Git, Java, Flask, Machine Learning",4,1,1–3 Years,Google Data Analytics,4,No,Tamil Nadu
+R0609,Dharmajan Chahal,MCA,Web Development,"Python, HTML, Machine Learning, JavaScript, Git, Linux, Flask",7,2,1–3 Years,None,6,No,Delhi
+R0610,Jiya Dave,MCA,AI/ML,"Flask, AWS, HTML, C++",4,1,1–3 Years,None,4,Yes,Bihar
+R0611,Anvi Chaudhuri,B.Tech CSE,Cybersecurity,"Data Analysis, HTML, Java, AWS, Machine Learning",5,0,Fresher,AWS Certified,5,No,Karnataka
+R0612,Sana Jani,B.Tech CSE,Software Engineering,"JavaScript, AWS, Django, Python, C++",5,4,3+ Years,Google Data Analytics,3,Yes,Uttar Pradesh
+R0613,Divyansh Cheema,M.Tech,Data Science,"React, Linux, Data Analysis, AWS, Python, Flask",6,5,3+ Years,AWS Certified,4,No,Gujarat
+R0614,Anahita Ratti,B.Tech CSE,AI/ML,"Machine Learning, HTML, Data Analysis, CSS, Java, Git",6,5,3+ Years,Google Data Analytics,3,Yes,Rajasthan
+R0615,Nirvaan Kaur,M.Tech,Cybersecurity,"AWS, Flask, Data Analysis, SQL, Python, CSS",6,3,1–3 Years,AWS Certified,3,No,Gujarat
+R0616,Samiha Kaul,M.Tech,Web Development,"JavaScript, CSS, Data Analysis, HTML",4,3,1–3 Years,Cisco CCNA,5,No,West Bengal
+R0617,Myra Bhatti,BCA,AI/ML,"Git, SQL, AWS, Linux, JavaScript",5,0,Fresher,Google Data Analytics,3,Yes,West Bengal
+R0618,Jayan Sha,MCA,Web Development,"Flask, Machine Learning, Django, AWS, JavaScript",5,5,3+ Years,AWS Certified,6,No,Rajasthan
+R0619,Nirvaan Wali,B.Sc IT,Software Engineering,"Python, Git, Linux, Machine Learning, Data Analysis, Flask, CSS, Django",8,2,1–3 Years,Google Data Analytics,3,No,Maharashtra
+R0620,Misha Amble,B.Tech CSE,Data Science,"Django, C++, Machine Learning, Java",4,3,1–3 Years,AWS Certified,6,Yes,Tamil Nadu
+R0621,Mannat Bhat,B.Tech CSE,AI/ML,"Git, JavaScript, C++, SQL",4,1,1–3 Years,Cisco CCNA,3,No,Bihar
+R0622,Reyansh Raja,M.Tech,Web Development,"React, AWS, Java, C++, Machine Learning, CSS, Django, Flask",8,3,1–3 Years,AWS Certified,4,No,Punjab
+R0623,Priyansh Sahni,BCA,Cybersecurity,"AWS, Flask, CSS, C++, Data Analysis, SQL, React",7,5,3+ Years,Google Data Analytics,2,No,Karnataka
+R0624,Armaan Bala,BCA,Cybersecurity,"Flask, Java, JavaScript, SQL, Data Analysis",5,3,1–3 Years,AWS Certified,4,No,Karnataka
+R0625,Veer Choudhary,B.Sc IT,AI/ML,"CSS, Linux, SQL, Git, Machine Learning",5,4,3+ Years,IBM AI Certificate,6,No,Karnataka
+R0626,Eva Johal,B.Tech CSE,Cybersecurity,"CSS, AWS, Django, Data Analysis, Linux, Machine Learning, Flask, C++",8,1,1–3 Years,None,3,No,Uttar Pradesh
+R0627,Alisha Baral,B.Tech CSE,AI/ML,"Data Analysis, Java, Linux, SQL, Python, AWS, CSS",7,1,1–3 Years,Google Data Analytics,4,Yes,West Bengal
+R0628,Tarini Shere,B.Sc IT,Software Engineering,"Data Analysis, Machine Learning, Git, C++, Linux, Python",6,2,1–3 Years,IBM AI Certificate,3,No,Rajasthan
+R0629,Emir Amble,B.Tech CSE,AI/ML,"React, Linux, Python, Java, Data Analysis",5,4,3+ Years,Cisco CCNA,6,No,Delhi
+R0630,Adira Chana,MCA,Data Science,"Machine Learning, AWS, C++, Flask, Git, Data Analysis",6,0,Fresher,Cisco CCNA,1,Yes,Gujarat
+R0631,Ivana Suri,BCA,Cybersecurity,"SQL, Linux, Data Analysis, AWS",4,4,3+ Years,AWS Certified,1,No,Telangana
+R0632,Stuvan Bumb,MCA,Web Development,"HTML, Python, Machine Learning, React, Java, SQL",6,1,1–3 Years,IBM AI Certificate,3,Yes,Madhya Pradesh
+R0633,Devansh Bera,BCA,Software Engineering,"SQL, CSS, Java, HTML",4,1,1–3 Years,AWS Certified,1,Yes,Maharashtra
+R0634,Eshani Lala,B.Tech CSE,Data Science,"Linux, Data Analysis, Machine Learning, Python, AWS, React, Java",7,4,3+ Years,Google Data Analytics,3,No,Gujarat
+R0635,Vanya Batra,MCA,Web Development,"AWS, SQL, Data Analysis, Flask",4,0,Fresher,IBM AI Certificate,4,Yes,Madhya Pradesh
+R0636,Jayant Savant,B.Tech CSE,AI/ML,"Python, Django, Machine Learning, JavaScript, CSS, HTML",6,1,1–3 Years,Google Data Analytics,2,No,Gujarat
+R0637,Vritika Thakkar,B.Sc IT,Web Development,"C++, SQL, Linux, Python, Git, Machine Learning, Flask",7,1,1–3 Years,Cisco CCNA,1,Yes,West Bengal
+R0638,Lavanya Wable,M.Tech,AI/ML,"Git, Django, SQL, React, Data Analysis",5,2,1–3 Years,Google Data Analytics,1,Yes,Gujarat
+R0639,Ojas Manda,M.Tech,Data Science,"JavaScript, Git, Java, SQL",4,2,1–3 Years,None,2,Yes,Bihar
+R0640,Taran Sawhney,BCA,Software Engineering,"Linux, C++, HTML, AWS, Python, React",6,2,1–3 Years,Google Data Analytics,2,No,Bihar
+R0641,Piya Kara,MCA,Cybersecurity,"Python, Linux, Data Analysis, AWS, Flask, C++, Django",7,5,3+ Years,None,4,Yes,West Bengal
+R0642,Kashvi Bhalla,MCA,Software Engineering,"Django, Java, AWS, JavaScript, Python, Flask, CSS, Git",8,3,1–3 Years,None,3,Yes,Tamil Nadu
+R0643,Yakshit Vasa,M.Tech,Cybersecurity,"Django, SQL, Linux, CSS, C++, Machine Learning, Data Analysis, Python",8,5,3+ Years,None,5,Yes,Maharashtra
+R0644,Bhavin Dora,BCA,Software Engineering,"Linux, AWS, Java, HTML, JavaScript",5,0,Fresher,IBM AI Certificate,3,No,Rajasthan
+R0645,Navya Balasubramanian,B.Tech CSE,Data Science,"Machine Learning, C++, Java, CSS, Linux, Django, Flask",7,3,1–3 Years,AWS Certified,5,No,West Bengal
+R0646,Hansh Lata,M.Tech,AI/ML,"AWS, Data Analysis, Linux, Machine Learning, Django, Java",6,5,3+ Years,None,5,No,Karnataka
+R0647,Indrans Mani,BCA,Web Development,"Django, Java, React, Machine Learning, Git, Python, SQL, AWS",8,3,1–3 Years,AWS Certified,3,Yes,Tamil Nadu
+R0648,Tejas Subramaniam,B.Sc IT,Cybersecurity,"SQL, JavaScript, Java, Data Analysis, AWS, Machine Learning, Python, HTML",8,4,3+ Years,Google Data Analytics,1,Yes,Uttar Pradesh
+R0649,Riaan Boase,B.Tech CSE,Software Engineering,"Machine Learning, HTML, CSS, AWS, C++",5,5,3+ Years,IBM AI Certificate,2,Yes,Gujarat
+R0650,Lakshit Dugar,BCA,Cybersecurity,"Linux, Git, HTML, Python, Data Analysis",5,1,1–3 Years,AWS Certified,1,No,Gujarat
+R0651,Aarush Dayal,B.Sc IT,Data Science,"Flask, JavaScript, CSS, Java, C++, Linux, SQL",7,0,Fresher,IBM AI Certificate,4,Yes,Punjab
+R0652,Mehul Sharma,M.Tech,AI/ML,"Data Analysis, Flask, AWS, Java",4,2,1–3 Years,Google Data Analytics,6,Yes,Bihar
+R0653,Riya Chandra,B.Sc IT,Data Science,"Flask, Django, React, Linux",4,5,3+ Years,Cisco CCNA,3,Yes,Punjab
+R0654,Advik Dhaliwal,B.Sc IT,Cybersecurity,"Python, JavaScript, React, Java, Machine Learning, Django",6,0,Fresher,AWS Certified,4,Yes,Telangana
+R0655,Siya Rana,BCA,Web Development,"JavaScript, Java, Git, React, HTML, Python",6,0,Fresher,None,6,Yes,Tamil Nadu
+R0656,Zain Sandhu,M.Tech,Web Development,"JavaScript, Machine Learning, Django, Git, React, AWS, Flask, Java",8,4,3+ Years,None,2,No,Uttar Pradesh
+R0657,Elakshi Jaggi,BCA,Software Engineering,"React, Git, SQL, AWS, Machine Learning, Linux, Python, C++",8,5,3+ Years,Cisco CCNA,2,Yes,Uttar Pradesh
+R0658,Kashvi Chaudhary,MCA,Data Science,"React, Data Analysis, AWS, C++, Machine Learning, Java, SQL, Flask",8,0,Fresher,Cisco CCNA,4,No,Tamil Nadu
+R0659,Zaina Wagle,B.Tech CSE,Cybersecurity,"Java, Linux, Flask, Django, SQL, Machine Learning, AWS",7,0,Fresher,AWS Certified,2,Yes,West Bengal
+R0660,Anvi Rattan,B.Sc IT,Software Engineering,"Git, Flask, Java, Django, Data Analysis, Python, SQL, HTML",8,2,1–3 Years,Google Data Analytics,2,No,Rajasthan
+R0661,Mishti Chandran,B.Sc IT,Web Development,"Python, Linux, Machine Learning, Git, C++, AWS, SQL, Data Analysis",8,5,3+ Years,Cisco CCNA,5,Yes,Uttar Pradesh
+R0662,Madhup Gandhi,B.Sc IT,Data Science,"Django, HTML, Flask, React, Python, Git, CSS",7,3,1–3 Years,Google Data Analytics,1,No,Rajasthan
+R0663,Stuvan Shukla,MCA,Web Development,"C++, JavaScript, Machine Learning, React, HTML, Flask, Data Analysis, SQL",8,1,1–3 Years,IBM AI Certificate,1,No,Maharashtra
+R0664,Reyansh Gupta,MCA,Data Science,"React, Linux, C++, Data Analysis, AWS, Python, Java",7,2,1–3 Years,AWS Certified,4,No,Punjab
+R0665,Neysa Maharaj,M.Tech,Software Engineering,"Git, Linux, Python, C++, React, HTML, Machine Learning, Django",8,2,1–3 Years,Google Data Analytics,5,No,West Bengal
+R0666,Ehsaan Kar,BCA,Data Science,"CSS, JavaScript, Machine Learning, AWS, Data Analysis, HTML, Django",7,2,1–3 Years,None,6,No,Maharashtra
+R0667,Abram Soni,B.Tech CSE,Software Engineering,"Flask, SQL, C++, CSS",4,2,1–3 Years,Cisco CCNA,2,No,Maharashtra
+R0668,Indranil Krishnan,B.Sc IT,Data Science,"C++, Flask, SQL, Linux, Data Analysis, Django, Java, CSS",8,4,3+ Years,Cisco CCNA,6,Yes,Telangana
+R0669,Tara Grover,M.Tech,Data Science,"Linux, Machine Learning, C++, HTML, Git, Java, CSS",7,2,1–3 Years,IBM AI Certificate,4,Yes,Telangana
+R0670,Hazel Savant,BCA,AI/ML,"Data Analysis, Linux, Django, Python, Flask, Java, Git, AWS",8,4,3+ Years,Google Data Analytics,1,No,Punjab
+R0671,Ahana  Gaba,B.Sc IT,AI/ML,"React, Django, Git, JavaScript",4,4,3+ Years,Google Data Analytics,4,No,Delhi
+R0672,Mahika Kohli,MCA,Data Science,"Java, Flask, CSS, React, Data Analysis, C++, AWS, Python",8,0,Fresher,AWS Certified,3,No,Karnataka
+R0673,Nirvi Raju,MCA,AI/ML,"Java, React, C++, Django, AWS, Machine Learning, JavaScript, Python",8,3,1–3 Years,AWS Certified,3,Yes,Tamil Nadu
+R0674,Yashvi Dhaliwal,B.Tech CSE,Data Science,"Java, Python, Flask, React, Git",5,5,3+ Years,AWS Certified,4,Yes,Rajasthan
+R0675,Rasha Hans,MCA,Cybersecurity,"AWS, Machine Learning, Git, Java, Django, JavaScript, HTML",7,5,3+ Years,None,4,No,Punjab
+R0676,Zeeshan Thaker,BCA,Web Development,"HTML, Machine Learning, SQL, Data Analysis, Flask",5,5,3+ Years,Cisco CCNA,4,Yes,Karnataka
+R0677,Amani Khurana,M.Tech,Web Development,"Machine Learning, Linux, CSS, Django, JavaScript, SQL, HTML",7,1,1–3 Years,IBM AI Certificate,1,Yes,Punjab
+R0678,Advik Tella,M.Tech,Software Engineering,"Git, Data Analysis, Java, HTML, Flask, React, Django",7,1,1–3 Years,Google Data Analytics,4,No,Uttar Pradesh
+R0679,Vritika Mannan,M.Tech,Web Development,"Machine Learning, C++, React, Java",4,0,Fresher,Cisco CCNA,3,Yes,Telangana
+R0680,Nishith Chakrabarti,M.Tech,AI/ML,"Flask, React, Machine Learning, Data Analysis, AWS",5,1,1–3 Years,IBM AI Certificate,5,No,Telangana
+R0681,Rohan Devi,BCA,Web Development,"C++, Git, SQL, React, HTML, Machine Learning",6,2,1–3 Years,AWS Certified,6,Yes,Tamil Nadu
+R0682,Kartik Sodhi,MCA,AI/ML,"Flask, JavaScript, Machine Learning, CSS, SQL, C++, Java",7,0,Fresher,AWS Certified,5,Yes,Telangana
+R0683,Anahita Shukla,M.Tech,Data Science,"Java, JavaScript, Django, SQL",4,5,3+ Years,Cisco CCNA,1,No,Delhi
+R0684,Ira Wable,BCA,Data Science,"Machine Learning, Java, Python, Django, Data Analysis, JavaScript",6,5,3+ Years,Google Data Analytics,2,Yes,Rajasthan
+R0685,Suhana Dixit,BCA,Software Engineering,"C++, Java, Git, CSS, Python, JavaScript, Data Analysis, HTML",8,5,3+ Years,IBM AI Certificate,5,No,Delhi
+R0686,Onkar Manda,MCA,Software Engineering,"HTML, SQL, Git, C++, Java, JavaScript, Python",7,1,1–3 Years,None,5,No,Karnataka
+R0687,Indranil Badami,B.Tech CSE,AI/ML,"Java, Python, CSS, Flask",4,5,3+ Years,Google Data Analytics,5,No,Gujarat
+R0688,Baiju Sastry,MCA,Cybersecurity,"React, Python, Git, SQL, C++, Linux, HTML, CSS",8,4,3+ Years,Cisco CCNA,4,No,Madhya Pradesh
+R0689,Reyansh Sharaf,MCA,Web Development,"React, Django, AWS, Git",4,4,3+ Years,None,5,No,Madhya Pradesh
+R0690,Umang Lal,BCA,Web Development,"Data Analysis, HTML, Java, AWS, Python, C++, Git",7,5,3+ Years,Google Data Analytics,1,No,Delhi
+R0691,Devansh Singh,M.Tech,Cybersecurity,"SQL, Python, Git, Flask, CSS, HTML, Machine Learning",7,3,1–3 Years,IBM AI Certificate,4,No,Telangana
+R0692,Madhup Dube,M.Tech,Software Engineering,"JavaScript, CSS, Machine Learning, Python",4,1,1–3 Years,Google Data Analytics,2,Yes,Bihar
+R0693,Dishani Lal,BCA,Cybersecurity,"C++, Data Analysis, Git, React",4,1,1–3 Years,AWS Certified,2,Yes,Delhi
+R0694,Jhanvi Kamdar,B.Tech CSE,Data Science,"Django, CSS, HTML, SQL, React, Linux, Machine Learning",7,1,1–3 Years,AWS Certified,5,No,Tamil Nadu
+R0695,Shanaya Raval,B.Tech CSE,Web Development,"Git, AWS, Django, React, Flask, Data Analysis",6,5,3+ Years,None,5,Yes,Maharashtra
+R0696,Vivaan Rege,B.Tech CSE,Data Science,"Data Analysis, Python, Java, C++, Linux, AWS, Git",7,1,1–3 Years,None,1,Yes,Bihar
+R0697,Diya Roy,B.Tech CSE,AI/ML,"Linux, CSS, Machine Learning, React, Flask, Git",6,3,1–3 Years,Google Data Analytics,3,Yes,Tamil Nadu
+R0698,Dhruv Chacko,BCA,Software Engineering,"CSS, AWS, Python, Machine Learning, C++, Java",6,3,1–3 Years,AWS Certified,4,No,Telangana
+R0699,Kimaya Tak,MCA,Cybersecurity,"Git, JavaScript, CSS, Python, C++, Machine Learning",6,2,1–3 Years,Cisco CCNA,4,Yes,Telangana
+R0700,Hunar Bumb,BCA,Data Science,"Flask, JavaScript, Java, Django, C++, React, Python, AWS",8,2,1–3 Years,AWS Certified,4,Yes,Tamil Nadu
+R0701,Prisha Malhotra,MCA,Software Engineering,"JavaScript, SQL, Git, Python",4,4,3+ Years,IBM AI Certificate,6,Yes,Uttar Pradesh
+R0702,Eva Rajan,M.Tech,AI/ML,"JavaScript, AWS, Python, React, C++, SQL, Linux, CSS",8,5,3+ Years,Cisco CCNA,6,Yes,Rajasthan
+R0703,Saira Balakrishnan,BCA,Web Development,"CSS, Data Analysis, Python, SQL",4,1,1–3 Years,Cisco CCNA,3,No,Karnataka
+R0704,Manikya Karan,M.Tech,Web Development,"Flask, Git, SQL, C++, HTML, Data Analysis",6,4,3+ Years,Google Data Analytics,1,Yes,Karnataka
+R0705,Devansh Goyal,B.Tech CSE,Web Development,"SQL, Machine Learning, C++, AWS, CSS, Java, Flask, HTML",8,4,3+ Years,Cisco CCNA,2,No,Maharashtra
+R0706,Saksham Rattan,M.Tech,Cybersecurity,"Java, Python, React, Git, Flask, Django, CSS, C++",8,2,1–3 Years,AWS Certified,4,Yes,Delhi
+R0707,Keya Chaudhary,BCA,Software Engineering,"CSS, C++, Django, React",4,1,1–3 Years,None,5,Yes,Karnataka
+R0708,Nakul Badal,BCA,AI/ML,"Linux, C++, Machine Learning, Git, Django",5,0,Fresher,IBM AI Certificate,5,No,Punjab
+R0709,Riaan Dash,BCA,Web Development,"CSS, React, Python, SQL",4,3,1–3 Years,Google Data Analytics,3,Yes,Punjab
+R0710,Tarini Kalla,M.Tech,Data Science,"Python, Machine Learning, AWS, Linux, Data Analysis",5,5,3+ Years,IBM AI Certificate,4,Yes,West Bengal
+R0711,Hansh Keer,MCA,AI/ML,"SQL, Java, Data Analysis, HTML, C++, JavaScript, CSS",7,5,3+ Years,None,6,Yes,Bihar
+R0712,Ishita Chaudhary,B.Sc IT,AI/ML,"JavaScript, Java, HTML, Data Analysis, AWS, React, C++, Django",8,5,3+ Years,Google Data Analytics,2,No,Madhya Pradesh
+R0713,Gokul Dugar,BCA,Web Development,"Data Analysis, AWS, Python, React",4,2,1–3 Years,None,2,No,Delhi
+R0714,Vaibhav Kurian,M.Tech,Software Engineering,"AWS, C++, Linux, Python, Git, JavaScript, SQL",7,0,Fresher,IBM AI Certificate,5,No,Bihar
+R0715,Ishita Bail,M.Tech,Data Science,"Git, Django, React, JavaScript, C++, Linux, AWS, Machine Learning",8,4,3+ Years,AWS Certified,2,No,Madhya Pradesh
+R0716,Diya Sethi,B.Sc IT,Cybersecurity,"Python, C++, Data Analysis, SQL, Machine Learning, Git, HTML, AWS",8,0,Fresher,Google Data Analytics,5,Yes,Maharashtra
+R0717,Tarini Ramakrishnan,B.Tech CSE,AI/ML,"HTML, Linux, React, Java, Flask, Django",6,5,3+ Years,AWS Certified,3,Yes,Uttar Pradesh
+R0718,Pihu Halder,B.Sc IT,AI/ML,"Git, Flask, Python, Django, Data Analysis",5,3,1–3 Years,Cisco CCNA,4,No,Delhi
+R0719,Drishya Datta,B.Sc IT,Software Engineering,"Django, React, JavaScript, HTML, SQL, AWS, Data Analysis",7,5,3+ Years,None,4,Yes,West Bengal
+R0720,Tara Bahri,M.Tech,Web Development,"JavaScript, AWS, Django, C++",4,5,3+ Years,Google Data Analytics,4,Yes,Karnataka
+R0721,Gatik Halder,B.Tech CSE,AI/ML,"AWS, SQL, Flask, Python, Java, C++",6,5,3+ Years,Cisco CCNA,4,Yes,Rajasthan
+R0722,Chirag Rajagopalan,B.Sc IT,AI/ML,"Flask, Git, Java, Python, React, AWS, HTML",7,4,3+ Years,Cisco CCNA,3,Yes,West Bengal
+R0723,Advika Sahni,BCA,Web Development,"Java, Machine Learning, Git, JavaScript",4,2,1–3 Years,AWS Certified,6,No,Rajasthan
+R0724,Ayesha Sinha,B.Sc IT,AI/ML,"React, Java, Django, JavaScript, HTML",5,4,3+ Years,Cisco CCNA,5,No,West Bengal
+R0725,Nitara Barman,M.Tech,AI/ML,"Java, Flask, Linux, Data Analysis, AWS, JavaScript",6,5,3+ Years,Google Data Analytics,2,Yes,Gujarat
+R0726,Madhav Chandra,MCA,Web Development,"Data Analysis, Django, AWS, C++, Machine Learning, React, HTML",7,2,1–3 Years,IBM AI Certificate,5,No,Rajasthan
+R0727,Vidur Varghese,B.Sc IT,Data Science,"Linux, JavaScript, C++, Data Analysis, Machine Learning, Git, CSS",7,1,1–3 Years,AWS Certified,4,Yes,Rajasthan
+R0728,Shalv Chawla,MCA,Cybersecurity,"C++, Python, React, Java, CSS",5,3,1–3 Years,Google Data Analytics,3,Yes,Madhya Pradesh
+R0729,Ivan Chana,MCA,Web Development,"Machine Learning, JavaScript, Git, Django, SQL, Java, CSS",7,2,1–3 Years,AWS Certified,2,Yes,Telangana
+R0730,Heer Bassi,B.Sc IT,Web Development,"JavaScript, HTML, CSS, SQL, AWS, Python",6,2,1–3 Years,None,4,No,Telangana
+R0731,Advik Luthra,MCA,Data Science,"Django, AWS, C++, CSS, HTML, Java, Linux",7,1,1–3 Years,IBM AI Certificate,4,Yes,Bihar
+R0732,Dhanuk Kala,BCA,AI/ML,"Git, SQL, HTML, Flask, Python, React, C++",7,5,3+ Years,IBM AI Certificate,3,No,Karnataka
+R0733,Shamik Talwar,M.Tech,Data Science,"Java, Flask, Linux, C++, Machine Learning",5,0,Fresher,AWS Certified,1,No,Telangana
+R0734,Inaaya  Sathe,MCA,Cybersecurity,"AWS, CSS, Flask, Git",4,5,3+ Years,Cisco CCNA,6,No,Delhi
+R0735,Sana Mandal,M.Tech,Software Engineering,"Linux, Data Analysis, HTML, JavaScript, Java, Machine Learning",6,0,Fresher,AWS Certified,2,Yes,Telangana
+R0736,Mishti Kamdar,B.Sc IT,Web Development,"Machine Learning, HTML, Flask, CSS",4,1,1–3 Years,Cisco CCNA,4,No,Bihar
+R0737,Badal Kamdar,M.Tech,Data Science,"JavaScript, React, C++, AWS, SQL, CSS, Flask, Linux",8,1,1–3 Years,Cisco CCNA,3,No,Bihar
+R0738,Advika Dhillon,B.Sc IT,Cybersecurity,"SQL, Linux, C++, Data Analysis, Java, JavaScript",6,0,Fresher,IBM AI Certificate,6,Yes,Bihar
+R0739,Advika Balakrishnan,BCA,Data Science,"Java, Python, AWS, SQL, Data Analysis, Machine Learning, HTML, C++",8,1,1–3 Years,AWS Certified,1,Yes,Bihar
+R0740,Lakshay Kadakia,MCA,Data Science,"Django, Java, React, SQL, C++",5,2,1–3 Years,Google Data Analytics,1,Yes,Tamil Nadu
+R0741,Urvi Roy,MCA,Data Science,"Django, HTML, Flask, Machine Learning, JavaScript, Git, Data Analysis",7,0,Fresher,IBM AI Certificate,3,No,West Bengal
+R0742,Vedika Chaudhry,B.Tech CSE,Web Development,"React, HTML, SQL, AWS, Java, Git, JavaScript, CSS",8,3,1–3 Years,Google Data Analytics,5,Yes,Punjab
+R0743,Riaan Khanna,B.Sc IT,Software Engineering,"Java, Python, C++, Linux, Machine Learning, HTML, Flask, React",8,3,1–3 Years,IBM AI Certificate,1,No,Delhi
+R0744,Shray Bhalla,BCA,Web Development,"React, AWS, JavaScript, CSS, Data Analysis, Django, Python",7,4,3+ Years,AWS Certified,3,No,Telangana
+R0745,Arhaan Ram,B.Sc IT,AI/ML,"HTML, Linux, Java, C++, Python",5,1,1–3 Years,IBM AI Certificate,6,Yes,Tamil Nadu
+R0746,Alisha Bumb,B.Tech CSE,Data Science,"SQL, Data Analysis, Machine Learning, HTML, AWS, C++, Django, Git",8,1,1–3 Years,AWS Certified,5,Yes,Karnataka
+R0747,Aniruddh Sharma,B.Sc IT,Data Science,"Flask, Python, CSS, AWS, Data Analysis",5,2,1–3 Years,Google Data Analytics,5,Yes,Karnataka
+R0748,Arnav Khurana,B.Sc IT,Data Science,"Linux, Machine Learning, JavaScript, SQL, Python, Java, CSS, Flask",8,5,3+ Years,IBM AI Certificate,3,Yes,Maharashtra
+R0749,Vanya Saha,BCA,Data Science,"Python, Flask, JavaScript, CSS, Java, Data Analysis, Git, C++",8,0,Fresher,Cisco CCNA,2,Yes,Madhya Pradesh
+R0750,Kaira Lad,B.Sc IT,Cybersecurity,"Java, Git, React, SQL, Machine Learning, C++",6,0,Fresher,IBM AI Certificate,1,No,Rajasthan
+R0751,Raunak Bahri,MCA,Software Engineering,"C++, Java, AWS, Python",4,1,1–3 Years,AWS Certified,6,Yes,Tamil Nadu
+R0752,Nayantara Divan,B.Tech CSE,Cybersecurity,"Django, Data Analysis, Linux, Flask, SQL, Machine Learning, Python, AWS",8,0,Fresher,Cisco CCNA,2,Yes,Uttar Pradesh
+R0753,Kiara Konda,MCA,Data Science,"HTML, AWS, Java, React",4,4,3+ Years,Cisco CCNA,2,Yes,Maharashtra
+R0754,Tiya Singhal,MCA,Data Science,"JavaScript, Data Analysis, Python, Linux, Machine Learning, SQL, HTML, Django",8,4,3+ Years,Cisco CCNA,1,Yes,Bihar
+R0755,Dhruv De,B.Tech CSE,AI/ML,"Python, Data Analysis, Java, Machine Learning",4,5,3+ Years,Google Data Analytics,4,No,West Bengal
+R0756,Madhav Hora,MCA,AI/ML,"Java, Python, Django, Machine Learning, C++, React, JavaScript, CSS",8,4,3+ Years,AWS Certified,4,Yes,Rajasthan
+R0757,Mishti Bava,M.Tech,Cybersecurity,"Linux, SQL, C++, Django, CSS, Data Analysis, JavaScript",7,4,3+ Years,None,6,Yes,Punjab
+R0758,Zeeshan Hora,MCA,Data Science,"Data Analysis, CSS, Python, Linux, HTML, AWS, Git, JavaScript",8,5,3+ Years,Cisco CCNA,2,Yes,Uttar Pradesh
+R0759,Emir Kar,MCA,AI/ML,"Python, CSS, Machine Learning, Django",4,3,1–3 Years,Cisco CCNA,2,No,Delhi
+R0760,Saira Chakrabarti,B.Sc IT,AI/ML,"React, Django, JavaScript, Machine Learning",4,5,3+ Years,None,5,Yes,Karnataka
+R0761,Devansh Bassi,MCA,Software Engineering,"SQL, Machine Learning, CSS, Django, C++, React, Python",7,2,1–3 Years,IBM AI Certificate,5,Yes,Bihar
+R0762,Shamik Rajagopalan,M.Tech,AI/ML,"C++, CSS, Django, JavaScript, Python, React",6,1,1–3 Years,None,4,No,Gujarat
+R0763,Biju Ratta,BCA,Software Engineering,"Data Analysis, Java, Django, Machine Learning, Flask, Git",6,1,1–3 Years,IBM AI Certificate,5,Yes,Uttar Pradesh
+R0764,Shamik Savant,B.Sc IT,Web Development,"JavaScript, Git, Linux, AWS",4,5,3+ Years,IBM AI Certificate,4,Yes,Rajasthan
+R0765,Ivan Tella,B.Tech CSE,Web Development,"Flask, Django, Git, HTML",4,1,1–3 Years,AWS Certified,5,No,Bihar
+R0766,Aradhya Gopal,M.Tech,Data Science,"Machine Learning, Data Analysis, Python, JavaScript, Git, Django, SQL, Linux",8,3,1–3 Years,Cisco CCNA,3,No,Rajasthan
+R0767,Lavanya Rajagopalan,B.Sc IT,Web Development,"React, C++, SQL, Data Analysis, Git, Linux, JavaScript, CSS",8,5,3+ Years,IBM AI Certificate,3,No,Karnataka
+R0768,Zaina Bhatnagar,M.Tech,AI/ML,"SQL, JavaScript, HTML, Django",4,2,1–3 Years,Cisco CCNA,2,No,Gujarat
+R0769,Nayantara Soni,B.Sc IT,Software Engineering,"Python, Linux, Git, Django, AWS, Java",6,1,1–3 Years,AWS Certified,2,Yes,Maharashtra
+R0770,Amira Bose,B.Sc IT,Cybersecurity,"Linux, CSS, React, JavaScript, Data Analysis",5,2,1–3 Years,AWS Certified,5,Yes,Bihar
+R0771,Emir Sankaran,B.Tech CSE,Web Development,"AWS, CSS, Flask, React",4,3,1–3 Years,IBM AI Certificate,2,Yes,Madhya Pradesh
+R0772,Aarna Kanda,B.Sc IT,Cybersecurity,"Git, Flask, Java, AWS, Python",5,0,Fresher,IBM AI Certificate,4,Yes,Rajasthan
+R0773,Piya Sarkar,BCA,Software Engineering,"Flask, Java, React, SQL, Linux, Django, Machine Learning",7,0,Fresher,None,6,Yes,Punjab
+R0774,Reyansh Chana,B.Sc IT,Web Development,"Data Analysis, Java, Machine Learning, CSS, HTML",5,0,Fresher,Google Data Analytics,1,Yes,Uttar Pradesh
+R0775,Vidur Rao,BCA,Software Engineering,"Flask, AWS, JavaScript, Data Analysis, Git",5,2,1–3 Years,None,1,Yes,Tamil Nadu
+R0776,Prisha Sridhar,MCA,Data Science,"Machine Learning, C++, React, CSS, HTML, Data Analysis",6,1,1–3 Years,Google Data Analytics,5,No,Punjab
+R0777,Fateh Sandal,B.Tech CSE,Web Development,"React, Java, C++, Machine Learning",4,3,1–3 Years,Cisco CCNA,4,No,Madhya Pradesh
+R0778,Kaira Rattan,MCA,Software Engineering,"Git, Django, Java, Flask",4,1,1–3 Years,Google Data Analytics,5,No,Telangana
+R0779,Samaira Mallick,B.Sc IT,Web Development,"Python, AWS, Machine Learning, CSS, C++",5,2,1–3 Years,None,4,No,Uttar Pradesh
+R0780,Riaan Chana,M.Tech,Software Engineering,"AWS, Data Analysis, Java, React",4,5,3+ Years,None,3,No,Delhi
+R0781,Alia Kumar,BCA,Data Science,"Machine Learning, Java, AWS, CSS, React",5,3,1–3 Years,AWS Certified,4,No,Bihar
+R0782,Shlok Goyal,B.Sc IT,Web Development,"CSS, HTML, Django, Java, SQL, Flask, JavaScript, Git",8,0,Fresher,None,3,No,Uttar Pradesh
+R0783,Nayantara Taneja,M.Tech,Cybersecurity,"HTML, Django, React, AWS, Java, Flask, Machine Learning, Linux",8,2,1–3 Years,None,5,Yes,Tamil Nadu
+R0784,Mamooty Kumer,B.Sc IT,AI/ML,"SQL, Java, React, JavaScript, CSS",5,5,3+ Years,AWS Certified,1,Yes,Bihar
+R0785,Raunak Chana,B.Tech CSE,Cybersecurity,"Flask, C++, HTML, Java",4,1,1–3 Years,None,3,No,Uttar Pradesh
+R0786,Nakul Butala,B.Sc IT,Data Science,"Java, React, HTML, JavaScript, Flask, Machine Learning",6,1,1–3 Years,Google Data Analytics,5,No,West Bengal
+R0787,Armaan Bakshi,B.Sc IT,AI/ML,"AWS, Django, Flask, HTML, CSS, Data Analysis, Java",7,4,3+ Years,AWS Certified,3,No,West Bengal
+R0788,Kanav Srivastava,BCA,Web Development,"Flask, CSS, JavaScript, C++",4,3,1–3 Years,IBM AI Certificate,1,Yes,Uttar Pradesh
+R0789,Romil Bhatti,MCA,Web Development,"Django, Java, C++, AWS, Data Analysis",5,2,1–3 Years,None,5,No,Tamil Nadu
+R0790,Zara Sharma,B.Sc IT,Cybersecurity,"JavaScript, HTML, Flask, React, Java, Data Analysis, CSS, Git",8,5,3+ Years,None,6,Yes,Tamil Nadu
+R0791,Madhup Krishna,MCA,Data Science,"Data Analysis, CSS, Django, Java, AWS, C++, SQL",7,5,3+ Years,IBM AI Certificate,5,Yes,Bihar
+R0792,Samaira Bandi,M.Tech,Software Engineering,"JavaScript, AWS, Machine Learning, SQL, CSS, Django",6,5,3+ Years,IBM AI Certificate,4,No,Bihar
+R0793,Vedika Kurian,B.Sc IT,Cybersecurity,"Java, Flask, JavaScript, Python, Django, Data Analysis",6,1,1–3 Years,IBM AI Certificate,6,No,Maharashtra
+R0794,Rhea Chandra,B.Sc IT,Cybersecurity,"Git, SQL, Linux, HTML, Flask, C++, Django, React",8,3,1–3 Years,Cisco CCNA,6,Yes,Maharashtra
+R0795,Anika Koshy,BCA,Data Science,"AWS, HTML, Linux, React, Git, Data Analysis, Python",7,5,3+ Years,Cisco CCNA,2,No,Karnataka
+R0796,Tejas Bose,M.Tech,Web Development,"SQL, HTML, Git, CSS, Django, Flask, Linux",7,2,1–3 Years,AWS Certified,6,Yes,Maharashtra
+R0797,Parinaaz Rajagopalan,BCA,Data Science,"C++, JavaScript, Linux, AWS, HTML",5,3,1–3 Years,Cisco CCNA,1,Yes,Punjab
+R0798,Ritvik Sunder,B.Tech CSE,Data Science,"CSS, SQL, C++, Python",4,1,1–3 Years,Google Data Analytics,5,Yes,Tamil Nadu
+R0799,Pranay Batta,B.Sc IT,Cybersecurity,"SQL, C++, React, JavaScript",4,5,3+ Years,Google Data Analytics,3,Yes,Telangana
+R0800,Shayak Jain,MCA,Cybersecurity,"AWS, Data Analysis, Flask, SQL, CSS",5,5,3+ Years,Cisco CCNA,5,Yes,Delhi
+R0801,Inaaya  Chad,BCA,AI/ML,"C++, Java, Python, HTML, SQL, Linux, Flask",7,5,3+ Years,Google Data Analytics,2,No,Gujarat
+R0802,Trisha Sehgal,B.Tech CSE,Web Development,"Python, React, Git, Java",4,4,3+ Years,None,1,Yes,Maharashtra
+R0803,Jayant Lal,B.Tech CSE,Web Development,"React, C++, SQL, Machine Learning, Git, HTML, Django, AWS",8,1,1–3 Years,AWS Certified,1,No,West Bengal
+R0804,Vardaniya Batra,MCA,Cybersecurity,"HTML, JavaScript, Linux, Data Analysis, CSS",5,1,1–3 Years,IBM AI Certificate,1,Yes,Punjab
+R0805,Miraan Iyer,B.Sc IT,Web Development,"Machine Learning, C++, HTML, React, SQL, JavaScript, Git, AWS",8,0,Fresher,IBM AI Certificate,4,No,Tamil Nadu
+R0806,Abram Uppal,MCA,AI/ML,"AWS, Data Analysis, Python, Linux",4,1,1–3 Years,AWS Certified,4,No,Telangana
+R0807,Heer Kibe,M.Tech,Software Engineering,"Data Analysis, JavaScript, Linux, React, Git",5,2,1–3 Years,Google Data Analytics,4,Yes,Rajasthan
+R0808,Jayesh Jayaraman,M.Tech,Data Science,"Django, Data Analysis, C++, AWS",4,4,3+ Years,Cisco CCNA,2,No,Punjab
+R0809,Devansh Upadhyay,BCA,AI/ML,"Git, JavaScript, Flask, AWS, SQL",5,5,3+ Years,AWS Certified,6,No,West Bengal
+R0810,Yashvi Krish,B.Tech CSE,Web Development,"CSS, Python, C++, Data Analysis, Flask",5,3,1–3 Years,Cisco CCNA,6,No,Gujarat
+R0811,Kismat Bera,B.Tech CSE,Web Development,"Python, Flask, Java, SQL, HTML, Git, Linux",7,4,3+ Years,IBM AI Certificate,1,Yes,Rajasthan
+R0812,Azad Kota,B.Sc IT,Data Science,"Flask, Java, C++, JavaScript",4,2,1–3 Years,Cisco CCNA,1,No,Karnataka
+R0813,Samiha Bail,B.Sc IT,AI/ML,"C++, Data Analysis, Django, AWS, Linux",5,0,Fresher,IBM AI Certificate,2,No,Telangana
+R0814,Adira Sankar,MCA,AI/ML,"React, HTML, AWS, Java, Python, Django",6,0,Fresher,None,6,Yes,Uttar Pradesh
+R0815,Shaan Jayaraman,BCA,Data Science,"React, SQL, Python, JavaScript",4,1,1–3 Years,Google Data Analytics,1,No,West Bengal
+R0816,Kanav Rege,BCA,Cybersecurity,"C++, CSS, Java, React, Linux",5,1,1–3 Years,Google Data Analytics,3,Yes,Rajasthan
+R0817,Akarsh Dar,B.Tech CSE,Web Development,"JavaScript, React, Django, Linux, HTML",5,5,3+ Years,None,3,Yes,Karnataka
+R0818,Amira Andra,B.Sc IT,Data Science,"Flask, CSS, Git, Machine Learning, React, Data Analysis, Linux",7,4,3+ Years,Cisco CCNA,4,No,Bihar
+R0819,Charvi Hari,MCA,Cybersecurity,"C++, Git, Machine Learning, Java, Data Analysis, JavaScript, React, CSS",8,3,1–3 Years,AWS Certified,1,No,Maharashtra
+R0820,Anahita Date,BCA,Software Engineering,"Machine Learning, C++, Linux, Python",4,4,3+ Years,None,5,No,Uttar Pradesh
+R0821,Yasmin Rama,M.Tech,Data Science,"Java, Python, CSS, Flask",4,5,3+ Years,Cisco CCNA,6,Yes,Delhi
+R0822,Arnav Kant,M.Tech,AI/ML,"Java, Python, JavaScript, SQL, CSS, Git, Flask, AWS",8,5,3+ Years,None,5,No,Tamil Nadu
+R0823,Shamik Dar,BCA,Software Engineering,"Git, Flask, SQL, Linux, HTML, AWS, CSS",7,4,3+ Years,AWS Certified,3,No,Uttar Pradesh
+R0824,Saanvi Bail,M.Tech,Data Science,"JavaScript, AWS, React, Java, Machine Learning, Flask, Django, HTML",8,4,3+ Years,None,2,Yes,Uttar Pradesh
+R0825,Ira Datta,B.Tech CSE,Data Science,"C++, CSS, JavaScript, Python, Django",5,0,Fresher,AWS Certified,4,No,Punjab
+R0826,Devansh Ganguly,BCA,AI/ML,"AWS, Data Analysis, React, JavaScript, Django, SQL, C++, Flask",8,5,3+ Years,AWS Certified,5,No,Delhi
+R0827,Vedika Kar,BCA,AI/ML,"Data Analysis, Git, JavaScript, CSS",4,4,3+ Years,Cisco CCNA,4,No,Karnataka
+R0828,Sara Samra,B.Tech CSE,Web Development,"Python, CSS, Linux, JavaScript",4,5,3+ Years,AWS Certified,6,Yes,Uttar Pradesh
+R0829,Akarsh Deo,MCA,Data Science,"Django, AWS, SQL, Git, Java, JavaScript, C++",7,2,1–3 Years,AWS Certified,4,Yes,Bihar
+R0830,Sahil Kala,MCA,AI/ML,"SQL, Python, HTML, AWS, Django",5,1,1–3 Years,AWS Certified,4,No,Tamil Nadu
+R0831,Vedika Kumar,B.Sc IT,Software Engineering,"HTML, Java, Git, Python, Linux, Machine Learning",6,4,3+ Years,AWS Certified,5,Yes,Tamil Nadu
+R0832,Diya Wason,B.Sc IT,AI/ML,"Git, JavaScript, Java, React, Data Analysis, C++, Linux",7,2,1–3 Years,AWS Certified,3,No,Delhi
+R0833,Khushi Chowdhury,BCA,AI/ML,"HTML, Linux, SQL, CSS, Machine Learning, Django, Python, Git",8,2,1–3 Years,IBM AI Certificate,3,Yes,Punjab
+R0834,Eshani Mane,B.Tech CSE,Web Development,"Flask, Data Analysis, Java, Python",4,0,Fresher,Google Data Analytics,1,No,Delhi
+R0835,Eshani Venkatesh,B.Tech CSE,Web Development,"JavaScript, Machine Learning, CSS, Java",4,3,1–3 Years,Cisco CCNA,2,Yes,Delhi
+R0836,Elakshi Warrior,B.Tech CSE,Data Science,"Linux, Java, SQL, CSS, React",5,1,1–3 Years,Cisco CCNA,1,Yes,Madhya Pradesh
+R0837,Ivan Lal,B.Sc IT,Cybersecurity,"JavaScript, SQL, CSS, Git",4,4,3+ Years,IBM AI Certificate,4,Yes,Tamil Nadu
+R0838,Sana Uppal,B.Tech CSE,Cybersecurity,"Machine Learning, Java, Linux, Data Analysis, Flask, AWS, C++, HTML",8,4,3+ Years,AWS Certified,1,No,Karnataka
+R0839,Raghav Walia,B.Sc IT,Software Engineering,"CSS, Git, C++, JavaScript, Python",5,1,1–3 Years,AWS Certified,4,Yes,Karnataka
+R0840,Vidur Rama,B.Tech CSE,Cybersecurity,"CSS, Django, Java, HTML, Linux, C++, React",7,1,1–3 Years,Cisco CCNA,6,No,West Bengal
+R0841,Anya Hayre,M.Tech,Data Science,"Java, Data Analysis, Git, CSS, Linux, C++",6,0,Fresher,None,3,No,Karnataka
+R0842,Anahi Batta,M.Tech,Software Engineering,"Linux, Flask, HTML, SQL, JavaScript, Python",6,4,3+ Years,Cisco CCNA,2,Yes,Rajasthan
+R0843,Yakshit Seth,B.Sc IT,Web Development,"AWS, CSS, Linux, Java, Django",5,1,1–3 Years,Cisco CCNA,1,No,Tamil Nadu
+R0844,Mehul Bajwa,BCA,AI/ML,"Git, React, Linux, Data Analysis",4,0,Fresher,Google Data Analytics,6,No,Maharashtra
+R0845,Dhruv Vohra,BCA,Data Science,"Machine Learning, React, SQL, Linux, CSS",5,3,1–3 Years,AWS Certified,5,No,Madhya Pradesh
+R0846,Shanaya Suri,BCA,Software Engineering,"Java, AWS, Git, React, Django",5,4,3+ Years,Cisco CCNA,5,Yes,Maharashtra
+R0847,Ahana  Ramaswamy,B.Tech CSE,Data Science,"C++, AWS, SQL, Linux",4,4,3+ Years,IBM AI Certificate,3,Yes,Uttar Pradesh
+R0848,Ojas Chowdhury,MCA,Data Science,"Data Analysis, Django, Git, Machine Learning, React, JavaScript, SQL",7,5,3+ Years,IBM AI Certificate,5,Yes,Rajasthan
+R0849,Sara Randhawa,B.Sc IT,Cybersecurity,"Python, Linux, C++, Data Analysis, Flask",5,1,1–3 Years,IBM AI Certificate,2,Yes,Madhya Pradesh
+R0850,Kartik Ray,BCA,Cybersecurity,"Django, Linux, C++, Java, AWS, Flask",6,4,3+ Years,IBM AI Certificate,4,No,Tamil Nadu
+R0851,Piya Chowdhury,BCA,Web Development,"CSS, HTML, React, AWS, Flask, Django",6,4,3+ Years,Google Data Analytics,5,Yes,Maharashtra
+R0852,Arhaan Reddy,BCA,Cybersecurity,"C++, Flask, React, AWS",4,1,1–3 Years,IBM AI Certificate,2,Yes,West Bengal
+R0853,Anvi Bir,B.Sc IT,Cybersecurity,"Linux, Git, SQL, CSS, Django, Machine Learning, React",7,0,Fresher,None,3,Yes,Rajasthan
+R0854,Kaira Sem,B.Tech CSE,Software Engineering,"SQL, C++, CSS, JavaScript",4,3,1–3 Years,IBM AI Certificate,1,No,Madhya Pradesh
+R0855,Zoya Tak,B.Tech CSE,Cybersecurity,"Django, JavaScript, Machine Learning, SQL",4,0,Fresher,Google Data Analytics,1,Yes,West Bengal
+R0856,Nirvaan Subramanian,M.Tech,Software Engineering,"React, Django, Flask, HTML",4,2,1–3 Years,IBM AI Certificate,5,Yes,Punjab
+R0857,Jayant Chawla,B.Tech CSE,Software Engineering,"Django, Data Analysis, HTML, Git",4,4,3+ Years,Google Data Analytics,3,Yes,Madhya Pradesh
+R0858,Inaaya  Banik,M.Tech,Cybersecurity,"CSS, Machine Learning, AWS, Linux, Git, JavaScript",6,0,Fresher,IBM AI Certificate,3,Yes,Gujarat
+R0859,Hunar Chaudhari,MCA,Web Development,"JavaScript, Machine Learning, C++, Git, Java, Data Analysis, Django",7,4,3+ Years,Cisco CCNA,4,Yes,Uttar Pradesh
+R0860,Neelofar Gala,BCA,Cybersecurity,"SQL, React, Git, HTML, Machine Learning, Flask, Python, Data Analysis",8,2,1–3 Years,Google Data Analytics,6,No,Punjab
+R0861,Ira Seshadri,B.Tech CSE,Web Development,"Machine Learning, React, Data Analysis, HTML",4,0,Fresher,None,4,No,Rajasthan
+R0862,Adah Kale,B.Sc IT,Software Engineering,"CSS, Java, Linux, C++, React, Git, AWS",7,0,Fresher,AWS Certified,5,Yes,Telangana
+R0863,Gokul Sen,BCA,Data Science,"Git, SQL, Machine Learning, CSS, JavaScript",5,2,1–3 Years,Google Data Analytics,6,No,Gujarat
+R0864,Anaya Kapur,B.Sc IT,AI/ML,"React, HTML, Machine Learning, Flask, C++, JavaScript",6,5,3+ Years,Cisco CCNA,4,Yes,Karnataka
+R0865,Zeeshan Brar,B.Sc IT,Web Development,"Data Analysis, JavaScript, Machine Learning, Django, Java",5,1,1–3 Years,AWS Certified,6,No,Madhya Pradesh
+R0866,Anya Ganesan,B.Tech CSE,Web Development,"SQL, Python, Linux, C++, CSS, Git",6,2,1–3 Years,IBM AI Certificate,2,No,West Bengal
+R0867,Jiya Mander,MCA,Software Engineering,"Python, Linux, HTML, Machine Learning, CSS, Git",6,4,3+ Years,Cisco CCNA,6,Yes,Karnataka
+R0868,Sumer Basak,BCA,Data Science,"CSS, Data Analysis, AWS, SQL, Python, HTML",6,5,3+ Years,AWS Certified,5,No,Bihar
+R0869,Ivana Issac,B.Sc IT,Cybersecurity,"React, Linux, Python, C++, AWS, JavaScript",6,0,Fresher,None,3,Yes,Maharashtra
+R0870,Lavanya Chakraborty,M.Tech,Software Engineering,"Django, Flask, HTML, Git, SQL, AWS, React",7,2,1–3 Years,Cisco CCNA,3,Yes,Gujarat
+R0871,Ivan Brar,BCA,Cybersecurity,"Python, Data Analysis, AWS, Git, Machine Learning, HTML, Java, C++",8,1,1–3 Years,AWS Certified,4,Yes,Uttar Pradesh
+R0872,Anahi Cheema,M.Tech,Cybersecurity,"AWS, Java, Git, Linux, C++, SQL, JavaScript",7,4,3+ Years,None,2,No,Madhya Pradesh
+R0873,Anay Suri,M.Tech,AI/ML,"AWS, Django, HTML, Data Analysis, C++",5,5,3+ Years,Google Data Analytics,6,Yes,Telangana
+R0874,Neelofar Upadhyay,BCA,Software Engineering,"SQL, JavaScript, Data Analysis, Git, Python",5,3,1–3 Years,AWS Certified,6,No,Bihar
+R0875,Samarth Kari,BCA,Web Development,"JavaScript, Django, Python, C++, CSS, HTML, Git",7,2,1–3 Years,Google Data Analytics,3,Yes,Karnataka
+R0876,Damini Sha,B.Tech CSE,Software Engineering,"Machine Learning, SQL, React, Python, AWS, Django, Flask, C++",8,3,1–3 Years,None,2,No,Telangana
+R0877,Krish Chada,MCA,AI/ML,"Java, React, Machine Learning, C++, Git",5,1,1–3 Years,IBM AI Certificate,2,No,Tamil Nadu
+R0878,Indrajit Acharya,BCA,AI/ML,"Linux, Java, React, Machine Learning, Git",5,2,1–3 Years,Google Data Analytics,6,No,Bihar
+R0879,Kiaan Sarin,BCA,Web Development,"Django, Linux, Git, HTML",4,2,1–3 Years,Google Data Analytics,1,No,Uttar Pradesh
+R0880,Rania Sahni,B.Sc IT,Data Science,"C++, Machine Learning, AWS, React, Java, Data Analysis",6,2,1–3 Years,Cisco CCNA,4,Yes,Gujarat
+R0881,Badal Rege,MCA,Data Science,"AWS, HTML, Java, CSS",4,2,1–3 Years,AWS Certified,1,No,Bihar
+R0882,Dhanuk Dave,MCA,Software Engineering,"HTML, Linux, SQL, React, Django, AWS, C++, Machine Learning",8,5,3+ Years,Cisco CCNA,4,No,Madhya Pradesh
+R0883,Stuvan Gade,B.Tech CSE,Web Development,"Git, SQL, Flask, Java, Python, Data Analysis",6,2,1–3 Years,IBM AI Certificate,1,Yes,Maharashtra
+R0884,Riaan Koshy,MCA,AI/ML,"AWS, React, Data Analysis, Git, Flask",5,0,Fresher,None,2,No,Telangana
+R0885,Saanvi Gopal,BCA,Web Development,"Django, AWS, CSS, Data Analysis, Git, React",6,2,1–3 Years,None,6,Yes,Rajasthan
+R0886,Urvi Vora,MCA,AI/ML,"Django, SQL, CSS, Flask, JavaScript, Java, Python, AWS",8,2,1–3 Years,Google Data Analytics,6,Yes,West Bengal
+R0887,Khushi Kant,B.Sc IT,Web Development,"Django, SQL, Git, Python, Flask, Java, AWS, Machine Learning",8,4,3+ Years,None,6,Yes,Maharashtra
+R0888,Akarsh Venkataraman,M.Tech,Web Development,"Git, Machine Learning, Java, AWS, React, C++, Django, SQL",8,5,3+ Years,IBM AI Certificate,2,Yes,Rajasthan
+R0889,Yakshit Bhasin,B.Tech CSE,AI/ML,"SQL, Git, Linux, C++, AWS, Python, Machine Learning",7,1,1–3 Years,None,2,Yes,Bihar
+R0890,Uthkarsh Saran,BCA,Web Development,"SQL, Machine Learning, CSS, Data Analysis, Python, C++",6,0,Fresher,Google Data Analytics,1,No,Punjab
+R0891,Akarsh Loke,M.Tech,AI/ML,"React, Git, Machine Learning, Django, C++, CSS, Python, Flask",8,1,1–3 Years,AWS Certified,6,Yes,Maharashtra
+R0892,Ela Sehgal,B.Sc IT,Cybersecurity,"Machine Learning, Data Analysis, Git, Flask, React, Linux, Java",7,1,1–3 Years,IBM AI Certificate,1,Yes,Uttar Pradesh
+R0893,Misha Lanka,M.Tech,Data Science,"Linux, React, Flask, Data Analysis",4,4,3+ Years,Cisco CCNA,2,Yes,Gujarat
+R0894,Kiaan Seshadri,BCA,Software Engineering,"CSS, HTML, Machine Learning, Java, Python",5,4,3+ Years,IBM AI Certificate,3,No,Telangana
+R0895,Nayantara Kothari,BCA,Web Development,"Data Analysis, JavaScript, Java, SQL, React, Python, Django, Linux",8,1,1–3 Years,IBM AI Certificate,1,Yes,Rajasthan
+R0896,Azad Mandal,BCA,Web Development,"JavaScript, Django, HTML, Git",4,1,1–3 Years,Cisco CCNA,6,No,Karnataka
+R0897,Ehsaan Batta,B.Tech CSE,AI/ML,"Machine Learning, Linux, JavaScript, HTML, SQL",5,5,3+ Years,Cisco CCNA,6,No,Tamil Nadu
+R0898,Mahika Kota,B.Sc IT,AI/ML,"Linux, C++, Django, Flask, CSS, Machine Learning, Java, JavaScript",8,3,1–3 Years,Cisco CCNA,1,Yes,West Bengal
+R0899,Nirvaan Krish,B.Tech CSE,Data Science,"Flask, AWS, Django, React, SQL, CSS, Machine Learning",7,3,1–3 Years,AWS Certified,3,Yes,Telangana
+R0900,Romil Sagar,MCA,Software Engineering,"Flask, HTML, CSS, Python, Machine Learning, AWS, Data Analysis",7,1,1–3 Years,Google Data Analytics,1,Yes,Madhya Pradesh
+R0901,Divit Mahal,M.Tech,Cybersecurity,"CSS, C++, SQL, Java, Flask, JavaScript, Data Analysis, React",8,3,1–3 Years,Google Data Analytics,4,No,Bihar
+R0902,Romil Biswas,BCA,Web Development,"Django, CSS, Machine Learning, Java, Flask, HTML",6,2,1–3 Years,AWS Certified,3,Yes,Telangana
+R0903,Dishani Chandra,B.Tech CSE,Software Engineering,"SQL, Git, Machine Learning, Java, HTML, AWS",6,5,3+ Years,Cisco CCNA,2,No,Bihar
+R0904,Vanya Bail,BCA,Data Science,"Flask, Linux, Java, CSS, HTML, Git",6,5,3+ Years,Cisco CCNA,5,Yes,Gujarat
+R0905,Madhup Thakkar,BCA,Data Science,"AWS, Linux, Git, Data Analysis, Python, JavaScript",6,2,1–3 Years,Cisco CCNA,3,Yes,Bihar
+R0906,Uthkarsh Biswas,M.Tech,AI/ML,"CSS, Flask, Python, Java",4,0,Fresher,Cisco CCNA,2,Yes,Delhi
+R0907,Manjari Gokhale,B.Tech CSE,AI/ML,"Flask, Git, C++, AWS, Machine Learning",5,0,Fresher,Google Data Analytics,1,No,Tamil Nadu
+R0908,Manjari Kalita,MCA,Software Engineering,"Machine Learning, AWS, C++, CSS, HTML, JavaScript, Git",7,2,1–3 Years,None,2,No,Telangana
+R0909,Nitya Bassi,BCA,Data Science,"React, Flask, Django, Data Analysis, SQL",5,5,3+ Years,AWS Certified,5,Yes,Telangana
+R0910,Umang Varughese,M.Tech,Web Development,"HTML, Django, JavaScript, AWS, Python, SQL, Linux",7,2,1–3 Years,Google Data Analytics,3,Yes,Karnataka
+R0911,Yuvaan Lad,B.Tech CSE,Software Engineering,"Git, Data Analysis, Python, Flask, Linux, JavaScript, CSS",7,5,3+ Years,Google Data Analytics,4,No,Rajasthan
+R0912,Dhanuk Tiwari,M.Tech,Web Development,"Flask, AWS, Data Analysis, Machine Learning",4,5,3+ Years,IBM AI Certificate,5,No,Punjab
+R0913,Ranbir Dhillon,BCA,Cybersecurity,"Machine Learning, HTML, SQL, CSS",4,3,1–3 Years,AWS Certified,6,Yes,Karnataka
+R0914,Sara Chand,M.Tech,Cybersecurity,"SQL, Machine Learning, JavaScript, Python",4,1,1–3 Years,AWS Certified,4,Yes,Punjab
+R0915,Nishith Gala,M.Tech,Cybersecurity,"Java, React, JavaScript, HTML",4,4,3+ Years,AWS Certified,1,No,Rajasthan
+R0916,Anay Chowdhury,MCA,AI/ML,"AWS, Java, Python, React, SQL",5,1,1–3 Years,Google Data Analytics,2,Yes,Madhya Pradesh
+R0917,Faiyaz Doctor,M.Tech,Web Development,"Flask, JavaScript, React, SQL",4,3,1–3 Years,IBM AI Certificate,3,Yes,Punjab
+R0918,Ayesha Acharya,MCA,Data Science,"CSS, Data Analysis, Java, AWS, Flask, HTML, React",7,4,3+ Years,AWS Certified,5,Yes,Karnataka
+R0919,Hunar Gandhi,M.Tech,Cybersecurity,"SQL, Data Analysis, HTML, React, Machine Learning, Python, Django, Flask",8,0,Fresher,Cisco CCNA,6,No,Bihar
+R0920,Hansh Dada,M.Tech,AI/ML,"React, Git, Data Analysis, Linux",4,0,Fresher,Cisco CCNA,3,No,Punjab
+R0921,Neysa Balan,BCA,Cybersecurity,"AWS, Flask, JavaScript, SQL",4,3,1–3 Years,Cisco CCNA,1,No,Gujarat
+R0922,Shamik Suresh,B.Sc IT,Software Engineering,"React, CSS, JavaScript, Machine Learning, Git",5,5,3+ Years,Cisco CCNA,1,No,Maharashtra
+R0923,Yashvi Devi,B.Tech CSE,Cybersecurity,"Linux, HTML, Java, JavaScript, Machine Learning, React, SQL, Django",8,4,3+ Years,AWS Certified,2,Yes,Gujarat
+R0924,Charvi Thakkar,B.Tech CSE,Data Science,"Django, HTML, Linux, React, JavaScript, C++, SQL, Machine Learning",8,5,3+ Years,IBM AI Certificate,1,No,Telangana
+R0925,Anya Mammen,BCA,Software Engineering,"Python, C++, React, Java",4,2,1–3 Years,Cisco CCNA,2,Yes,Karnataka
+R0926,Madhav Setty,MCA,Data Science,"CSS, HTML, SQL, Machine Learning, C++, Git, Data Analysis",7,0,Fresher,AWS Certified,5,No,Delhi
+R0927,Jivika Deshpande,BCA,Web Development,"AWS, Python, CSS, HTML, JavaScript, Java, Git, SQL",8,2,1–3 Years,AWS Certified,3,No,Bihar
+R0928,Badal Ahluwalia,MCA,AI/ML,"HTML, AWS, Java, C++, Git",5,2,1–3 Years,Google Data Analytics,1,No,Bihar
+R0929,Shaan Sundaram,B.Tech CSE,Data Science,"Django, JavaScript, Data Analysis, CSS, C++, HTML, Machine Learning",7,4,3+ Years,IBM AI Certificate,5,Yes,Uttar Pradesh
+R0930,Hansh Sankar,B.Tech CSE,AI/ML,"Git, Python, Data Analysis, Django, HTML, C++, React",7,4,3+ Years,Google Data Analytics,5,Yes,Gujarat
+R0931,Dhanush Lala,M.Tech,Data Science,"CSS, Data Analysis, Machine Learning, Linux, Flask, Git",6,5,3+ Years,Cisco CCNA,6,Yes,Bihar
+R0932,Dhanuk Krishnamurthy,BCA,Cybersecurity,"Machine Learning, Python, Django, React, Flask, Linux, SQL",7,1,1–3 Years,AWS Certified,2,No,Punjab
+R0933,Arhaan Chhabra,B.Sc IT,Web Development,"Java, CSS, AWS, Django, Git, Linux, React",7,4,3+ Years,None,3,Yes,Karnataka
+R0934,Raunak Chana,B.Sc IT,AI/ML,"Java, C++, JavaScript, Python, Data Analysis, React, Django, SQL",8,1,1–3 Years,IBM AI Certificate,6,No,Rajasthan
+R0935,Aaina Bera,B.Sc IT,Data Science,"SQL, HTML, Git, Python, Machine Learning, Linux, Data Analysis",7,4,3+ Years,AWS Certified,2,No,Madhya Pradesh
+R0936,Siya Chander,BCA,Data Science,"AWS, Data Analysis, Flask, Python",4,1,1–3 Years,IBM AI Certificate,2,Yes,Tamil Nadu
+R0937,Abram Choudhry,B.Tech CSE,Web Development,"Linux, CSS, AWS, Machine Learning",4,3,1–3 Years,Google Data Analytics,4,No,Tamil Nadu
+R0938,Adira Majumdar,BCA,Data Science,"Flask, React, Linux, Git, Data Analysis",5,4,3+ Years,None,2,Yes,Delhi
+R0939,Rania Manda,B.Tech CSE,Cybersecurity,"React, SQL, HTML, Git, C++, Machine Learning, Flask, Java",8,2,1–3 Years,IBM AI Certificate,1,No,Gujarat
+R0940,Vedika Sandhu,B.Tech CSE,AI/ML,"JavaScript, C++, React, CSS, Data Analysis",5,0,Fresher,IBM AI Certificate,5,No,Bihar
+R0941,Vedika Seshadri,M.Tech,Software Engineering,"HTML, CSS, Linux, SQL, Python",5,2,1–3 Years,None,3,Yes,Delhi
+R0942,Yashvi Khatri,B.Sc IT,Cybersecurity,"AWS, SQL, C++, Django, Flask, JavaScript, Machine Learning, Linux",8,3,1–3 Years,None,5,No,Rajasthan
+R0943,Stuvan Bhattacharyya,MCA,Cybersecurity,"HTML, AWS, Git, Flask",4,5,3+ Years,AWS Certified,2,Yes,Karnataka
+R0944,Aaryahi Bhat,M.Tech,AI/ML,"Git, SQL, Data Analysis, JavaScript, Java, HTML, Python, Linux",8,5,3+ Years,IBM AI Certificate,3,No,Madhya Pradesh
+R0945,Saira Soman,B.Sc IT,Cybersecurity,"Machine Learning, JavaScript, Django, AWS, HTML, Data Analysis, Python, React",8,0,Fresher,IBM AI Certificate,4,Yes,Gujarat
+R0946,Chirag Sura,M.Tech,AI/ML,"Machine Learning, JavaScript, HTML, Python, Django, React, Git, Data Analysis",8,2,1–3 Years,Cisco CCNA,1,Yes,Tamil Nadu
+R0947,Anay Gaba,M.Tech,AI/ML,"AWS, Flask, HTML, C++, SQL",5,5,3+ Years,Cisco CCNA,4,Yes,Madhya Pradesh
+R0948,Vedika Sastry,BCA,AI/ML,"Flask, CSS, SQL, HTML, JavaScript, C++, Linux",7,0,Fresher,Cisco CCNA,6,Yes,Bihar
+R0949,Manjari Karnik,M.Tech,Data Science,"Machine Learning, Data Analysis, Flask, C++, Java, AWS",6,2,1–3 Years,Google Data Analytics,2,Yes,Madhya Pradesh
+R0950,Amira Bawa,B.Sc IT,Software Engineering,"React, Python, Data Analysis, Django, Linux",5,5,3+ Years,Google Data Analytics,6,Yes,Karnataka
+R0951,Mahika Soni,BCA,Software Engineering,"Machine Learning, JavaScript, Linux, Django, Flask, AWS, React",7,4,3+ Years,Cisco CCNA,4,Yes,Gujarat
+R0952,Kaira Rattan,MCA,AI/ML,"SQL, JavaScript, Java, React, Python, Machine Learning, C++",7,1,1–3 Years,AWS Certified,2,Yes,Madhya Pradesh
+R0953,Navya Srinivas,M.Tech,Web Development,"Django, C++, CSS, JavaScript, SQL, Python, AWS",7,4,3+ Years,AWS Certified,3,No,West Bengal
+R0954,Siya Taneja,M.Tech,Software Engineering,"HTML, Python, Machine Learning, Django",4,0,Fresher,Google Data Analytics,4,Yes,Punjab
+R0955,Arnav Viswanathan,B.Sc IT,Cybersecurity,"Flask, JavaScript, Python, Java, C++, Django, React",7,3,1–3 Years,Google Data Analytics,5,No,Karnataka
+R0956,Charvi Manne,MCA,Cybersecurity,"AWS, React, HTML, Linux, Django",5,2,1–3 Years,IBM AI Certificate,4,Yes,Telangana
+R0957,Romil Raj,B.Sc IT,AI/ML,"Git, CSS, Java, Data Analysis",4,4,3+ Years,IBM AI Certificate,1,Yes,Maharashtra
+R0958,Zara Chaudhry,M.Tech,Software Engineering,"Python, HTML, Git, React, Flask, Machine Learning, CSS",7,0,Fresher,Cisco CCNA,2,No,Madhya Pradesh
+R0959,Pari Dalal,M.Tech,Software Engineering,"Python, Django, Linux, Git, HTML, Machine Learning, Flask",7,4,3+ Years,Cisco CCNA,6,Yes,Bihar
+R0960,Adah Dugar,B.Tech CSE,Software Engineering,"Flask, HTML, AWS, CSS, React, C++, Git",7,4,3+ Years,Google Data Analytics,5,No,Maharashtra
+R0961,Yuvraj  Bansal,B.Sc IT,Data Science,"Git, Python, Machine Learning, AWS, Data Analysis, SQL, Django",7,4,3+ Years,AWS Certified,3,No,Uttar Pradesh
+R0962,Sahil Varty,MCA,AI/ML,"Flask, HTML, JavaScript, Django, Git, Python",6,4,3+ Years,Cisco CCNA,6,No,Delhi
+R0963,Zoya Tiwari,MCA,Data Science,"React, Linux, Python, HTML, Data Analysis, Git, AWS, Flask",8,3,1–3 Years,None,4,No,West Bengal
+R0964,Hridaan Chad,B.Tech CSE,Software Engineering,"HTML, C++, Data Analysis, React, JavaScript, CSS",6,2,1–3 Years,None,4,No,Uttar Pradesh
+R0965,Nirvi Tara,M.Tech,Web Development,"Java, AWS, Data Analysis, JavaScript, Git, HTML, Flask, SQL",8,3,1–3 Years,None,6,Yes,Gujarat
+R0966,Anvi Kulkarni,MCA,Data Science,"HTML, Flask, Machine Learning, SQL, Python, React",6,4,3+ Years,IBM AI Certificate,3,No,Tamil Nadu
+R0967,Pranay Acharya,BCA,Web Development,"Data Analysis, HTML, React, Git, CSS",5,3,1–3 Years,None,4,No,Rajasthan
+R0968,Nirvaan Atwal,M.Tech,Cybersecurity,"JavaScript, Flask, HTML, Git, SQL, Java, Data Analysis",7,1,1–3 Years,Google Data Analytics,1,No,Bihar
+R0969,Tushar Tank,MCA,Cybersecurity,"Data Analysis, Python, Git, HTML, Flask, Django, C++",7,5,3+ Years,AWS Certified,5,Yes,Maharashtra
+R0970,Taimur Chaudhary,B.Sc IT,AI/ML,"CSS, Django, Git, C++, Python",5,4,3+ Years,IBM AI Certificate,4,No,Uttar Pradesh
+R0971,Manjari Jani,MCA,Software Engineering,"React, Linux, JavaScript, C++, Machine Learning, Django",6,0,Fresher,AWS Certified,2,Yes,Punjab
+R0972,Ira Mahal,B.Sc IT,AI/ML,"Git, Flask, Linux, Java, C++, AWS, HTML, SQL",8,5,3+ Years,IBM AI Certificate,1,Yes,Gujarat
+R0973,Madhup Sandal,B.Tech CSE,Data Science,"Python, JavaScript, C++, Git, CSS, Data Analysis",6,5,3+ Years,Cisco CCNA,6,No,Madhya Pradesh
+R0974,Miraya Rao,B.Tech CSE,AI/ML,"Flask, Linux, CSS, JavaScript, Git, Data Analysis, Java, AWS",8,4,3+ Years,IBM AI Certificate,4,No,Tamil Nadu
+R0975,Dharmajan Tailor,B.Tech CSE,Web Development,"Django, AWS, Machine Learning, React, CSS, SQL",6,5,3+ Years,AWS Certified,2,Yes,Maharashtra
+R0976,Lagan Rout,BCA,Web Development,"Data Analysis, React, Git, Linux, Java",5,3,1–3 Years,Cisco CCNA,5,Yes,Delhi
+R0977,Anahita Yadav,B.Sc IT,Data Science,"Linux, Python, Git, JavaScript",4,4,3+ Years,Google Data Analytics,2,Yes,Delhi
+R0978,Kanav Ramakrishnan,B.Sc IT,Web Development,"SQL, Machine Learning, JavaScript, Linux, Django, Data Analysis, React, Python",8,1,1–3 Years,Cisco CCNA,1,Yes,Bihar
+R0979,Siya Chahal,M.Tech,Software Engineering,"React, Python, C++, Git, AWS, Flask",6,1,1–3 Years,IBM AI Certificate,6,Yes,Delhi
+R0980,Lagan Halder,MCA,Software Engineering,"Data Analysis, Python, HTML, React, C++, CSS, JavaScript",7,2,1–3 Years,None,1,No,Karnataka
+R0981,Jhanvi Choudhary,B.Tech CSE,Software Engineering,"AWS, Machine Learning, Java, Django, C++, JavaScript",6,2,1–3 Years,IBM AI Certificate,4,Yes,Bihar
+R0982,Zara Sharma,MCA,Web Development,"React, Linux, Django, JavaScript, CSS, HTML",6,1,1–3 Years,Cisco CCNA,4,No,West Bengal
+R0983,Samar Bhatnagar,B.Tech CSE,Web Development,"AWS, Flask, Data Analysis, Python, Git, CSS, Java",7,1,1–3 Years,AWS Certified,1,No,Delhi
+R0984,Tarini Seth,B.Sc IT,Web Development,"Flask, Data Analysis, Git, Django",4,1,1–3 Years,IBM AI Certificate,6,No,Punjab
+R0985,Jivika Rege,B.Tech CSE,Data Science,"Git, Java, Linux, Data Analysis, C++, Django, Flask, HTML",8,5,3+ Years,Google Data Analytics,5,No,Karnataka
+R0986,Inaaya  Taneja,B.Tech CSE,AI/ML,"React, AWS, SQL, JavaScript, Machine Learning, Linux, Data Analysis",7,0,Fresher,None,3,Yes,Maharashtra
+R0987,Shayak Srinivas,B.Tech CSE,AI/ML,"Machine Learning, Git, Java, React, AWS",5,5,3+ Years,AWS Certified,1,Yes,Rajasthan
+R0988,Azad Yadav,BCA,Web Development,"Data Analysis, Django, CSS, Machine Learning, Flask",5,3,1–3 Years,Cisco CCNA,6,No,Tamil Nadu
+R0989,Darshit Sangha,B.Tech CSE,Data Science,"Java, HTML, C++, Machine Learning, AWS, Flask, Data Analysis, CSS",8,3,1–3 Years,None,4,No,Karnataka
+R0990,Pari Bobal,M.Tech,Cybersecurity,"Git, HTML, React, Django, Machine Learning, Data Analysis, JavaScript",7,5,3+ Years,IBM AI Certificate,2,No,Maharashtra
+R0991,Ira Bhatt,BCA,Data Science,"Linux, Machine Learning, SQL, Python, Data Analysis, Git, CSS, C++",8,0,Fresher,IBM AI Certificate,3,No,Karnataka
+R0992,Aayush Mallick,MCA,Data Science,"AWS, Linux, Django, Flask",4,1,1–3 Years,AWS Certified,6,Yes,Karnataka
+R0993,Indranil Chaudhuri,M.Tech,AI/ML,"Python, C++, AWS, CSS, Machine Learning, Flask, Git",7,3,1–3 Years,AWS Certified,6,Yes,Madhya Pradesh
+R0994,Shamik Keer,MCA,AI/ML,"HTML, Django, C++, CSS",4,3,1–3 Years,Google Data Analytics,3,No,Karnataka
+R0995,Uthkarsh Ramakrishnan,MCA,Cybersecurity,"SQL, HTML, CSS, Linux",4,4,3+ Years,AWS Certified,1,Yes,Gujarat
+R0996,Dhanuk Ravi,B.Sc IT,AI/ML,"Django, React, Java, Python, SQL",5,4,3+ Years,Cisco CCNA,2,Yes,Madhya Pradesh
+R0997,Taran Tak,B.Tech CSE,Data Science,"Flask, JavaScript, React, Data Analysis, C++",5,1,1–3 Years,Google Data Analytics,1,No,Bihar
+R0998,Kavya Master,BCA,Web Development,"Django, Machine Learning, Linux, Python, JavaScript",5,2,1–3 Years,IBM AI Certificate,5,No,Delhi
+R0999,Akarsh Aurora,BCA,AI/ML,"Git, Django, Flask, React, HTML, Data Analysis",6,3,1–3 Years,IBM AI Certificate,3,Yes,Maharashtra
+R1000,Tiya Yogi,B.Tech CSE,AI/ML,"Java, Linux, Data Analysis, SQL, Machine Learning, C++, CSS, Flask",8,3,1–3 Years,None,1,No,Madhya Pradesh

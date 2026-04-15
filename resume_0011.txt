@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0011
+Name: Nehmat Jha
+Education: B.Sc IT
+Domain: AI/ML
+
+Skills:
+- SQL
+- Java
+- Data Analysis
+- Machine Learning
+- Git
+- HTML
+- Python
+- Linux
+
+Experience:
+3 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 2
+Internship: Yes
+Location: Punjab
+----------------------------

@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0026
+Name: Vidur Dasgupta
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- Data Analysis
+- CSS
+- JavaScript
+- React
+- Machine Learning
+- AWS
+- HTML
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 3
+Internship: No
+Location: Delhi
+----------------------------

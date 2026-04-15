@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0029
+Name: Sana Doshi
+Education: BCA
+Domain: Data Science
+
+Skills:
+- C++
+- AWS
+- CSS
+- JavaScript
+- Linux
+
+Experience:
+0 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 2
+Internship: Yes
+Location: West Bengal
+----------------------------

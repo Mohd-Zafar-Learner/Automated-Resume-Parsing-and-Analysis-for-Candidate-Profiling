@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0023
+Name: Kanav Apte
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- C++
+- JavaScript
+- Machine Learning
+- Data Analysis
+
+Experience:
+3 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 5
+Internship: No
+Location: Uttar Pradesh
+----------------------------

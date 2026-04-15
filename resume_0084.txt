@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0084
+Name: Ayesha Dhawan
+Education: B.Sc IT
+Domain: AI/ML
+
+Skills:
+- Python
+- Linux
+- Django
+- HTML
+- CSS
+- JavaScript
+- C++
+- AWS
+
+Experience:
+0 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 6
+Internship: Yes
+Location: Maharashtra
+----------------------------

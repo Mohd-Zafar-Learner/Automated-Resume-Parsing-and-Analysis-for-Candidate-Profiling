@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0015
+Name: Riya Chander
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- SQL
+- Java
+- React
+- CSS
+- Django
+- Linux
+
+Experience:
+3 Years
+
+Certifications:
+None
+
+Projects Completed: 4
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

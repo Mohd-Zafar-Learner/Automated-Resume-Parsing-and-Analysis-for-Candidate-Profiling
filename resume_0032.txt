@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0032
+Name: Aarav Krishnan
+Education: BCA
+Domain: Cybersecurity
+
+Skills:
+- Django
+- JavaScript
+- C++
+- AWS
+- Python
+- Java
+- CSS
+- SQL
+
+Experience:
+1 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 2
+Internship: No
+Location: Gujarat
+----------------------------

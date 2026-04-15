@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0069
+Name: Biju Walla
+Education: B.Tech CSE
+Domain: Software Engineering
+
+Skills:
+- Python
+- React
+- Django
+- SQL
+
+Experience:
+4 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 3
+Internship: No
+Location: Gujarat
+----------------------------

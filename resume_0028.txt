@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0028
+Name: Hansh Kulkarni
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- Linux
+- Flask
+- Java
+- React
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 6
+Internship: Yes
+Location: Punjab
+----------------------------

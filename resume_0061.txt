@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0061
+Name: Advika Bakshi
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- CSS
+- Data Analysis
+- HTML
+- SQL
+- Java
+
+Experience:
+0 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 5
+Internship: Yes
+Location: Punjab
+----------------------------

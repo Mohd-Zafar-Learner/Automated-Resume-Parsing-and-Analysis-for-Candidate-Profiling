@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0050
+Name: Hazel Kulkarni
+Education: MCA
+Domain: Web Development
+
+Skills:
+- Git
+- JavaScript
+- Linux
+- Data Analysis
+- Django
+- Flask
+- CSS
+- SQL
+
+Experience:
+1 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 4
+Internship: Yes
+Location: Bihar
+----------------------------

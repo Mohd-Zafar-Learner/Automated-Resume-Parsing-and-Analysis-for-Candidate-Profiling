@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0068
+Name: Alisha Bhatia
+Education: MCA
+Domain: AI/ML
+
+Skills:
+- Java
+- Machine Learning
+- Data Analysis
+- HTML
+- C++
+- Django
+
+Experience:
+2 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: No
+Location: Tamil Nadu
+----------------------------

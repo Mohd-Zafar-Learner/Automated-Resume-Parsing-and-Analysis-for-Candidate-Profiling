@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0009
+Name: Mahika Bail
+Education: B.Tech CSE
+Domain: Cybersecurity
+
+Skills:
+- Machine Learning
+- HTML
+- Data Analysis
+- CSS
+- SQL
+- Git
+- AWS
+- Python
+
+Experience:
+4 Years
+
+Certifications:
+None
+
+Projects Completed: 2
+Internship: No
+Location: Punjab
+----------------------------

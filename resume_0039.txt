@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0039
+Name: Renee Kaur
+Education: BCA
+Domain: Web Development
+
+Skills:
+- Python
+- Django
+- React
+- JavaScript
+- C++
+- CSS
+
+Experience:
+4 Years
+
+Certifications:
+None
+
+Projects Completed: 5
+Internship: No
+Location: Maharashtra
+----------------------------

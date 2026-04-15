@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0086
+Name: Darshit Johal
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- Python
+- C++
+- Django
+- SQL
+- AWS
+- Machine Learning
+- Linux
+
+Experience:
+3 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 2
+Internship: No
+Location: Madhya Pradesh
+----------------------------

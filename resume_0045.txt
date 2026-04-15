@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0045
+Name: Shanaya Ramesh
+Education: MCA
+Domain: Data Science
+
+Skills:
+- React
+- JavaScript
+- Django
+- Flask
+- Java
+- Machine Learning
+- CSS
+
+Experience:
+1 Years
+
+Certifications:
+None
+
+Projects Completed: 1
+Internship: No
+Location: Delhi
+----------------------------

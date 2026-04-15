@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0024
+Name: Nayantara Bandi
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- Python
+- Linux
+- Data Analysis
+- HTML
+- CSS
+- AWS
+- SQL
+
+Experience:
+2 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 3
+Internship: Yes
+Location: Rajasthan
+----------------------------

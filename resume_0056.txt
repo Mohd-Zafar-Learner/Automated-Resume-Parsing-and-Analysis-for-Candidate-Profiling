@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0056
+Name: Nishith Dhawan
+Education: B.Tech CSE
+Domain: Web Development
+
+Skills:
+- Django
+- Data Analysis
+- Git
+- SQL
+- AWS
+- React
+
+Experience:
+5 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: Yes
+Location: Bihar
+----------------------------

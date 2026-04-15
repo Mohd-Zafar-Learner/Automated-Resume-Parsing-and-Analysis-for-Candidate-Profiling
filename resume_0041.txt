@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0041
+Name: Eva Bhatnagar
+Education: B.Sc IT
+Domain: Software Engineering
+
+Skills:
+- Linux
+- JavaScript
+- Machine Learning
+- Python
+
+Experience:
+1 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 3
+Internship: Yes
+Location: Gujarat
+----------------------------

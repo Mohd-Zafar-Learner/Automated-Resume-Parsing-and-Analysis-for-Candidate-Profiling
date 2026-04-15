@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0070
+Name: Elakshi Jhaveri
+Education: MCA
+Domain: Web Development
+
+Skills:
+- React
+- CSS
+- JavaScript
+- AWS
+- SQL
+- C++
+- Machine Learning
+
+Experience:
+4 Years
+
+Certifications:
+None
+
+Projects Completed: 5
+Internship: Yes
+Location: Rajasthan
+----------------------------

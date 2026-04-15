@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0013
+Name: Madhup Chada
+Education: B.Sc IT
+Domain: Web Development
+
+Skills:
+- React
+- AWS
+- CSS
+- Java
+- Flask
+- Linux
+- C++
+- Django
+
+Experience:
+5 Years
+
+Certifications:
+Google Data Analytics
+
+Projects Completed: 4
+Internship: Yes
+Location: Bihar
+----------------------------

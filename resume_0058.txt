@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0058
+Name: Vidur Subramaniam
+Education: B.Sc IT
+Domain: Cybersecurity
+
+Skills:
+- Machine Learning
+- Python
+- Django
+- JavaScript
+- Git
+
+Experience:
+1 Years
+
+Certifications:
+None
+
+Projects Completed: 3
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

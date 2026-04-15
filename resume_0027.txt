@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0027
+Name: Himmat Bumb
+Education: M.Tech
+Domain: Data Science
+
+Skills:
+- HTML
+- Java
+- C++
+- Data Analysis
+- Flask
+- SQL
+
+Experience:
+0 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 6
+Internship: Yes
+Location: Tamil Nadu
+----------------------------

@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0059
+Name: Rhea Divan
+Education: BCA
+Domain: AI/ML
+
+Skills:
+- Machine Learning
+- HTML
+- Git
+- Data Analysis
+- JavaScript
+- SQL
+
+Experience:
+5 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 2
+Internship: No
+Location: Punjab
+----------------------------

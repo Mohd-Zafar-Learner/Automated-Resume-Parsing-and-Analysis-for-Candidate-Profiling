@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0014
+Name: Divij Samra
+Education: B.Sc IT
+Domain: Cybersecurity
+
+Skills:
+- Django
+- React
+- SQL
+- HTML
+- JavaScript
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 6
+Internship: No
+Location: Maharashtra
+----------------------------

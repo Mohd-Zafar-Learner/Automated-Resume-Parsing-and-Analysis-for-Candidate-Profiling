@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0008
+Name: Kaira Chandran
+Education: M.Tech
+Domain: Data Science
+
+Skills:
+- Python
+- Flask
+- C++
+- Machine Learning
+
+Experience:
+4 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 2
+Internship: Yes
+Location: Telangana
+----------------------------

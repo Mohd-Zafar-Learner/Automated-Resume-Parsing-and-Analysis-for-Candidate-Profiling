@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0077
+Name: Shamik Zacharia
+Education: MCA
+Domain: Cybersecurity
+
+Skills:
+- AWS
+- Git
+- React
+- Data Analysis
+
+Experience:
+0 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 2
+Internship: No
+Location: Madhya Pradesh
+----------------------------

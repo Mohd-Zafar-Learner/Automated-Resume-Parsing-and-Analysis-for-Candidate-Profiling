@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0036
+Name: Amira Mangat
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- Git
+- JavaScript
+- SQL
+- CSS
+- Django
+
+Experience:
+5 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 5
+Internship: Yes
+Location: Tamil Nadu
+----------------------------

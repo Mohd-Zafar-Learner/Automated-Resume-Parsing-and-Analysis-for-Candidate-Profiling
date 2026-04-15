@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0021
+Name: Purab Dora
+Education: B.Sc IT
+Domain: AI/ML
+
+Skills:
+- HTML
+- Git
+- Python
+- JavaScript
+- Java
+- React
+- Flask
+- Django
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 1
+Internship: Yes
+Location: Punjab
+----------------------------

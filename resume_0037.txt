@@ -1,0 +1,23 @@
+----------------------------
+Resume ID: R0037
+Name: Charvi Rana
+Education: M.Tech
+Domain: Cybersecurity
+
+Skills:
+- AWS
+- HTML
+- Java
+- JavaScript
+- CSS
+
+Experience:
+3 Years
+
+Certifications:
+None
+
+Projects Completed: 6
+Internship: Yes
+Location: Tamil Nadu
+----------------------------

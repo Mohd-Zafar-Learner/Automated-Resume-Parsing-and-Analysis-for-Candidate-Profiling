@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0087
+Name: Adira Shankar
+Education: M.Tech
+Domain: Web Development
+
+Skills:
+- Data Analysis
+- Git
+- Java
+- Machine Learning
+- Django
+- AWS
+
+Experience:
+4 Years
+
+Certifications:
+Cisco CCNA
+
+Projects Completed: 5
+Internship: No
+Location: Bihar
+----------------------------

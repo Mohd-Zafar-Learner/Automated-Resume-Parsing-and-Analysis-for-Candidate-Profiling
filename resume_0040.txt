@@ -1,0 +1,26 @@
+----------------------------
+Resume ID: R0040
+Name: Madhav Dalal
+Education: MCA
+Domain: AI/ML
+
+Skills:
+- Python
+- Java
+- C++
+- Data Analysis
+- Flask
+- CSS
+- AWS
+- Linux
+
+Experience:
+5 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 1
+Internship: Yes
+Location: Karnataka
+----------------------------

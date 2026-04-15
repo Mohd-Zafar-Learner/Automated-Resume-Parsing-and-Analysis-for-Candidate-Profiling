@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0082
+Name: Suhana Choudhary
+Education: MCA
+Domain: Web Development
+
+Skills:
+- SQL
+- Django
+- C++
+- JavaScript
+- Data Analysis
+- HTML
+- Java
+
+Experience:
+5 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 5
+Internship: Yes
+Location: Uttar Pradesh
+----------------------------

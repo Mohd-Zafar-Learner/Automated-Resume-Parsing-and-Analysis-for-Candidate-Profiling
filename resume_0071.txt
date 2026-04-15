@@ -1,0 +1,24 @@
+----------------------------
+Resume ID: R0071
+Name: Jayesh Shankar
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- React
+- Django
+- Git
+- JavaScript
+- Java
+- CSS
+
+Experience:
+0 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 3
+Internship: Yes
+Location: Punjab
+----------------------------

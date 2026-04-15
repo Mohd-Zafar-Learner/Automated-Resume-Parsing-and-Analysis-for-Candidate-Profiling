@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0073
+Name: Armaan Sem
+Education: MCA
+Domain: Data Science
+
+Skills:
+- Django
+- SQL
+- CSS
+- React
+
+Experience:
+0 Years
+
+Certifications:
+IBM AI Certificate
+
+Projects Completed: 1
+Internship: Yes
+Location: Madhya Pradesh
+----------------------------

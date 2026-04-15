@@ -1,0 +1,22 @@
+----------------------------
+Resume ID: R0038
+Name: Reyansh Brahmbhatt
+Education: MCA
+Domain: Web Development
+
+Skills:
+- JavaScript
+- Data Analysis
+- Git
+- Machine Learning
+
+Experience:
+1 Years
+
+Certifications:
+AWS Certified
+
+Projects Completed: 2
+Internship: Yes
+Location: Delhi
+----------------------------

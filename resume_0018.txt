@@ -1,0 +1,25 @@
+----------------------------
+Resume ID: R0018
+Name: Misha Kapur
+Education: B.Tech CSE
+Domain: Data Science
+
+Skills:
+- JavaScript
+- HTML
+- Git
+- React
+- Data Analysis
+- SQL
+- Flask
+
+Experience:
+2 Years
+
+Certifications:
+None
+
+Projects Completed: 4
+Internship: Yes
+Location: Bihar
+----------------------------
